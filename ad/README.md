@@ -6,6 +6,14 @@
 - `index.html`: the same film as a playable web page (open it and press play). Its soundtrack is synthesised live in the browser.
 - `poster.jpg`: a still for thumbnails.
 
+## Vertical cut (TikTok, Reels, Shorts, WhatsApp Status)
+
+- `spear-line-ad-tiktok-1080x1920.mp4`: 9:16, full quality, for TikTok, Instagram Reels and YouTube Shorts.
+- `spear-line-ad-whatsapp-720x1280.mp4`: the same film under 16 MB, so WhatsApp sends it without crushing it.
+- `vertical.html`: the playable page.
+
+It's not a crop: it's built as a feed, where each scene swipes up like the next post. It opens on a one-second hook ("One line." slashed by the gold line, then a photo strobe), then the line climbs a road to the sun past three stops. Three gold-block word reveals follow, then the seven divisions as story cards with a progress bar, a three-column montage, and a call to action led by WhatsApp. Key text stays inside the area that TikTok and WhatsApp buttons and captions don't cover (x 60–900, y 200–1490).
+
 ## Running order
 
 | Time | Scene |
