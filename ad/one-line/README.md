@@ -62,6 +62,12 @@ The music licence limits where the film can run: **anywhere online, including pa
 
 - **Footage:** vertical originals where they exist. 4K horizontal aerials are reframed to 9:16, with the crop placed so that the road's centre line sits under the gold line.
 - **Grade:** one 33-point 3D LUT (`src/mklut.py`), applied to every shot as it's extracted. It gives teal-navy shadows and warm gold highlights, pulls greens towards olive and skies towards the brand's ocean blue, warms oranges and skin towards the brand gold, mutes magentas, and lifts the blacks slightly towards navy.
+- **Type:** `ASSETS.md` records the site's own fonts (MTN Brighter Sans and Sky Text) as licensed for web use, and a web licence doesn't usually cover video. So the film uses open-licence fonts that match them, all under the SIL Open Font License, with their licences in `fonts/`:
+  - Work Sans Bold for the headlines and numbers.
+  - Mukta Light for the small text.
+  - Mukta Regular for the fine print, which stays legible at 720p.
+
+  They were picked from 108 open-licence families by measuring how closely each one's letters overlap the original's at the same cap height, then checked by eye on real frames. The `@font-face` rules in the compositor scale each font to the cap height of the one it replaces and keep that font's line spacing, so every line sits where the layout put it.
 - **Compositor:** `src/compositor.html` draws any moment of the film from `window.__render(t)`: the footage frame, type, gold line, route bar, light leaks, flashes and grain. It resolves once every image has decoded, so each frame is exact. `src/render.cjs` captures all 1,440 frames with headless Chromium.
 - **Sound:**
   - `musicedit.py` cuts three passages of the track on its beat grid, joined at 46 s and 54 s, so the film ends on the track's own final hit.

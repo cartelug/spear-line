@@ -88,5 +88,10 @@ The [Mixkit licence pages](https://mixkit.co/license/) and [user terms](https://
 ## Type and brand
 
 - Wordmark: `ad/img/logo-wordmark-gold.png` and `logo-wordmark-white.png`, used as supplied.
-- Fonts: the site's own display and text faces (`ad/fonts/`).
+- Fonts: open-licence faces chosen to match the site's display and text fonts.
+  - Work Sans Bold, by The Work Sans Project Authors, sets the headlines, the division numbers, the phone number and the web address.
+  - Mukta Light, by Girish Dalvi (Ek Type), sets the labels, descriptions and contact lines.
+  - Mukta Regular sets the fine print.
+
+  Both families are under the SIL Open Font License 1.1, which allows commercial use, ads included, and neither has a reserved font name. The files are the Latin subsets from Fontsource (`@fontsource/work-sans` and `@fontsource/mukta` 5.3.0). They're in `fonts/` with their licences, `OFL-WorkSans.txt` and `OFL-Mukta.txt`.
 - Copy: taken from the site (`content/site.mjs`): the division names and descriptions, "More than the next transaction. It's understanding the job behind it.", "Tell us what you need", and the contact details in `site-config.js`.

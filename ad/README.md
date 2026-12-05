@@ -8,7 +8,7 @@
 
 ## "One Line": the footage cut (TikTok, Reels, Shorts, WhatsApp)
 
-`one-line/` holds a third film. It's a 60-second vertical ad, with a 16-second cut-down, edited from real footage rather than motion graphics. It uses 25 licensed stock clips and five of the site's images, graded to one look and cut on the beat of a licensed house track. A gold line runs through every shot.
+`one-line/` holds a third film. It's a 60-second vertical ad, with a 16-second cut-down, edited from real footage rather than motion graphics. It uses 25 licensed stock clips and five of the site's images, graded to one look and cut on the beat of a licensed house track. A gold line runs through every shot. Its lettering is set in open-licence fonts (Work Sans and Mukta) that closely match the site's own.
 
 - `one-line/spear-line-one-line-60s-tiktok-1080x1920.mp4`: TikTok, Reels, Shorts and paid social.
 - `one-line/spear-line-one-line-60s-whatsapp-720x1280.mp4`: WhatsApp (15 MB).

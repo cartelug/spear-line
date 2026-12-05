@@ -4,8 +4,12 @@
 <meta charset="utf-8">
 <title>Spear Line: ONE LINE (vertical ad compositor)</title>
 <style>
-@font-face{font-family:"SL Display";src:url(../../fonts/mtn-brighter-sans-bold.woff2) format("woff2");font-display:block}
-@font-face{font-family:"SL Text";src:url(../../fonts/sky-text-regular.woff2) format("woff2");font-display:block}
+/* Open-licence fonts (SIL OFL 1.1, licences in ../fonts/): Work Sans Bold for display, Mukta Light for text,
+   Mukta Regular for the fine print. size-adjust matches the cap height of the fonts they replaced, and the
+   overrides keep those fonts' line metrics, so every line sits exactly where the layout puts it. */
+@font-face{font-family:"SL Display";src:url(../fonts/work-sans-700.woff2) format("woff2");font-display:block;size-adjust:99.697%;ascent-override:97.897%;descent-override:32.498%;line-gap-override:0%}
+@font-face{font-family:"SL Text";src:url(../fonts/mukta-300.woff2) format("woff2");font-display:block;size-adjust:103.492%;ascent-override:84.934%;descent-override:20.291%;line-gap-override:2.416%}
+@font-face{font-family:"SL Fine";src:url(../fonts/mukta-400.woff2) format("woff2");font-display:block;size-adjust:103.492%;ascent-override:84.934%;descent-override:20.291%;line-gap-override:2.416%}
 :root{--abyss:#061F30;--navy:#082F47;--ocean:#0D3F5C;--gold:#EB9122;--gold2:#F6AD46;--gold3:#FFD08A;--chalk:#EEF5F8;--chalk2:#C9DCE5}
 *{box-sizing:border-box}
 html,body{margin:0;background:#000;overflow:hidden}
@@ -26,7 +30,7 @@ svg.ov{position:absolute;left:0;top:0;overflow:visible}
 #flash{background:#fff}
 #grain{inset:-128px;background:url(../../img/grain.png);opacity:.075;mix-blend-mode:overlay}
 .tb{position:absolute;white-space:nowrap}
-.mk{display:block;overflow:hidden;padding-top:.1em;margin-top:-.1em;padding-bottom:.04em;margin-bottom:-.04em}
+.mk{display:block;overflow:hidden;padding-top:.1em;margin-top:-.1em;padding-bottom:.1em;margin-bottom:-.1em}
 .mk>span{display:inline-block}
 .gold{color:var(--gold)}
 .g2{color:var(--gold2)}
@@ -47,7 +51,7 @@ svg.ov{position:absolute;left:0;top:0;overflow:visible}
 #card .mail{position:absolute;left:46px;top:312px;font-family:"SL Text";font-size:38px;color:#fff}
 #card .web{position:absolute;left:46px;top:372px;font-family:"SL Display";font-size:52px;color:var(--gold)}
 #card .caret{display:inline-block;width:6px;height:80px;background:var(--gold);margin-left:6px;vertical-align:-8px}
-#fine{position:absolute;left:72px;top:1482px;width:820px;font-family:"SL Text";font-size:23px;line-height:1.3;color:rgba(201,220,229,.78);white-space:normal}
+#fine{position:absolute;left:72px;top:1482px;width:820px;font-family:"SL Fine";font-size:23px;line-height:1.3;color:rgba(201,220,229,.78);white-space:normal}
 #smallLogo{position:absolute;left:64px;top:232px;width:330px}
 #lbl{position:absolute;left:72px;top:203px;font-family:"SL Text";font-size:25px;letter-spacing:.26em;color:var(--gold2)}
 </style>
