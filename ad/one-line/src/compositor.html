@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Spear Line: ONE LINE (vertical ad compositor)</title>
+<style>
+@font-face{font-family:"SL Display";src:url(../../fonts/mtn-brighter-sans-bold.woff2) format("woff2");font-display:block}
+@font-face{font-family:"SL Text";src:url(../../fonts/sky-text-regular.woff2) format("woff2");font-display:block}
+:root{--abyss:#061F30;--navy:#082F47;--ocean:#0D3F5C;--gold:#EB9122;--gold2:#F6AD46;--gold3:#FFD08A;--chalk:#EEF5F8;--chalk2:#C9DCE5}
+*{box-sizing:border-box}
+html,body{margin:0;background:#000;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--abyss);color:#fff;font-family:"SL Display",sans-serif}
+.slot{position:absolute;inset:0;overflow:hidden}
+.slot img{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:50% 50%;display:block}
+.fx{position:absolute;inset:0;pointer-events:none}
+#vign{background:radial-gradient(115% 75% at 50% 46%,rgba(0,0,0,0) 52%,rgba(2,9,15,.62) 100%)}
+#scrimB{top:auto;height:1150px;background:linear-gradient(to bottom,rgba(6,31,48,0) 0%,rgba(6,31,48,.5) 40%,rgba(5,26,40,.88) 78%,rgba(4,20,32,.94) 100%)}
+#scrimT{bottom:auto;height:760px;background:linear-gradient(to top,rgba(6,31,48,0),rgba(6,31,48,.62))}
+#black{background:#02090E}
+.door{position:absolute;top:0;width:541px;height:1920px;background:#02090E}
+#doorL{left:0}#doorR{left:540px}
+svg.ov{position:absolute;left:0;top:0;overflow:visible}
+#wipe{position:absolute;top:0;width:8px;height:1920px;margin-left:-4px;background:var(--gold3);box-shadow:0 0 28px 10px rgba(235,145,34,.75),0 0 90px 30px rgba(235,145,34,.35)}
+#leak{mix-blend-mode:screen}
+#burst{mix-blend-mode:screen}
+#flash{background:#fff}
+#grain{inset:-128px;background:url(../../img/grain.png);opacity:.075;mix-blend-mode:overlay}
+.tb{position:absolute;white-space:nowrap}
+.mk{display:block;overflow:hidden;padding-top:.1em;margin-top:-.1em;padding-bottom:.04em;margin-bottom:-.04em}
+.mk>span{display:inline-block}
+.gold{color:var(--gold)}
+.g2{color:var(--gold2)}
+.num{font-size:270px;line-height:.8;color:transparent;-webkit-text-stroke:4px var(--gold);letter-spacing:-.02em}
+.kick{font-family:"SL Text";font-size:33px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
+.desc{font-family:"SL Text";font-size:37px;line-height:1.22;color:var(--chalk);white-space:normal;width:800px}
+.desc b{font-family:"SL Display";font-weight:normal;color:var(--gold2)}
+.bar{position:absolute;height:4px;background:var(--gold);border-radius:2px}
+.shadow{text-shadow:0 4px 30px rgba(2,10,16,.55),0 1px 2px rgba(2,10,16,.4)}
+#badge{position:absolute;left:72px;top:1318px;padding:12px 22px 10px;border:2px solid var(--gold);border-radius:40px;font-family:"SL Display";font-size:30px;letter-spacing:.12em;color:var(--gold3);background:rgba(6,31,48,.55)}
+#logo{position:absolute;left:110px;top:745px;width:860px}
+#card{position:absolute;left:60px;top:995px;width:880px;height:470px;border-radius:34px;background:linear-gradient(160deg,rgba(13,63,92,.92),rgba(6,31,48,.94));border:2px solid rgba(246,173,70,.55);box-shadow:0 30px 80px rgba(0,0,0,.45);overflow:hidden}
+#card .hd{position:absolute;left:46px;top:40px;display:flex;align-items:center;gap:18px;font-family:"SL Text";font-size:30px;letter-spacing:.2em;color:var(--gold2)}
+#card .dot{width:16px;height:16px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 0 rgba(74,222,128,.6)}
+#card .no{position:absolute;left:44px;top:96px;font-family:"SL Display";font-size:92px;letter-spacing:-.01em;color:#fff;white-space:nowrap}
+#card .alt{position:absolute;left:46px;top:212px;font-family:"SL Text";font-size:36px;color:var(--chalk2)}
+#card .rule{position:absolute;left:46px;top:282px;width:788px;height:2px;background:linear-gradient(90deg,var(--gold),rgba(235,145,34,0))}
+#card .mail{position:absolute;left:46px;top:312px;font-family:"SL Text";font-size:38px;color:#fff}
+#card .web{position:absolute;left:46px;top:372px;font-family:"SL Display";font-size:52px;color:var(--gold)}
+#card .caret{display:inline-block;width:6px;height:80px;background:var(--gold);margin-left:6px;vertical-align:-8px}
+#fine{position:absolute;left:72px;top:1482px;width:820px;font-family:"SL Text";font-size:23px;line-height:1.3;color:rgba(201,220,229,.78);white-space:normal}
+#smallLogo{position:absolute;left:64px;top:232px;width:330px}
+#lbl{position:absolute;left:72px;top:203px;font-family:"SL Text";font-size:25px;letter-spacing:.26em;color:var(--gold2)}
+</style>
+</head>
+<body>
+<div id="stage" role="img" aria-label="Spear Line vertical advert, ONE LINE: seven divisions on one line. Call or WhatsApp +256 708 735 878.">
+  <div class="slot" id="slotA"><img alt=""></div>
+  <div class="slot" id="slotB"><img alt=""></div>
+  <div class="fx" id="vign"></div>
+  <div class="fx" id="scrimT"></div>
+  <div class="fx" id="scrimB"></div>
+  <div class="fx" id="black"></div>
+  <div class="door" id="doorL"></div><div class="door" id="doorR"></div>
+  <svg class="ov" id="lines" width="1080" height="1920" viewBox="0 0 1080 1920">
+    <defs>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="12"/></filter>
+      <filter id="glow2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+    </defs>
+    <g id="route">
+      <line id="rBase" x1="72" y1="256" x2="880" y2="256" stroke="rgba(238,245,248,.38)" stroke-width="3" stroke-linecap="round"/>
+      <line id="rProg" x1="72" y1="256" x2="72" y2="256" stroke="#EB9122" stroke-width="5" stroke-linecap="round"/>
+      <g id="rNodes"></g>
+    </g>
+    <path id="glG" fill="none" stroke="#EB9122" stroke-width="44" stroke-linecap="round" filter="url(#glow)" opacity=".7"/>
+    <path id="glM" fill="none" stroke="#F6AD46" stroke-width="16" stroke-linecap="round" filter="url(#glow2)" opacity=".8"/>
+    <path id="gl" fill="none" stroke="#FFC978" stroke-width="7" stroke-linecap="round"/>
+    <path id="glP" fill="none" stroke="#FFF3DC" stroke-width="9" stroke-linecap="round" filter="url(#glow2)"/>
+  </svg>
+  <div id="wipe"></div>
+  <div id="TX"></div>
+  <div class="fx" id="leak"></div>
+  <div class="fx" id="burst"></div>
+  <div class="fx" id="flash"></div>
+  <div class="fx" id="grain"></div>
+</div>
+<script>
+const W = 1080, H = 1920, FPS = 24, DUR = 60;
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const lerp = (a, b, p) => a + (b - a) * p;
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eo3 = p => 1 - Math.pow(1 - p, 3), eo5 = p => 1 - Math.pow(1 - p, 5);
+const eio3 = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+const eoX = p => p >= 1 ? 1 : 1 - Math.pow(2, -10 * p);
+const ei3 = p => p * p * p;
+const eob = p => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(p - 1, 3) + c1 * Math.pow(p - 1, 2); };
+const hash = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const $ = s => document.querySelector(s);
+const stage = $('#stage'), TX = $('#TX');
+let EDL, META, SH;
+const A = { el: $('#slotA'), img: $('#slotA img'), src: '' }, B = { el: $('#slotB'), img: $('#slotB img'), src: '' };
+let pending = [];
+
+function el(tag, cls, parent, css) { const e = document.createElement(tag); if (cls) e.className = cls; if (css) Object.assign(e.style, css); (parent || TX).appendChild(e); return e; }
+const BLOCKS = [];
+// A text block: lines (array of html strings), each line in its own mask so it can rise in.
+function block(lines, o) {
+  const w = o.w || 940;
+  const b = el('div', 'tb ' + (o.cls || ''), TX, { left: (o.align === 'center' ? o.x - w / 2 : o.x) + 'px', top: o.y + 'px', width: w + 'px', textAlign: o.align || 'left', fontSize: o.size + 'px', lineHeight: o.lh || .94, letterSpacing: o.ls || '-.005em', color: o.color || '#fff', fontFamily: o.font || '"SL Display"' });
+  const ls = lines.map(h => { const m = el('div', 'mk', b); const s = el('span', '', m); s.innerHTML = h; return { m, s }; });
+  const B = { b, ls, o, size: o.size };
+  BLOCKS.push(B); return B;
+}
+function fit(Bk, maxW) { const mw = Math.max(...Bk.ls.map(L => L.s.getBoundingClientRect().width)); if (mw > maxW) { Bk.size = Bk.size * maxW / mw; Bk.b.style.fontSize = Bk.size + 'px'; } }
+// show block: rise-in per line between tin..tin+dur (stagger st), optional exit before tout
+function show(Bk, t, tin, tout, o = {}) {
+  if (t < tin || t >= tout) return false;
+  const st = o.st ?? .07, d = o.d ?? .22, ex = o.ex ?? .16, ease = o.ease || eo5;
+  Bk.b.style.opacity = 1;
+  Bk.ls.forEach((L, i) => {
+    let y = (1 - ease(seg(t, tin + i * st, tin + i * st + d))) * 108;
+    if (o.exit !== false) y -= eio3(seg(t, tout - ex, tout)) * 108;
+    L.s.style.transform = `translate3d(0,${y.toFixed(2)}%,0)`;
+  });
+  return true;
+}
+
+// ---------- timeline data ----------
+const HOOK = [['A VEHICLE?'], ['BUILDING', 'MATERIALS?'], ['FOOD &amp;', 'BEVERAGES?'], ['CARGO', 'MOVED?'], ['A PROPERTY?'], ['A WEBSITE?'], ['FITNESS?']];
+const DIVS = [
+  { n: '01', cat: 'Construction &amp; sourcing', name: ['BUILDING', 'MATERIALS &amp;', 'EQUIPMENT'], desc: 'Building materials, tools and equipment, through a considered <b>sourcing conversation.</b>' },
+  { n: '02', cat: 'Vehicles &amp; mobility', name: ['MOTORS &amp;', 'AUTOMOTIVE'], desc: 'Vehicle trading and sourcing, shaped around your <b>model, destination and budget.</b>' },
+  { n: '03', cat: 'Business supply', name: ['FOOD &amp;', 'BEVERAGES'], desc: 'Product lists, quantities, packaging and <b>delivery requirements.</b>' },
+  { n: '04', cat: 'Fitness &amp; everyday wellbeing', name: ['FITNESS,', 'HEALTH &amp;', 'WELLNESS'], desc: 'Fitness access, personal sessions, group activity and <b>workplace wellbeing.</b>' },
+  { n: '05', cat: 'Property opportunities', name: ['REAL ESTATE', 'SERVICES'], desc: 'Homes, business space and land, with <b>scope agreed</b> for each requirement.' },
+  { n: '06', cat: 'Places &amp; experiences', name: ['LEISURE,', 'ENTERTAINMENT', '&amp; HOSPITALITY'], desc: 'Hospitality ideas taking shape around the <b>Spear Line Bar.</b>', badge: 'OPENING 2027' },
+  { n: '07', cat: 'Economy &amp; everyday money', name: ['MACRO &amp;', 'MICRO FINANCE'], desc: 'Finance enquiries and loan applications, <b>on clear terms.</b>' },
+];
+const WIPES = [16, 20, 24, 28, 32, 36];
+const WIPE_D = .17;
+
+let T_ = {};
+function build() {
+  // hook
+  T_.need = block(['NEED'], { x: 74, y: 1030, size: 54, font: '"SL Text"', ls: '.34em', color: 'var(--gold2)', cls: 'shadow' });
+  T_.hook = HOOK.map(lines => block(lines.map((l, i) => i === lines.length - 1 ? l.replace('?', '<span class="gold">?</span>') : l), { x: 70, y: 1100, size: 136, lh: .92, cls: 'shadow' }));
+  T_.one1 = block(['ONE'], { x: 540, y: 640, size: 250, align: 'center', w: 1000 });
+  T_.line1 = block(['<span class="gold">LINE.</span>'], { x: 540, y: 880, size: 250, align: 'center', w: 1000 });
+  // act 1
+  const a1 = (lines, y = 1080) => block(lines, { x: 540, y, size: 150, align: 'center', w: 1000, lh: .92, cls: 'shadow' });
+  T_.trading = a1(['TRADING<span class="gold">.</span>']);
+  T_.supply = a1(['SUPPLY<span class="gold">.</span>']);
+  T_.logistics = a1(['LOGISTICS<span class="gold">.</span>']);
+  T_.stack = block(['TRADING<span class="gold">.</span>', 'SUPPLY<span class="gold">.</span>', 'LOGISTICS<span class="gold">.</span>'], { x: 540, y: 930, size: 112, align: 'center', w: 1000, lh: .95, cls: 'shadow' });
+  T_.oneco = a1(['ONE', 'COMPANY<span class="gold">.</span>'], 1010);
+  T_.ways = a1(['MORE WAYS', 'FORWARD<span class="gold">.</span>'], 1010);
+  // act 2
+  T_.lbl = block(['DIVISION'], { x: 72, y: 190, size: 30, font: '"SL Text"', ls: '.28em', color: 'var(--gold2)' });
+  T_.div = DIVS.map(d => {
+    const n = d.name.length, nameTop = 1352 - n * 100;
+    return {
+      num: block([d.n], { x: 58, y: 300, size: 270, cls: 'num', lh: .8 }),
+      cat: block([d.cat], { x: 74, y: nameTop - 60, size: 33, cls: 'kick', font: '"SL Text"', ls: '.24em', color: 'var(--gold2)' }),
+      name: block(d.name, { x: 70, y: nameTop, size: 106, lh: .95, cls: 'shadow' }),
+      desc: block([d.desc], { x: 104, y: 1378, size: 37, cls: 'desc', font: '"SL Text"', lh: 1.22, ls: '0', color: 'var(--chalk)', w: 800 }),
+      bar: el('div', 'bar', TX, { left: '72px', top: '1392px', width: '0px' }),
+    };
+  });
+  T_.badge = el('div', '', TX); T_.badge.id = 'badge'; T_.badge.textContent = 'OPENING 2027';
+  // act 3
+  T_.more = block(['MORE THAN THE', 'NEXT TRANSACTION<span class="gold">.</span>'], { x: 72, y: 1150, size: 92, lh: .98, cls: 'shadow' });
+  T_.job = block(['IT’S UNDERSTANDING', 'THE JOB BEHIND IT<span class="gold">.</span>'], { x: 72, y: 1150, size: 92, lh: .98, cls: 'shadow' });
+  T_.one2 = block(['ONE'], { x: 540, y: 700, size: 300, align: 'center', w: 1060 });
+  T_.line2 = block(['<span class="gold">LINE.</span>'], { x: 540, y: 960, size: 300, align: 'center', w: 1060 });
+  // logo scene
+  T_.halo = el('div', '', TX, { position: 'absolute', left: '40px', top: '560px', width: '1000px', height: '640px', background: 'radial-gradient(closest-side, rgba(235,145,34,.42), rgba(235,145,34,.12) 55%, rgba(235,145,34,0))', opacity: 0 });
+  T_.logo = el('img', '', TX); T_.logo.id = 'logo'; T_.logo.src = '../../img/logo-wordmark-gold.png'; T_.logo.alt = 'Spear Line';
+  T_.tag1 = block(['ONE LINE<span class="gold">.</span>'], { x: 540, y: 1052, size: 92, align: 'center', w: 1000 });
+  T_.tag2 = block(['<span class="gold">MORE POSSIBILITIES.</span>'], { x: 540, y: 1150, size: 92, align: 'center', w: 1000 });
+  T_.tag3 = block(['TRADING, SUPPLY &amp; LOGISTICS'], { x: 540, y: 1298, size: 30, align: 'center', w: 1000, font: '"SL Text"', ls: '.3em', color: 'var(--chalk2)' });
+  // CTA
+  T_.slogo = el('img', '', TX); T_.slogo.id = 'smallLogo'; T_.slogo.src = '../../img/logo-wordmark-white.png'; T_.slogo.alt = '';
+  T_.cta = block(['TELL US', 'WHAT YOU NEED<span class="gold">.</span>'], { x: 70, y: 420, size: 122, lh: .95, cls: 'shadow' });
+  const card = el('div', '', TX); card.id = 'card';
+  card.innerHTML = '<div class="hd"><span class="dot"></span><span>CALL OR WHATSAPP</span></div><div class="no"><span class="typed"></span><span class="caret"></span></div><div class="alt">Also on +211 920 998 562</div><div class="rule"></div><div class="mail">enquiries@spearline.africa</div><div class="web">spearline.africa</div>';
+  T_.card = card; T_.typed = card.querySelector('.typed'); T_.caret = card.querySelector('.caret'); T_.dot = card.querySelector('.dot');
+  T_.fine = el('div', '', TX); T_.fine.id = 'fine';
+  T_.fine.innerHTML = 'Illustrative footage. Enquiry-led: scope, pricing and arrangements are confirmed in writing. Spear Line Global Limited.';
+  // route nodes
+  const g = $('#rNodes');
+  T_.nodes = [...Array(7)].map((_, i) => {
+    const x = 72 + i * 808 / 6;
+    const ring = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); ring.setAttribute('cx', x); ring.setAttribute('cy', 256); ring.setAttribute('fill', 'none'); ring.setAttribute('stroke', '#F6AD46'); ring.setAttribute('stroke-width', 3); g.appendChild(ring);
+    const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); c.setAttribute('cx', x); c.setAttribute('cy', 256); g.appendChild(c);
+    return { x, c, ring };
+  });
+}
+function fitAll() {
+  T_.hook.forEach(b => fit(b, 860));
+  [T_.trading, T_.supply, T_.logistics, T_.oneco, T_.ways].forEach(b => fit(b, 800));
+  fit(T_.stack, 800);
+  T_.div.forEach(d => fit(d.name, 880));
+  fit(T_.more, 900); fit(T_.job, 900); T_.job.size = T_.more.size = Math.min(T_.job.size, T_.more.size);
+  T_.job.b.style.fontSize = T_.more.b.style.fontSize = T_.more.size + 'px';
+  fit(T_.cta, 900); fit(T_.tag2, 900); T_.tag1.size = T_.tag2.size; T_.tag1.b.style.fontSize = T_.tag2.size + 'px';
+}
+
+// ---------- footage ----------
+function shotAt(t) { for (const s of SH) if (t >= s.t0 && t < s.t1) return s; return null; }
+function shotEnding(T) { for (const s of SH) if (Math.abs(s.t1 - T) < 1e-6) return s; return null; }
+function setSlot(S, shot, t, ex = {}) {
+  if (!shot) { S.el.style.visibility = 'hidden'; return; }
+  S.el.style.visibility = 'visible';
+  const m = META[shot.id];
+  let lt = t - shot.t0;
+  if (shot.freeze != null && t >= shot.freeze) lt = shot.freeze - shot.t0;
+  const st = lt * shot.speed;
+  const idx = Math.max(1, Math.min(m.n, Math.floor(st * m.fps + 1e-6) + 1));
+  const src = `frames/${shot.id}/${String(idx).padStart(4, '0')}.jpg`;
+  const d = shot.t1 - shot.t0, p = clamp(lt / d);
+  let z, tx = shot.dx || 0, ty = 0;
+  if (shot.kb) { const [z0, z1, kx, ky] = shot.kb; z = lerp(z0, z1, p); tx += kx * p; ty += ky * p; }
+  else if (shot.z[0] > shot.z[1]) z = lerp(shot.z[0], shot.z[1], eoX(clamp(lt / Math.min(d, .6))));
+  else z = lerp(shot.z[0], shot.z[1], p);
+  z *= (ex.zm || 1);
+  S.img.style.transform = `translate3d(${(tx + (ex.sx || 0)).toFixed(2)}px,${(ty + (ex.sy || 0)).toFixed(2)}px,0) scale(${z.toFixed(4)})`;
+  S.img.style.filter = ex.filter || 'none';
+  S.el.style.opacity = ex.op ?? 1;
+  if (S.src !== src) { S.src = src; S.img.src = src; pending.push(S.img.decode().catch(() => {})); }
+}
+
+// ---------- gold line ----------
+const GL = [$('#glG'), $('#glM'), $('#gl')], GLP = $('#glP');
+function setLine(pts, draw = 1, op = 1, glow = 1, t = 0) {
+  if (!pts || op <= 0 || draw <= 0) { GL.forEach(p => p.style.opacity = 0); GLP.style.opacity = 0; return; }
+  const d = 'M' + pts.map(q => q[0].toFixed(1) + ' ' + q[1].toFixed(1)).join(' L');
+  GL.forEach((p, i) => {
+    p.setAttribute('d', d);
+    const L = p.getTotalLength() || 1;
+    p.style.strokeDasharray = L + ' ' + (L + 10);
+    p.style.strokeDashoffset = (L * (1 - draw)).toFixed(2);
+    p.style.opacity = (i === 0 ? .7 * glow : i === 1 ? .9 * Math.min(1.2, glow) : 1) * op;
+  });
+  // a bright pulse that travels along the line (start -> end)
+  GLP.setAttribute('d', d);
+  const L = GLP.getTotalLength() || 1, seglen = 160, sp = 2600;
+  const pos = (t * sp) % (L + seglen * 2) - seglen;
+  GLP.style.strokeDasharray = `${seglen} ${L + seglen * 4}`;
+  GLP.style.strokeDashoffset = (-pos).toFixed(1);
+  GLP.style.opacity = draw >= 1 ? .85 * op : 0;
+}
+const V = (x = 540) => [[x, 0], [x, 1920]];
+const mix = (P, Q, p) => P.map((a, i) => [lerp(a[0], Q[i][0], p), lerp(a[1], Q[i][1], p)]);
+function lineAt(t) {
+  if (t < .32) return [V(), eo3(seg(t, 0, .1)), 1 - seg(t, .14, .32)];
+  if (t >= 3.5 && t < 4) return [V(), eo3(seg(t, 3.5, 3.68)), 1, 1 + .6 * (1 - seg(t, 3.5, 3.8))];
+  if (t >= 4 && t < 5) return [mix(V(), [[540, 330], [600, 1920]], eo3(seg(t, 4, 4.2))), 1, 1];
+  if (t >= 5 && t < 8) return [V(), 1, 1, 1 + .5 * (1 - seg(t % 1, 0, .25))];
+  if (t >= 8 && t < 8.3) return [V(), 1 - eio3(seg(t, 8, 8.3)), 1];
+  if (t >= 10 && t < 12) return [[[450, 1920], [540, 250]], eo3(seg(t, 10.05, 10.45)), 1 - seg(t, 11.8, 12)];
+  if (t >= 47 && t < 48) { const h = 960 * eo3(seg(t, 47, 48)); return [[[540, 960 - h], [540, 960 + h]], 1, 1, 1.3]; }
+  if (t >= 48 && t < 50) { const k = Math.floor((t - 48) / .25), u = (t - 48) - k * .25; return [V(), 1, 1, 1 + 1.1 * (1 - seg(u, 0, .12))]; }
+  if (t >= 50 && t < 50.36) { const h = 960 * (1 - eo3(seg(t, 50, 50.34))); return [[[540, 860 - h], [540, 860 + h]], 1, 1, 1.4]; }
+  if (t >= 58.7) return [[[72, 646], [72 + T_.ctaW, 646]], eo3(seg(t, 58.7, 59.2)), 1, 1];
+  return [null, 0, 0];
+}
+
+// ---------- render ----------
+function hideAll() {
+  BLOCKS.forEach(b => b.b.style.opacity = 0);
+  [T_.badge, T_.logo, T_.slogo, T_.card, T_.fine, T_.halo].forEach(e => e.style.opacity = 0);
+  T_.div.forEach(d => d.bar.style.width = '0px');
+}
+function render(t) {
+  pending = [];
+  hideAll();
+  const f = Math.round(t * FPS);
+  // ---- footage
+  const cur = shotAt(t);
+  let shake = { sx: 0, sy: 0 };
+  const sh = (t0, amp, dur) => { if (t >= t0 && t < t0 + dur) { const a = amp * (1 - (t - t0) / dur); shake.sx += (hash(f) - .5) * 2 * a; shake.sy += (hash(f + 77) - .5) * 2 * a; } };
+  sh(0, 10, .3); sh(48, 22, .6); sh(47, 8, .2); sh(47.5, 8, .2); sh(50, 8, .3);
+  let filt = 'none';
+  if (cur && cur.freeze != null && t >= cur.freeze) filt = `saturate(${lerp(1, .15, eo3(seg(t, cur.freeze, cur.freeze + .3)))}) contrast(1.06)`;
+  let op = 1;
+  if (cur && cur.id === 'c1') op = eo3(seg(t, 40, 40.35));
+  if (cur && cur.id === 'lg') { filt = 'brightness(.5) saturate(.85)'; }
+  if (cur && cur.id === 'cta') { filt = `brightness(${lerp(.62, .7, seg(t, 54, 60))})`; }
+  setSlot(A, cur, t, { sx: shake.sx, sy: shake.sy, filter: filt, op });
+  // line wipe between divisions
+  let wipeX = null;
+  for (const Wt of WIPES) if (t >= Wt && t < Wt + WIPE_D) { wipeX = eio3((t - Wt) / WIPE_D) * 1100 - 10; setSlot(B, shotEnding(Wt), t); B.el.style.clipPath = `inset(0 0 0 ${Math.max(0, wipeX)}px)`; }
+  if (wipeX == null) { B.el.style.visibility = 'hidden'; B.el.style.clipPath = 'none'; }
+  const wipe = $('#wipe'); wipe.style.opacity = wipeX == null ? 0 : 1; if (wipeX != null) wipe.style.left = wipeX + 'px';
+  // ---- scrims / overlays
+  const inDiv = t >= 12 && t < 40, inHook = t < 3.5, inA1 = t >= 4 && t < 12;
+  $('#scrimB').style.opacity = inDiv ? 1 : inHook ? .95 : (t >= 40 && t < 46) ? .9 : inA1 ? .55 : (t >= 54) ? 1 : 0;
+  $('#scrimT').style.opacity = inDiv ? .9 : (t >= 54) ? 1 : 0;
+  // black
+  let bk = 0;
+  if (t < .02) bk = 1;
+  if (t >= 3.5 && t < 4) bk = 1;
+  if (t >= 39.5 && t < 40) bk = eio3(seg(t, 39.55, 39.95));
+  if (t >= 47 && t < 48) bk = 1;
+  if (t >= 50 && t < 54) bk = .35;
+  $('#black').style.opacity = bk;
+  // doors (hook open)
+  const dp = eio3(seg(t, .04, .3));
+  $('#doorL').style.transform = `translateX(${-dp * 545}px)`; $('#doorR').style.transform = `translateX(${dp * 545}px)`;
+  $('#doorL').style.opacity = $('#doorR').style.opacity = t < .32 ? 1 : 0;
+  // ---- gold line
+  const [pts, dr, lop, glow] = lineAt(t);
+  setLine(pts, dr, lop, glow ?? 1, t);
+  // ---- route (act 2)
+  const route = $('#route');
+  if (t >= 12 && t < 39.8) {
+    const k = Math.min(6, Math.floor((t - 12) / 4)), u = (t - 12) - k * 4;
+    route.style.opacity = 1 - seg(t, 39.5, 39.8);
+    const base = eo3(seg(t, 12, 12.45));
+    $('#rBase').setAttribute('x2', 72 + 808 * base);
+    const px = lerp(72 + (k - 1) * 808 / 6, 72 + k * 808 / 6, k === 0 ? 1 : eio3(seg(u, 0, .35)));
+    $('#rProg').setAttribute('x2', Math.max(72, px));
+    T_.nodes.forEach((N, i) => {
+      const appear = eo3(seg(t, 12 + i * .05, 12.25 + i * .05));
+      const active = i === k, past = i < k;
+      N.c.setAttribute('r', ((active ? 12 : 7) * appear).toFixed(2));
+      N.c.setAttribute('fill', active || past ? '#EB9122' : '#082F47');
+      N.c.setAttribute('stroke', active || past ? '#FFD08A' : 'rgba(238,245,248,.6)');
+      N.c.setAttribute('stroke-width', active ? 3 : 2);
+      const bp = ((t - 12) % .5) / .5;
+      N.ring.setAttribute('r', active ? (12 + 22 * eo3(bp)).toFixed(2) : 0);
+      N.ring.style.opacity = active ? (1 - bp) * .8 : 0;
+    });
+    T_.lbl.ls[0].s.innerHTML = `DIVISION ${DIVS[k].n} / 07`;
+    show(T_.lbl, t, 12, 39.8, { exit: false });
+  } else route.style.opacity = 0;
+
+  // ---- HOOK
+  if (t < 3.5) {
+    const k = Math.min(6, Math.floor(t / .5)), u = t - k * .5;
+    show(T_.need, t, 0, 3.5, { d: .18, exit: false });
+    show(T_.hook[k], t, k * .5, k * .5 + .5, { d: .12, st: .04, exit: false });
+  }
+  if (t >= 3.5 && t < 4) { show(T_.one1, t, 3.5, 4, { d: .14, exit: false }); show(T_.line1, t, 3.6, 4, { d: .14, exit: false }); }
+  // ---- ACT 1
+  show(T_.trading, t, 4, 5, { d: .16, exit: false });
+  show(T_.supply, t, 5, 6, { d: .16, exit: false });
+  show(T_.logistics, t, 6, 7, { d: .16, exit: false });
+  show(T_.stack, t, 7, 8, { d: .14, st: .06, ex: .12 });
+  show(T_.oneco, t, 8, 10, { d: .26, st: .25, ex: .16 });
+  show(T_.ways, t, 10, 12, { d: .26, st: .25, ex: .16 });
+  // ---- ACT 2
+  if (t >= 12 && t < 40) {
+    const k = Math.min(6, Math.floor((t - 12) / 4)), T0 = 12 + k * 4, u = t - T0, D = T_.div[k], end = k === 6 ? 39.5 : T0 + 4;
+    // numeral: scale + gold fill flash
+    if (show(D.num, t, T0, end, { d: .3, ex: .12 })) {
+      const p = eoX(seg(u, 0, .45));
+      D.num.b.style.transform = `scale(${lerp(1.22, 1, p)})`; D.num.b.style.transformOrigin = '0 0';
+      D.num.ls[0].s.style.color = `rgba(235,145,34,${(.14 + (1 - seg(u, .05, .5)) * .81).toFixed(3)})`;
+    }
+    show(D.cat, t, T0 + .06, end, { d: .25, ex: .12 });
+    show(D.name, t, T0 + .1, end, { d: .28, st: .07, ex: .14 });
+    if (u >= 2.0) {
+      show(D.desc, t, T0 + 2.02, end, { d: .3, ex: .12 });
+      D.bar.style.height = '62px'; D.bar.style.width = (6 * eo3(seg(u, 2.0, 2.2)) * (1 - seg(t, end - .12, end))) + 'px';
+    }
+    if (DIVS[k].badge && u >= 2.3) {
+      const bp = eo3(seg(u, 2.3, 2.6));
+      T_.badge.style.opacity = bp * (1 - seg(t, end - .12, end));
+      T_.badge.style.transform = `translateY(${(1 - bp) * 20}px)`; T_.badge.style.top = '598px';
+    }
+  }
+  // ---- ACT 3
+  show(T_.more, t, 40.25, 42.9, { d: .4, st: .18, ex: .22 });
+  show(T_.job, t, 43.0, 45.85, { d: .4, st: .18, ex: .2 });
+  if (t >= 47 && t < 48) {
+    show(T_.one2, t, 47, 48, { d: .1, exit: false });
+    if (t >= 47.5) show(T_.line2, t, 47.5, 48, { d: .1, exit: false });
+    const s = 1 + .04 * (1 - eo3(seg(t % .5, 0, .25)));
+    T_.one2.b.style.transform = T_.line2.b.style.transform = `scale(${s})`;
+  }
+  // ---- LOGO
+  if (t >= 50 && t < 54) {
+    const lp = eo5(seg(t, 50.12, 50.62));
+    T_.logo.style.opacity = 1;
+    T_.halo.style.opacity = (.55 * eo3(seg(t, 50.1, 50.8)) * (1 - seg(t, 53.75, 54))).toFixed(3);
+    T_.logo.style.clipPath = `inset(0 ${((1 - lp) * 100).toFixed(2)}% 0 0)`;
+    const out = eio3(seg(t, 53.75, 54));
+    T_.logo.style.transform = `scale(${lerp(1.05, 1, eo3(seg(t, 50.12, 51.2))) * (1 + out * .08)})`;
+    T_.logo.style.filter = `drop-shadow(0 0 ${(30 * (1 - seg(t, 50.3, 51.4))).toFixed(1)}px rgba(246,173,70,.8))`;
+    show(T_.tag1, t, 51.0, 54, { d: .3, ex: .2 });
+    show(T_.tag2, t, 51.5, 54, { d: .3, ex: .2 });
+    show(T_.tag3, t, 52.4, 54, { d: .4, ex: .2 });
+  }
+  // ---- CTA
+  if (t >= 54) {
+    const sp = eo3(seg(t, 54, 54.4));
+    T_.slogo.style.opacity = sp; T_.slogo.style.transform = `translateY(${(1 - sp) * -20}px)`;
+    show(T_.cta, t, 54.05, 61, { d: .35, st: .18, exit: false });
+    const cp = eob(seg(t, 54.75, 55.15));
+    T_.card.style.opacity = clamp(seg(t, 54.75, 54.95));
+    T_.card.style.transform = `translateY(${(1 - cp) * 60}px) scale(${lerp(.94, 1, cp)})`;
+    const num = '+256 708 735 878', nch = Math.round(num.length * seg(t, 55.05, 55.75));
+    T_.typed.textContent = num.slice(0, nch);
+    T_.caret.style.opacity = (t < 55.75 || Math.floor((t - 55.75) / .4) % 2 === 0) && t < 57.4 ? 1 : 0;
+    const dp2 = (t - 54) % 1; T_.dot.style.boxShadow = `0 0 0 ${(14 * dp2).toFixed(1)}px rgba(74,222,128,${(.55 * (1 - dp2)).toFixed(2)})`;
+    T_.fine.style.opacity = seg(t, 55.6, 56.1) * .95;
+  }
+  // ---- light leak / burst / flash
+  let leakOp = 0, lx = 540, ly = 960;
+  const leak = (t0, d, x0, x1, y, a) => { if (t >= t0 && t < t0 + d) { const p = (t - t0) / d; leakOp = Math.max(leakOp, a * Math.sin(Math.PI * p)); lx = lerp(x0, x1, p); ly = y; } };
+  leak(3.92, .5, -200, 900, 700, .85); leak(11.9, .55, 1200, 100, 1100, .8); leak(39.9, .9, -300, 700, 1300, .55); leak(53.85, .6, 1300, 200, 600, .8); leak(23.48, .3, 300, 800, 1000, .5);
+  const LK = $('#leak');
+  LK.style.opacity = leakOp;
+  LK.style.background = `radial-gradient(900px 1300px at ${lx}px ${ly}px, rgba(255,196,110,.95), rgba(235,145,34,.55) 35%, rgba(235,120,30,0) 70%)`;
+  let bu = 0; const burst = (t0, d, a) => { if (t >= t0 && t < t0 + d) bu = Math.max(bu, a * (1 - eo3((t - t0) / d))); };
+  burst(50, .7, 1); burst(48, .45, .7); burst(3.5, .3, .5);
+  const BU = $('#burst'); BU.style.opacity = bu; BU.style.background = 'radial-gradient(700px 700px at 540px 860px, rgba(255,226,176,1), rgba(246,173,70,.6) 30%, rgba(235,145,34,0) 70%)';
+  let fl = 0; const flash = (t0, d, a) => { if (t >= t0 && t < t0 + d) fl = Math.max(fl, a * (1 - (t - t0) / d)); };
+  flash(23.5, .16, .85); flash(47, .1, .5); flash(47.5, .1, .5); flash(48, .12, 1); flash(50, .12, .45); flash(54, .12, .35); flash(4, .08, .3); flash(12, .1, .4);
+  for (let k = 1; k < 8; k++) flash(48 + k * .25, .09, .32);
+  for (let k = 0; k < 8; k++) flash(46 + k * .125, .05, .3);
+  $('#flash').style.opacity = fl;
+  // grain
+  const gx = Math.floor(hash(f * 3.1) * 128), gy = Math.floor(hash(f * 7.7) * 128);
+  $('#grain').style.transform = `translate(${gx}px,${gy}px)`;
+  return Promise.all(pending);
+}
+
+async function init() {
+  [EDL, META] = await Promise.all([fetch('edl.json').then(r => r.json()), fetch('frames/meta.json').then(r => r.json())]);
+  SH = EDL.shots;
+  build();
+  await document.fonts.ready;
+  await Promise.all([...document.images].map(i => i.decode().catch(() => {})));
+  fitAll();
+  // measured width of the CTA headline's second line, for the final underline
+  T_.ctaW = Math.min(840, T_.cta.ls[1].s.getBoundingClientRect().width);
+}
+window.__ready = init();
+window.__render = t => render(t);
+const q = new URLSearchParams(location.search);
+if (q.has('t')) window.__ready.then(() => render(parseFloat(q.get('t'))));
+else if (!q.has('capture')) {
+  window.__ready.then(() => { const t0 = performance.now(); const tick = () => { const t = ((performance.now() - t0) / 1000) % DUR; render(t); requestAnimationFrame(tick); }; tick(); });
+}
+</script>
+</body>
+</html>

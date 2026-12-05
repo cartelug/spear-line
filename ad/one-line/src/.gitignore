@@ -1,0 +1,11 @@
+# Licensed stock media and generated files stay out of the repo (see ../CREDITS.md to fetch them).
+# No trailing slashes, so these also match symlinked folders.
+/clips
+/sfx
+/frames
+/out
+/out16
+*.wav
+*.mp3
+spear.cube
+edl.json
