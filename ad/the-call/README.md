@@ -4,7 +4,7 @@ A 60-second vertical ad for TikTok, Instagram Reels, YouTube Shorts and WhatsApp
 
 | File | What it's for |
 | --- | --- |
-| `spear-line-the-call-60s-1080x1920.mp4` | The film: 1080 × 1920, 60 fps, 60 s, H.264 at 8 Mbps with 256 kbps AAC, −14 LUFS. TikTok, Reels, Shorts, Facebook and paid social. |
+| `spear-line-the-call-60s-1080x1920.mp4` | The film: 1080 × 1920, 60 fps, 60 s, H.264 at 8 Mbps with 256 kbps AAC, about −15 LUFS with 1.5 dB of true-peak headroom. TikTok, Reels, Shorts, Facebook and paid social. |
 | `spear-line-the-call-60s-whatsapp-720x1280.mp4` | The same film at 720 × 1280 and 30 fps, under 16 MB, to send in chats and post to WhatsApp Status. |
 | `spear-line-the-call-16s-1080x1920.mp4` | A 16-second cut: the call, the answer, then the wordmark and the call again. Stories, Status and pre-roll. |
 | `poster.jpg` | Cover still. |
@@ -46,7 +46,7 @@ The film is a canvas animation that's a pure function of time: `window.seek(t)` 
 
 - **Footage:** `src/shots.json` lists every shot's clip, in-point and crop. `src/extract.py` cuts graded 1080 × 1920 frames to `assets/frames/`, through the same 3D LUT as "One Line" (`src/mklut.py`). The two slowed shots are motion-interpolated to 60 fps first. `film.js` loads frames as it needs them, and each frame waits until its images have decoded.
 - **Motion:** closed-form springs for type and the number reels, log-space zooms, whips with both shots on screen, and line wipes along the brand's gold line.
-- **Sound:** `src/score.py` edits the track and writes the beat grid (`beats.json`). Every visual accent in `film.js` (`HITS`) has its own synthesised sound, so the sound can't drift from the picture. The ring is a two-note trill in the track's key. The mix is mastered to −14 LUFS and −1 dBTP.
+- **Sound:** `src/score.py` edits the track and writes the beat grid (`beats.json`). Every visual accent in `film.js` (`HITS`) has its own synthesised sound, so the sound can't drift from the picture. The ring is a two-note trill in the track's key. The mix is mastered to −14 LUFS and −1 dBTP, and goes into the files 1 dB lower (2 dB for WhatsApp) so the AAC encode can't clip.
 - **Encode:** `src/deliver.sh` makes the three files: two-pass H.264 with BT.709 tags and fast-start.
 
 ## Rebuilding
