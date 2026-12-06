@@ -1,0 +1,6 @@
+# Licensed Mixkit media and everything derived from it stays out of git
+/clips
+/assets/frames
+/audio
+/src/__pycache__
+/src/spear.cube
