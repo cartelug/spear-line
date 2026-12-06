@@ -21,14 +21,18 @@ def cue(T, name, anchor, gain):
     if s0 > 0:  # short fade-in when the head was trimmed
         f = min(n, int(.004 * SR)); seg[:f] *= np.linspace(0, 1, f)[:, None]
     mix[i0:i0 + n] += seg
-# Cues below are in film time; ad() maps them to the ad's clock (edl.py): two seconds later until the human
-# beat, which is two seconds shorter, so from 46 s the clocks agree.
-ad = lambda t: t + 2 if t < 44 else t
-fc = lambda t, *a: cue(ad(t), *a)
-# brand intro (ad time): the wordmark hit, the number popping in, the doors shutting into the hook
+# Cues below are in film time; ad() maps them to the ad's clock (edl.py): four seconds later until film 8 s,
+# two seconds later from film 10 s to 44 s, and the same from 46 s. Film 8-10 and 44-46 are not in the ad.
+ad = lambda t: t + 4 if t < 8 else (t + 2 if 10 <= t < 44 else (t if t >= 46 else None))
+def fc(t, *a):
+    if ad(t) is not None: cue(ad(t), *a)
+# brand intro (ad time): the wordmark hit, the call card, the number dialling in, the underline, the doors
 cue(0.0, '2908', 1.0, -5); cue(0.0, '563', .15, -5)
-cue(0.86, '2354', .06, -12)
-cue(1.98, '3115', .11, -12)
+cue(.82, '1490', .74, -14)
+for k in range(5): cue(1.0 + k * .11, '3115', .11, -22)
+cue(1.55, '2358', .04, -11)
+cue(1.62, '3120', .05, -10)
+cue(3.96, '3115', .11, -12)
 fc(0.0, '563', .15, -2); fc(0.0, '3115', 0.0, -10)
 alt = [('3115', .11), ('166', .28)]
 for k, T in enumerate([.5, 1, 1.5, 2, 2.5, 3]):

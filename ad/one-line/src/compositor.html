@@ -53,6 +53,13 @@ svg.ov{position:absolute;left:0;top:0;overflow:visible}
 #card .caret{display:inline-block;width:6px;height:80px;background:var(--gold);margin-left:6px;vertical-align:-8px}
 #fine{position:absolute;left:72px;top:1482px;width:820px;font-family:"SL Fine";font-size:23px;line-height:1.3;color:rgba(201,220,229,.78);white-space:normal}
 #smallLogo{position:absolute;left:64px;top:232px;width:330px}
+#ipill{position:absolute;left:110px;top:1150px;width:860px;height:212px;border-radius:32px;background:linear-gradient(160deg,rgba(13,63,92,.9),rgba(6,31,48,.92));border:2px solid rgba(246,173,70,.55);box-shadow:0 26px 70px rgba(0,0,0,.45);overflow:hidden;text-align:center}
+#ipill .hd{position:absolute;left:0;right:0;top:30px;display:flex;justify-content:center;align-items:center;gap:16px;font-family:"SL Text";font-size:32px;letter-spacing:.24em;color:var(--gold2)}
+#ipill .dot{width:16px;height:16px;border-radius:50%;background:#4ADE80}
+#ipill .no{position:absolute;left:0;right:0;top:82px;font-family:"SL Display";font-size:88px;letter-spacing:-.01em;color:#fff;white-space:nowrap}
+#ipill .caret{display:inline-block;width:6px;height:76px;background:var(--gold);margin-left:6px;vertical-align:-8px}
+#ipill .sweep{position:absolute;inset:0;background:linear-gradient(100deg,rgba(255,208,138,0) 35%,rgba(255,208,138,.22) 50%,rgba(255,208,138,0) 65%);background-size:300% 100%}
+#shine{position:absolute;width:860px;height:287px;-webkit-mask:url(../../img/logo-wordmark-gold.png) center/100% 100% no-repeat;mask:url(../../img/logo-wordmark-gold.png) center/100% 100% no-repeat;background:linear-gradient(105deg,rgba(255,255,255,0) 38%,rgba(255,248,230,.95) 50%,rgba(255,255,255,0) 62%);background-size:320% 100%;opacity:0}
 #smallLogo.bug{filter:drop-shadow(0 2px 14px rgba(2,10,16,.55))}
 #lbl{position:absolute;left:72px;top:203px;font-family:"SL Text";font-size:25px;letter-spacing:.26em;color:var(--gold2)}
 </style>
@@ -89,7 +96,7 @@ svg.ov{position:absolute;left:0;top:0;overflow:visible}
   <div class="fx" id="grain"></div>
 </div>
 <script>
-const W = 1080, H = 1920, FPS = 24, DUR = 60;
+const W = 1080, H = 1920, FPS = 60, DUR = 60;
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const lerp = (a, b, p) => a + (b - a) * p;
 const seg = (t, a, b) => clamp((t - a) / (b - a));
@@ -157,7 +164,7 @@ function build() {
   T_.logistics = a1(['LOGISTICS<span class="gold">.</span>']);
   T_.stack = block(['TRADING<span class="gold">.</span>', 'SUPPLY<span class="gold">.</span>', 'LOGISTICS<span class="gold">.</span>'], { x: 540, y: 930, size: 112, align: 'center', w: 1000, lh: .95, cls: 'shadow' });
   T_.oneco = a1(['ONE', 'COMPANY<span class="gold">.</span>'], 1010);
-  T_.ways = a1(['MORE WAYS', 'FORWARD<span class="gold">.</span>'], 1010);
+  T_.ways = a1(['ONE COMPANY<span class="gold">.</span>', 'MORE WAYS', 'FORWARD<span class="gold">.</span>'], 930);
   // act 2
   T_.lbl = block(['DIVISION'], { x: 72, y: 190, size: 30, font: '"SL Text"', ls: '.28em', color: 'var(--gold2)' });
   T_.div = DIVS.map(d => {
@@ -183,10 +190,12 @@ function build() {
   T_.tag2 = block(['<span class="gold">MORE POSSIBILITIES.</span>'], { x: 540, y: 1150, size: 92, align: 'center', w: 1000 });
   T_.tag3 = block(['TRADING, SUPPLY &amp; LOGISTICS'], { x: 540, y: 1298, size: 30, align: 'center', w: 1000, font: '"SL Text"', ls: '.3em', color: 'var(--chalk2)' });
   // intro: the company first
-  T_.iKick = block(['TRADING · SUPPLY · LOGISTICS'], { x: 540, y: 1076, size: 40, align: 'center', w: 1000, font: '"SL Text"', ls: '.3em', color: 'var(--gold2)', cls: 'shadow' });
-  T_.iWeb = block(['spearline.africa'], { x: 540, y: 1150, size: 96, align: 'center', w: 1000, cls: 'shadow' });
-  T_.iTelK = block(['CALL OR WHATSAPP'], { x: 540, y: 1290, size: 32, align: 'center', w: 1000, font: '"SL Text"', ls: '.26em', color: 'var(--chalk2)', cls: 'shadow' });
-  T_.iTel = block(['<span class="gold">+256 708 735 878</span>'], { x: 540, y: 1336, size: 78, align: 'center', w: 1000, cls: 'shadow' });
+  T_.iKick = block(['TRADING · SUPPLY · LOGISTICS'], { x: 540, y: 936, size: 40, align: 'center', w: 1000, font: '"SL Text"', ls: '.3em', color: 'var(--gold2)', cls: 'shadow' });
+  T_.iWeb = block(['spearline.africa'], { x: 540, y: 1004, size: 96, align: 'center', w: 1000, cls: 'shadow' });
+  const ip = el('div', '', TX); ip.id = 'ipill';
+  ip.innerHTML = '<div class="sweep"></div><div class="hd"><span class="dot"></span><span>CALL OR WHATSAPP</span></div><div class="no"><span class="typed"></span><span class="caret"></span></div>';
+  T_.ipill = ip; T_.iTyped = ip.querySelector('.typed'); T_.iCaret = ip.querySelector('.caret'); T_.iDot = ip.querySelector('.dot'); T_.iSweep = ip.querySelector('.sweep');
+  T_.shine = el('div', '', TX); T_.shine.id = 'shine';
   // CTA
   T_.slogo = el('img', '', TX); T_.slogo.id = 'smallLogo'; T_.slogo.src = '../../img/logo-wordmark-white.png'; T_.slogo.alt = '';
   T_.cta = block(['TELL US', 'WHAT YOU NEED<span class="gold">.</span>'], { x: 70, y: 420, size: 122, lh: .95, cls: 'shadow' });
@@ -277,23 +286,31 @@ function lineAt(t) {
 // ---------- render ----------
 function hideAll() {
   BLOCKS.forEach(b => b.b.style.opacity = 0);
-  [T_.badge, T_.logo, T_.slogo, T_.card, T_.fine, T_.halo].forEach(e => e.style.opacity = 0);
+  [T_.badge, T_.logo, T_.slogo, T_.card, T_.fine, T_.halo, T_.ipill, T_.shine].forEach(e => e.style.opacity = 0);
   T_.div.forEach(d => d.bar.style.width = '0px');
 }
-// Ad time -> film time: a two-second brand intro (film -2..0) comes first, and the human beat is two seconds
-// shorter, so the clocks meet again at 46 s (see edl.py).
-const INTRO = 2, CUT_AT = 46;
-const filmTime = T => T < CUT_AT ? T - INTRO : T;
+// Ad time -> film time (see edl.py): a four-second brand intro (film -4..0) comes first; film 8-10 and 44-46
+// are left out, so the clocks meet again at 46 s.
+const INTRO = 4;
+const filmTime = T => T < 12 ? T - 4 : T < 46 ? T - 2 : T;
+// a light sweeping across the gold wordmark
+function shine(t, t0, top, xf) {
+  const p = seg(t, t0, t0 + .7);
+  if (p <= 0 || p >= 1) return;
+  const S = T_.shine; S.style.opacity = 1; S.style.left = '110px'; S.style.top = top + 'px'; S.style.transform = xf || 'none';
+  S.style.backgroundPosition = `${(100 - eio3(p) * 100).toFixed(2)}% 0`;
+}
 function render(T) {
   pending = [];
   hideAll();
   const t = filmTime(T);
   if (t < 0) return renderIntro(t);
+  T_.logo.style.top = '745px';
   // the small wordmark rides through the hook, the roads and the human beat
   const bug = t < 3.5 ? seg(t, .3, .55) * (1 - seg(t, 3.4, 3.5)) : t < 12 ? seg(t, 4.05, 4.3) * (1 - seg(t, 11.6, 11.85)) : (t >= 40 && t < 44) ? seg(t, 40.3, 40.6) * (1 - seg(t, 43.75, 43.95)) : 0;
   if (bug > 0) { T_.slogo.classList.add('bug'); T_.slogo.style.opacity = bug.toFixed(3); T_.slogo.style.transform = 'none'; }
   else T_.slogo.classList.remove('bug');
-  const f = Math.round(t * FPS);
+  const f = Math.round(t * 24);
   // ---- footage
   const cur = shotAt(t);
   let shake = { sx: 0, sy: 0 };
@@ -366,8 +383,7 @@ function render(T) {
   show(T_.supply, t, 5, 6, { d: .16, exit: false });
   show(T_.logistics, t, 6, 7, { d: .16, exit: false });
   show(T_.stack, t, 7, 8, { d: .14, st: .06, ex: .12 });
-  show(T_.oneco, t, 8, 10, { d: .26, st: .25, ex: .16 });
-  show(T_.ways, t, 10, 12, { d: .26, st: .25, ex: .16 });
+  show(T_.ways, t, 10, 12, { d: .3, st: .2, ex: .16 });
   // ---- ACT 2
   if (t >= 12 && t < 40) {
     const k = Math.min(6, Math.floor((t - 12) / 4)), T0 = 12 + k * 4, u = t - T0, D = T_.div[k], end = k === 6 ? 39.5 : T0 + 4;
@@ -402,11 +418,12 @@ function render(T) {
   if (t >= 50 && t < 54) {
     const lp = eo5(seg(t, 50.12, 50.62));
     T_.logo.style.opacity = 1;
-    T_.halo.style.opacity = (.55 * eo3(seg(t, 50.1, 50.8)) * (1 - seg(t, 53.75, 54))).toFixed(3);
+    T_.halo.style.top = '560px'; T_.halo.style.opacity = (.55 * eo3(seg(t, 50.1, 50.8)) * (1 - seg(t, 53.75, 54))).toFixed(3);
     T_.logo.style.clipPath = `inset(0 ${((1 - lp) * 100).toFixed(2)}% 0 0)`;
     const out = eio3(seg(t, 53.75, 54));
     T_.logo.style.transform = `scale(${lerp(1.05, 1, eo3(seg(t, 50.12, 51.2))) * (1 + out * .08)})`;
     T_.logo.style.filter = `drop-shadow(0 0 ${(30 * (1 - seg(t, 50.3, 51.4))).toFixed(1)}px rgba(246,173,70,.8))`;
+    shine(t, 51.0, 745, T_.logo.style.transform);
     show(T_.tag1, t, 51.0, 54, { d: .3, ex: .2 });
     show(T_.tag2, t, 51.5, 54, { d: .3, ex: .2 });
     show(T_.tag3, t, 52.4, 54, { d: .4, ex: .2 });
@@ -447,38 +464,52 @@ function render(T) {
 }
 
 function renderIntro(t) {
-  const u = t + INTRO, f = Math.round(t * FPS);
-  // footage: the city at night, pushed in and dimmed like the wordmark scene at 50 s
+  // u runs 0..4 s. 0-0.6 the line becomes the wordmark; 0.6-1.0 what the company does and its address;
+  // 1.0-1.55 the number dials in; it then holds, fully readable, until the doors shut at 3.7-3.98.
+  const u = t + INTRO, f = Math.round(t * 24);
   let shake = { sx: 0, sy: 0 };
   if (u < .3) { const a = 10 * (1 - u / .3); shake = { sx: (hash(f) - .5) * 2 * a, sy: (hash(f + 77) - .5) * 2 * a }; }
-  setSlot(A, shotAt(t), t, { sx: shake.sx, sy: shake.sy, filter: 'brightness(.52) saturate(.9)' });
+  setSlot(A, shotAt(t), t, { sx: shake.sx, sy: shake.sy, filter: 'brightness(.5) saturate(.9)' });
   B.el.style.visibility = 'hidden'; B.el.style.clipPath = 'none';
   $('#wipe').style.opacity = 0; $('#route').style.opacity = 0;
-  $('#scrimB').style.opacity = .7; $('#scrimT').style.opacity = 0;
+  $('#scrimB').style.opacity = .75; $('#scrimT').style.opacity = .35;
   $('#black').style.opacity = u < .02 ? 1 : .3 + .7 * (1 - eo3(seg(u, .02, .3)));
-  // doors slide shut at the end, so the hook opens out of them exactly as before
-  const dc = eio3(seg(u, 1.74, 1.98));
+  const dc = eio3(seg(u, 3.7, 3.98));
   $('#doorL').style.transform = `translateX(${-(1 - dc) * 545}px)`; $('#doorR').style.transform = `translateX(${(1 - dc) * 545}px)`;
-  $('#doorL').style.opacity = $('#doorR').style.opacity = u >= 1.74 ? 1 : 0;
+  $('#doorL').style.opacity = $('#doorR').style.opacity = u >= 3.7 ? 1 : 0;
   // the gold line drops full height, then collapses into the wordmark
-  if (u < .42) { const h = 960 * (1 - eo3(seg(u, .12, .4))); setLine([[540, 888 - h], [540, 888 + h]], eo3(seg(u, 0, .1)), 1, 1.4, t); }
+  const LY = 743;
+  if (u < .42) { const h = 960 * (1 - eo3(seg(u, .12, .4))); setLine([[540, LY - h], [540, LY + h]], eo3(seg(u, 0, .1)), 1, 1.4, t); }
+  // ... and comes back to underline the number once it has dialled in
+  else if (u >= 1.62) setLine([[200, 1400], [880, 1400]], eo3(seg(u, 1.62, 2.0)), 1 - seg(u, 3.55, 3.7), 1, t);
   else setLine(null);
-  // wordmark
+  // wordmark, with a slow push and a light sweep
   const lp = eo5(seg(u, .2, .62));
-  T_.logo.style.opacity = 1;
-  T_.halo.style.opacity = (.55 * eo3(seg(u, .2, .8))).toFixed(3);
+  T_.logo.style.top = '600px'; T_.logo.style.opacity = 1;
+  T_.halo.style.top = '415px'; T_.halo.style.opacity = (.55 * eo3(seg(u, .2, .8))).toFixed(3);
   T_.logo.style.clipPath = `inset(0 ${((1 - lp) * 100).toFixed(2)}% 0 0)`;
-  T_.logo.style.transform = `scale(${lerp(1.05, 1, eo3(seg(u, .2, 1.3)))})`;
+  const lx = `scale(${(lerp(1.05, 1, eo3(seg(u, .2, 1.3))) * (1 + .02 * seg(u, 1.3, 3.7))).toFixed(4)})`;
+  T_.logo.style.transform = lx;
   T_.logo.style.filter = `drop-shadow(0 0 ${(30 * (1 - seg(u, .4, 1.4))).toFixed(1)}px rgba(246,173,70,.8))`;
-  // what the company does, and how to reach it
-  show(T_.iKick, t + 2, .5, 2.1, { d: .28, exit: false });
-  show(T_.iWeb, t + 2, .64, 2.1, { d: .28, exit: false });
-  show(T_.iTelK, t + 2, .8, 2.1, { d: .25, exit: false });
-  show(T_.iTel, t + 2, .86, 2.1, { d: .28, exit: false });
+  shine(u, 1.15, 600, lx); shine(u, 2.9, 600, lx);
+  // what the company does, and where
+  show(T_.iKick, u, .55, 4.1, { d: .3, exit: false });
+  show(T_.iWeb, u, .7, 4.1, { d: .3, exit: false });
+  // the call card: rises in, the number dials in digit by digit, then a pulse of light runs across it
+  const cp = eob(seg(u, .82, 1.15));
+  T_.ipill.style.opacity = clamp(seg(u, .82, .98));
+  T_.ipill.style.transform = `translateY(${((1 - cp) * 50).toFixed(2)}px) scale(${lerp(.94, 1, cp).toFixed(4)})`;
+  T_.ipill.style.borderColor = `rgba(246,173,70,${(.55 + .45 * (1 - seg(u, 1.55, 2.3)) * (u >= 1.55 ? 1 : 0)).toFixed(3)})`;
+  const num = '+256 708 735 878', nch = Math.round(num.length * seg(u, 1.0, 1.55));
+  T_.iTyped.textContent = num.slice(0, nch);
+  T_.iCaret.style.opacity = u < 1.55 || (Math.floor((u - 1.55) / .4) % 2 === 0 && u < 2.75) ? 1 : 0;
+  const dp = (u % 1); T_.iDot.style.boxShadow = `0 0 0 ${(12 * dp).toFixed(1)}px rgba(74,222,128,${(.55 * (1 - dp)).toFixed(2)})`;
+  T_.iSweep.style.backgroundPosition = `${(100 - eio3(seg(u, 1.6, 2.3)) * 100).toFixed(2)}% 0`;
+  T_.iSweep.style.opacity = u >= 1.6 && u < 2.3 ? 1 : 0;
   // light
   $('#leak').style.opacity = 0;
   const bu = u < .7 ? 1 - eo3(u / .7) : 0;
-  const BU = $('#burst'); BU.style.opacity = bu; BU.style.background = 'radial-gradient(700px 700px at 540px 888px, rgba(255,226,176,1), rgba(246,173,70,.6) 30%, rgba(235,145,34,0) 70%)';
+  const BU = $('#burst'); BU.style.opacity = bu; BU.style.background = `radial-gradient(700px 700px at 540px ${LY}px, rgba(255,226,176,1), rgba(246,173,70,.6) 30%, rgba(235,145,34,0) 70%)`;
   $('#flash').style.opacity = u >= .02 && u < .14 ? .3 * (1 - (u - .02) / .12) : 0;
   const gx = Math.floor(hash(f * 3.1) * 128), gy = Math.floor(hash(f * 7.7) * 128);
   $('#grain').style.transform = `translate(${gx}px,${gy}px)`;

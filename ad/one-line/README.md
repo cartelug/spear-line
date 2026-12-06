@@ -4,9 +4,9 @@ A 60-second vertical ad for TikTok, Instagram Reels, YouTube Shorts and WhatsApp
 
 | File | What it's for |
 | --- | --- |
-| `spear-line-one-line-60s-tiktok-1080x1920.mp4` | The film: 1080 × 1920, 24 fps, 60 s, H.264 at 6 Mbps with 256 kbps AAC, about −14 LUFS. For TikTok, Reels, Shorts, Facebook and paid social. |
-| `spear-line-one-line-60s-whatsapp-720x1280.mp4` | The same film at 720 × 1280 and 15 MB, to send in chats and post to WhatsApp Status. |
-| `spear-line-one-line-16s-1080x1920.mp4` | A 16-second cut: the brand card, the hook, then "ONE LINE.", the drop, the wordmark and the call to action. Use it for Stories, Status and pre-roll, or anywhere 60 seconds is too long. |
+| `spear-line-one-line-60s-tiktok-1080x1920.mp4` | The film: 1080 × 1920, 60 fps, 60 s, H.264 at 8 Mbps with 256 kbps AAC, about −14 LUFS. For TikTok, Reels, Shorts, Facebook and paid social. |
+| `spear-line-one-line-60s-whatsapp-720x1280.mp4` | The same film at 720 × 1280, 30 fps and 15 MB, to send in chats and post to WhatsApp Status. |
+| `spear-line-one-line-16s-1080x1920.mp4` | A 16-second cut: the brand card, then the drop, the wordmark and the call to action. Use it for Stories, Status and pre-roll, or anywhere 60 seconds is too long. |
 | `poster.jpg` | Cover still (the wordmark at 52.8 s). |
 | `CREDITS.md` | Every clip, the music and the sound effects, with what their licences allow. |
 | `src/` | The build: compositor, edit list, grade, sound and encode scripts. |
@@ -15,7 +15,7 @@ A 60-second vertical ad for TikTok, Instagram Reels, YouTube Shorts and WhatsApp
 
 The brand line, "One line. More possibilities.", is made literal: a gold line runs through the whole film.
 
-- **The brand card** opens on it: the line drops and collapses into the wordmark.
+- **The brand card** opens on it: the line drops and collapses into the wordmark, then underlines the phone number.
 - **The hook** is a hairline through it.
 - **The roads:** the line lands on the centre line of real roads and bridges, and every shot is reframed so that it never breaks across a cut.
 - **The divisions:** it becomes the route bar that carries the seven divisions.
@@ -24,7 +24,7 @@ The brand line, "One line. More possibilities.", is made literal: a gold line ru
 - **The wordmark:** it collapses into the wordmark.
 - **The end card:** it underlines the phone number.
 
-The film opens on the company itself, so anyone who swipes away after two seconds still knows who it was and how to reach them: the Spear Line wordmark, "Trading · Supply · Logistics", spearline.africa and the phone and WhatsApp number. The small white wordmark then stays in the corner through the hook and the roads.
+The film opens on the company itself, for four seconds, so anyone who swipes away early still knows who it was and how to reach them: the Spear Line wordmark, "Trading · Supply · Logistics" and spearline.africa, then a call card where +256 708 735 878 dials in digit by digit and holds for over two seconds. The small white wordmark then stays in the corner through the hook and the roads.
 
 The hook then starts from the viewer's need. Seven questions in three and a half seconds: need a vehicle? Building materials? Food and beverages? Cargo moved? A property? A website? Fitness? Viewers recognise their own need before they know who's asking. Then comes the answer: one company, one line.
 
@@ -32,10 +32,10 @@ The hook then starts from the viewer's need. Seven questions in three and a half
 
 | Time | Beat |
 | --- | --- |
-| 0–2 s | The company first: the gold line collapses into the wordmark over a city at night, with "Trading · Supply · Logistics", spearline.africa and "Call or WhatsApp +256 708 735 878". Doors close on it. |
-| 2–5.5 s | The doors open on the hook: "NEED…" and seven questions on seven shots, one per beat. |
-| 5.5–6 s | "ONE / LINE." on black as the gold line drops down the screen. |
-| 6–14 s | The line rides real roads and bridges, shot to shot: "Trading." "Supply." "Logistics." "One company." "More ways forward." |
+| 0–4 s | The company first: the gold line collapses into the wordmark over a city at night and a light sweeps across it. "Trading · Supply · Logistics" and spearline.africa rise in, then a call card: "Call or WhatsApp", the number dialling in, the gold line underlining it. Doors close on it. |
+| 4–7.5 s | The doors open on the hook: "NEED…" and seven questions on seven shots, one per beat. |
+| 7.5–8 s | "ONE / LINE." on black as the gold line drops down the screen. |
+| 8–14 s | The line rides real roads and bridges, shot to shot: "Trading." "Supply." "Logistics." "One company. More ways forward." |
 | 14–42 s | The seven divisions, four seconds each. The first shot shows the number and name; the second shot shows the description from the site. A route bar along the top fills one stop per division. A freeze-frame hits the beat at 25.5 s, and hospitality carries "Opening 2027". |
 | 42–46 s | The human moment: one man on his phone. "More than the next transaction." "It's understanding the job behind it." |
 | 46–47 s | Strobe: eight shots in one second. |
@@ -44,7 +44,7 @@ The hook then starts from the viewer's need. Seven questions in three and a half
 | 50–54 s | The line collapses into the wordmark over a city at night: "One line. More possibilities." "Trading, supply & logistics". |
 | 54–60 s | "Tell us what you need." Call or WhatsApp +256 708 735 878 (typed in on the beat), +211 920 998 562, enquiries@spearline.africa, spearline.africa, then the fine print. |
 
-The 16-second cut joins the brand card and the first second of the hook to the film from 47 s onwards. The join falls on the same beat of the bar on both sides, so the music carries straight on.
+The 16-second cut joins the four-second brand card to the drop at 48 s. Both sides of the join are bar lines, so the music carries straight on.
 
 ## Copy and claims
 
@@ -72,12 +72,12 @@ The music licence limits where the film can run: **anywhere online, including pa
   - Mukta Regular for the fine print, which stays legible at 720p.
 
   They were picked from 108 open-licence families by measuring how closely each one's letters overlap the original's at the same cap height, then checked by eye on real frames. The `@font-face` rules in the compositor scale each font to the cap height of the one it replaces and keep that font's line spacing, so every line sits where the layout put it.
-- **Compositor:** `src/compositor.html` draws any moment of the film from `window.__render(t)`. The edit list keeps the film's own clock, with the brand card at −2 to 0 s; the compositor and `mix.py` map the ad's clock onto it (two seconds behind until 44 s, then the same). It draws the footage frame, type, gold line, route bar, light leaks, flashes and grain. It resolves once every image has decoded, so each frame is exact. `src/render.cjs` captures all 1,440 frames with headless Chromium.
+- **Compositor:** `src/compositor.html` draws any moment of the film from `window.__render(t)`. It renders at 60 fps, so type, the gold line and every push-in move smoothly; the footage keeps its own 24 fps. The edit list keeps the film's own clock, with the brand card at −4 to 0 s; the compositor and `mix.py` map the ad's clock onto it (see `edl.py`). It draws the footage frame, type, gold line, route bar, light leaks, flashes and grain. It resolves once every image has decoded, so each frame is exact. `src/render.cjs` captures all 3,600 frames with headless Chromium.
 - **Sound:**
   - `musicedit.py` cuts three passages of the track on its beat grid, joined at 46 s and 54 s, so the film ends on the track's own final hit.
   - `mix.py` places 16 sound effects at exact times and ducks the music under the big hits.
   - `master.py` limits the mix and builds the 16-second cut.
-- **Encode:** `src/encode.sh` runs two-pass H.264 with BT.709 colour tags and fast-start, so the files play as soon as they start downloading.
+- **Encode:** `src/encode.sh` runs two-pass H.264 at 60 fps (30 fps for WhatsApp, with `OFPS=30`) with BT.709 colour tags and fast-start, so the files play as soon as they start downloading.
 
 ## Rebuilding
 
@@ -114,15 +114,15 @@ python3 musicedit.py && python3 mix.py && python3 master.py
 ```
 
 ```bash
-./encode.sh 'out/f%04d.jpg' limited.wav spear-line-one-line-60s-tiktok-1080x1920.mp4 1080x1920 6000 256 pass-tiktok
+./encode.sh 'out/f%04d.jpg' limited.wav spear-line-one-line-60s-tiktok-1080x1920.mp4 1080x1920 8000 256 pass-tiktok
 ```
 
 ```bash
-./encode.sh 'out16/f%04d.jpg' limited16.wav spear-line-one-line-16s-1080x1920.mp4 1080x1920 6400 256 pass-16s
+./encode.sh 'out16/f%04d.jpg' limited16.wav spear-line-one-line-16s-1080x1920.mp4 1080x1920 9000 256 pass-16s
 ```
 
 ```bash
-./encode.sh 'out/f%04d.jpg' limited.wav spear-line-one-line-60s-whatsapp-720x1280.mp4 720x1280 1850 128 pass-whatsapp
+OFPS=30 ./encode.sh 'out/f%04d.jpg' limited.wav spear-line-one-line-60s-whatsapp-720x1280.mp4 720x1280 1850 128 pass-whatsapp
 ```
 
-Rendering takes about two minutes on three browser pages. To change the edit, edit `edl.py` (shots, sources, crops and speeds) and the timings in `compositor.html`, then rerun from `edl.py`. `extract.py` skips shots it has already extracted unless you pass `--force` or name the shots.
+Rendering takes about seven minutes on four browser pages (`node render.cjs 4`). To change the edit, edit `edl.py` (shots, sources, crops and speeds) and the timings in `compositor.html`, then rerun from `edl.py`. `extract.py` skips shots it has already extracted unless you pass `--force` or name the shots.

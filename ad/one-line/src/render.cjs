@@ -1,6 +1,6 @@
-// Parallel frame renderer: node render.cjs [workers] [from] [to]   (needs serve.mjs running)
+// Parallel frame renderer: node render.cjs [workers] [from] [to]   (needs serve.mjs running; 60 fps, 3,600 frames)
 const {chromium}=require('playwright'); const fs=require('fs');
-const W=+process.argv[2]||3, F0=+process.argv[3]||0, F1=+process.argv[4]||1440, FPS=24;
+const FPS=60, W=+process.argv[2]||3, F0=+process.argv[3]||0, F1=+process.argv[4]||60*FPS;
 const OUT=require('path').join(__dirname,'out'); fs.mkdirSync(OUT,{recursive:true});
 (async()=>{
   const b=await chromium.launch();

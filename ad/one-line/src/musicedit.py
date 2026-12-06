@@ -5,9 +5,10 @@ y, sr = sf.read('savana.wav', dtype='float32')
 def seg(a, b):
     return y[int(round(a*sr)):int(round(b*sr))]
 # (ad_start, track_start, track_end)
-# The first passage starts one bar (2 s) earlier than the original cut, under the brand intro, and ends two
-# seconds earlier, where the human beat was shortened; the joins stay at 46 s and 54 s.
-plan = [(0.0, 86.048, 132.048), (46.0, 190.048, 198.048), (54.0, 282.048, 288.048)]
+# The film opens two bars (4 s) earlier in the track, under the brand intro. One bar is left out at ad 12 s
+# (film 8-10, see edl.py), and the first passage ends two seconds early where the human beat was shortened;
+# the joins at 46 s and 54 s are unchanged. Every join falls on a bar line.
+plan = [(0.0, 84.048, 96.048), (12.0, 98.048, 132.048), (46.0, 190.048, 198.048), (54.0, 282.048, 288.048)]
 XF = int(0.045*sr); PRE = int(0.008*sr)
 out = np.zeros((int(60.0*sr)+sr, 2), dtype=np.float32)
 for k, (T, a, b) in enumerate(plan):

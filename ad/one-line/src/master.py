@@ -2,11 +2,11 @@
 """Master the soundtrack and lay out the 16-second cut-down.
 
   premaster.wav (from mix.py)  ->  limited.wav     the 60-second master
-                               ->  limited16.wav   the 16-second cut: 0-3 s, then 47-60 s
-  out/ (from render.cjs)       ->  out16/          links to the 384 frames of the 16-second cut
+                               ->  limited16.wav   the 16-second cut: the 4-second brand intro, then 48-60 s
+  out/ (from render.cjs)       ->  out16/          links to the 960 frames of the 16-second cut
 
-The cut joins 3 s to 47 s. Both fall on the third beat of a bar of the 120 BPM track, so the
-music carries on in time. A 12 ms equal-power crossfade ends exactly on the cut."""
+The cut joins 4 s (the doors shutting on the brand intro) to 48 s (the drop). Both are bar lines of the
+120 BPM track, so the music carries on in time. A 12 ms equal-power crossfade ends exactly on the cut."""
 import os
 import subprocess
 
@@ -16,7 +16,7 @@ import soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__))
 os.chdir(HERE)
 LIMIT = 'alimiter=limit=0.84:attack=1.5:release=60:level=false'
-FPS, CUT_A, CUT_B, END = 24, 3.0, 47.0, 60.0
+FPS, CUT_A, CUT_B, END = 60, 4.0, 48.0, 60.0
 
 
 def limit(src, dst):

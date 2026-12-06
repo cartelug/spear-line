@@ -1,8 +1,9 @@
 """ONE LINE — edit decision list (single source of truth for frame extraction and the compositor).
-Times are film seconds (24 fps, 120 BPM: beat = 0.5 s = 12 frames). src = source in-point (s).
-The film opens on a two-second brand intro at film time -2..0. The ad's clock runs two seconds ahead of the
-film's until the human beat, which is cut to four seconds (40-44), so from 46 s the two clocks agree again:
-ad time = film time + 2 below 44 s, and film time from 46 s. compositor.html and mix.py use the same mapping."""
+Times are film seconds (120 BPM: beat = 0.5 s; the ad renders at 60 fps). src = source in-point (s).
+The film opens on a four-second brand intro at film time -4..0. Two bars of the film are left out to pay for
+it: film 8-10 (the roads' "One company." shot, now merged into "More ways forward.") and 44-46 (the human beat
+is four seconds). So ad time = film + 4 below 8 s, film + 2 from 10 s to 44 s, and film time from 46 s.
+compositor.html and mix.py use the same mapping."""
 import json
 FPS = 24
 IMG = '../../img/'
@@ -10,7 +11,7 @@ def S(id, t0, t1, clip, src=0.0, speed=1.0, cx=0.5, rot=0, z=(1.0, 1.0), punch=0
     return dict(id=id, t0=t0, t1=t1, clip=clip, src=src, speed=speed, cx=cx, rot=rot, z=list(z), punch=punch, line=line, kb=kb, freeze=freeze, role=role, dx=dx)
 shots = [
  # INTRO — the company first: wordmark, what it does, web address and number
- S('in', -2.0, 0.0, '49878', 7.0, z=(1.12, 1.04), role='intro'),
+ S('in', -4.0, 0.0, '49878', 7.0, z=(1.14, 1.02), role='intro'),
  # HOOK — NEED ...?
  S('h1', 0.0, 0.5, '40069', 1.0, z=(1.10, 1.0), punch=0.0, role='hook'),
  S('h2', 0.5, 1.0, '3980', 1.2, z=(1.08, 1.0), role='hook'),
@@ -24,7 +25,6 @@ shots = [
  S('a2', 5.0, 6.0, '41361', 5.5, cx=0.572, z=(1.04, 1.0), role='act1'),
  S('a3', 6.0, 7.0, '100220', 25.6, rot=90, z=(1.10, 1.14), dx=50, role='act1'),
  S('a4', 7.0, 8.0, '49853', 6.0, speed=1.6, z=(1.06, 1.0), role='act1'),
- S('a5', 8.0, 10.0, '51792', 10.5, z=(1.0, 1.06), role='act1'),
  S('a6', 10.0, 12.0, '41389', 1.5, cx=0.597, z=(1.0, 1.06), role='act1'),
  # ACT 2 — seven divisions (A 2 s, B 2 s)
  S('d1a', 12.0, 14.0, '3980', 3.2, z=(1.0, 1.06), role='div'),
