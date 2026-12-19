@@ -6,9 +6,19 @@
 - `index.html`: the same film as a playable web page (open it and press play). Its soundtrack is synthesised live in the browser.
 - `poster.jpg`: a still for thumbnails.
 
-## "The Call": the newest vertical ad (TikTok, Reels, Shorts, WhatsApp)
+## "Name It": the newest vertical ad (TikTok, Reels, Shorts, WhatsApp)
 
-`the-call/` holds the newest film, a 60-second vertical ad with a 16-second cut. It opens as an incoming call from Spear Line, with +256 708 735 878 rolling in on a call card and held on screen for over four seconds. The viewer "answers", and the film runs through what one call can get them: six needs, the seven divisions, a human moment, a drop, the wordmark, then the call again. It uses the same licensed footage, grade, fonts and track as "One Line", rendered at 60 fps with motion blur.
+`name-it/` holds the newest film, a 60-second vertical ad with a 16-second cut. A man on the phone, keyed in front of Kampala at dusk, names what he needs, and the country moves behind him. The wordmark is on screen from the first frame, and +256 708 735 878 rolls in within half a second and stays big for six seconds, then on one line until twelve. It comes back for the last five. Nearly every picture is one of the site's own photographs turned into a moving shot with real depth (upscaled, given a depth map, then moved with a 2.5-D camera). The film runs through six needs, the seven divisions, a human moment and a drop, then the wordmark and the caller again. It's rendered at 60 fps with motion blur.
+
+- `name-it/spear-line-name-it-60s-1080x1920.mp4`: TikTok, Reels, Shorts and paid social.
+- `name-it/spear-line-name-it-60s-whatsapp-720x1280.mp4`: WhatsApp (under 16 MB).
+- `name-it/spear-line-name-it-16s-1080x1920.mp4`: the 16-second cut.
+
+Online use only (the music licence rules out TV and radio). See `name-it/README.md` and `name-it/CREDITS.md`.
+
+## "The Call" (TikTok, Reels, Shorts, WhatsApp)
+
+`the-call/` holds a 60-second vertical ad with a 16-second cut. It opens as an incoming call from Spear Line, with +256 708 735 878 rolling in on a call card and held on screen for over four seconds. The viewer "answers", and the film runs through what one call can get them: six needs, the seven divisions, a human moment, a drop, the wordmark, then the call again. It uses the same licensed footage, grade, fonts and track as "One Line", rendered at 60 fps with motion blur.
 
 - `the-call/spear-line-the-call-60s-1080x1920.mp4`: TikTok, Reels, Shorts and paid social.
 - `the-call/spear-line-the-call-60s-whatsapp-720x1280.mp4`: WhatsApp (under 16 MB).
