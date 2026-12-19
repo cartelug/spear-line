@@ -26,7 +26,7 @@ hit(0.3, 'sheet rule', 'whoosh', { len: 0.35, from: 700, to: 2600, gain: 0.1 });
 hit(0.4, 'number rolls', 'type', { len: 1.6, gain: 0.12 });
 hit(2.2, 'underline', 'whoosh', { len: 0.35, from: 900, to: 3200, gain: 0.12 });
 hit(11.5, 'number tucks up', 'whoosh', { len: 0.4, from: 2400, to: 600, gain: 0.16 });
-hit(12, 'NAME IT.', 'sub', { len: 0.9 });
+hit(11.85, 'NAME IT.', 'sub', { len: 0.9 });
 for (let i = 1; i < 6; i++) hit(12 + 2 * i, `need ${i + 1}`, i % 2 ? 'whoosh' : 'click', i % 2 ? { len: 0.3, from: 2600, to: 500, gain: 0.18 } : { gain: 0.22 });
 hit(23.7, 'the line drops', 'whoosh', { len: 0.4, from: 3000, to: 400, gain: 0.2 });
 hit(24, 'ONE CALL.', 'thud', { pitch: 140, to: 50 });
@@ -292,7 +292,7 @@ function callerSheet(ctx, u) {
   numberIn(ctx, u, top);
   underline(ctx, top + 298, ease(u, 2.2, 2.8, E.outExpo) * (1 - ease(u, 11.3, 11.8, E.inCubic)));
   // NAME IT. and the word reel
-  rise(ctx, 'NAME IT.', CX, top + 190, 112, C.chalk, u, 12.0, { align: 'center', stagger: 0.04, colorAt: (j, ch) => (ch === '.' ? C.gold : C.chalk) });
+  rise(ctx, 'NAME IT.', CX, top + 190, 112, C.chalk, u, 11.85, { align: 'center', stagger: 0.04, colorAt: (j, ch) => (ch === '.' ? C.gold : C.chalk) });
   rise(ctx, 'spearline.africa', CX, top + 372, 40, C.chalk2, u, 0.9, { fam: UI, w: 300, align: 'center', stagger: 0.012 });
   const f = 96;
   ctx.save(); ctx.beginPath(); ctx.rect(0, top + 210, W, 104); ctx.clip();
@@ -357,7 +357,8 @@ function divFootage(ctx, u) {
   const dirs = [[1, 0], [-1, 0], [0, 1], [1, 0], [-1, 0], [0, -1], [1, 0]];
   if (x < 0.15) {
     const p = E.inOutCubic(prog(u, b0 - 0.3, b0 + 0.12));
-    whip(ctx, p, k ? () => divB(ctx, k - 1, u) : () => topShot(ctx, u), () => divA(ctx, k, u), dirs[k]);
+    const road = () => { topShot(ctx, u); shade(ctx, C.abyss, 0.22); ctx.fillStyle = C.gold; ctx.fillRect(ROAD_X - 4, 0, 8, H); };
+    whip(ctx, p, k ? () => divB(ctx, k - 1, u) : road, () => divA(ctx, k, u), dirs[k]);
   } else if (x > 3.68 && x < 4.15) {
     lineWipe(ctx, E.inOutCubic(prog(u, b0 + 3.68, b0 + 4.12)), () => divA(ctx, k, u), () => divB(ctx, k, u), k % 2 ? -1.0 : -2.1);
   } else if (x < 4) divA(ctx, k, u); else divB(ctx, k, u);
@@ -431,17 +432,18 @@ function humanShot(ctx, u) {
   else hu2(ctx, u);
 }
 function humanText(ctx, u) {
-  grad(ctx, 900, 1920, 0, 0.8);
-  rise(ctx, 'MORE THAN THE', 70, 1210, 96, C.chalk, u, 86, { stagger: 0.02, exit: 89.2 });
-  rise(ctx, 'NEXT TRANSACTION.', 70, 1310, 96, C.chalk, u, 86.3, { stagger: 0.02, exit: 89.25, colorAt: (j, ch) => (ch === '.' ? C.gold : C.chalk) });
-  rise(ctx, "It's understanding the", 74, 1290, 56, C.chalk, u, 90.4, { fam: UI, w: 300, stagger: 0.012, exit: 94.6 });
-  rise(ctx, 'job behind it.', 74, 1366, 56, C.gold2, u, 90.7, { fam: UI, w: 300, stagger: 0.012, exit: 94.65 });
+  grad(ctx, 1000, 1920, 0, 0.85);
+  rise(ctx, 'MORE THAN THE', 70, 1350, 96, C.chalk, u, 86, { stagger: 0.02, exit: 89.2 });
+  rise(ctx, 'NEXT TRANSACTION.', 70, 1450, 96, C.chalk, u, 86.3, { stagger: 0.02, exit: 89.25, colorAt: (j, ch) => (ch === '.' ? C.gold : C.chalk) });
+  rise(ctx, "It's understanding the", 74, 1370, 68, C.chalk, u, 90.4, { fam: UI, w: 400, stagger: 0.012, exit: 94.6 });
+  rise(ctx, 'job behind it.', 74, 1456, 68, C.gold2, u, 90.7, { fam: UI, w: 400, stagger: 0.012, exit: 94.65 });
 }
 
 // ------------------------------------------------------------------ the drop (beats 96..104)
+const DROP = ['m1', 'm0', 'm2', 'm3', 'm4', 'm5', 'm6', 'm7'];     // the brightest shot lands on the drop
 function dropShot(ctx, i, u) {
   const b = 96 + i;
-  shot(ctx, 'm' + i, (u - b + 0.4) * 0.5, { z: lz(1.22, 1.06, E.outCubic(prog(u, b, b + 1))) });
+  shot(ctx, DROP[i], (u - b + 0.4) * 0.5, { z: lz(1.22, 1.06, E.outCubic(prog(u, b, b + 1))) });
 }
 function dropScene(ctx, u) {
   const i = clamp(Math.floor(u - 96), 0, 7), b = 96 + i;
@@ -458,28 +460,28 @@ function dropScene(ctx, u) {
 }
 
 // ------------------------------------------------------------------ the wordmark (104..110) and the caller again (110..120)
-const SHEET1 = 990;
+const SHEET1 = 1000;
 function riverBase(ctx, u) {
   shot(ctx, 'river', (u - 104 + 0.5) * 0.5, { z: lz(1.0, 1.05, prog(u, 104, 110)) });
   shade(ctx, C.abyss, 0.32);
 }
 function endBase(ctx, u) {
   shot(ctx, 'city2', (u - 109.4 + 0.5) * 0.5); shade(ctx, C.abyss, 0.12);
-  caller(ctx, 4.0 + (u - 109.4) * 0.5, { sc: 0.78, x: 570, y: 372 });
+  caller(ctx, 4.0 + (u - 109.4) * 0.5, { sc: 0.8, x: 500, y: 400 });
   grad(ctx, 0, 560, 0.6, 0);
+  sheet(ctx, SHEET1, E.outExpo(prog(u, 109.9, 110.8)));
 }
 function endSheet(ctx, u) {
-  const k = springU(u, 109.9, SPRING.gentle);
-  const T = lerp(H + 40, SHEET1, k);
-  sheet(ctx, T, E.outExpo(prog(u, 110.0, 110.9)));
-  const hsz = fitSize(ctx, 'TELL US WHAT YOU NEED.', 700, D, 860, 64);
-  rise(ctx, 'TELL US WHAT YOU NEED.', CX, T + 88, hsz, C.chalk, u, 110.3, { align: 'center', stagger: 0.015 });
-  rise(ctx, 'CALL OR WHATSAPP', CX, T + 150, 30, C.gold2, u, 111.2, { fam: UI, w: 300, track: 30 * 0.24, align: 'center', stagger: 0.015 });
-  odometer(ctx, '+256', CX, T + 218, 54, C.gold, u, 112, { stagger: 0.08, spin: 1.1 });
-  odometer(ctx, '708 735 878', CX, T + 336, fitSize(ctx, '708 735 878', 700, D, 740, 122), C.chalk, u, 112.25, { stagger: 0.09, spin: 1.4 });
-  underline(ctx, T + 360, ease(u, 116, 116.6, E.outExpo));
-  rise(ctx, '+211 920 998 562  ·  enquiries@spearline.africa', CX, T + 428, 32, C.chalk2, u, 113.6, { fam: UI, w: 400, align: 'center', stagger: 0.006 });
-  rise(ctx, 'spearline.africa', CX, T + 484, 50, C.gold, u, 114.4, { align: 'center', stagger: 0.025 });
+  const T = SHEET1;
+  rise(ctx, 'spearline.africa', CX, 412, 44, C.gold, u, 114.4, { align: 'center', stagger: 0.025 });
+  const hsz = fitSize(ctx, 'TELL US WHAT YOU NEED.', 700, D, 860, 62);
+  rise(ctx, 'TELL US WHAT YOU NEED.', CX, T + 78, hsz, C.chalk, u, 110.3, { align: 'center', stagger: 0.015 });
+  rise(ctx, 'CALL OR WHATSAPP', CX, T + 132, 34, C.gold2, u, 111.2, { fam: UI, w: 300, track: 34 * 0.22, align: 'center', stagger: 0.015 });
+  odometer(ctx, '+256', CX, T + 196, 54, C.gold, u, 112, { stagger: 0.08, spin: 1.1 });
+  odometer(ctx, '708 735 878', CX, T + 310, fitSize(ctx, '708 735 878', 700, D, 740, 118), C.chalk, u, 112.25, { stagger: 0.09, spin: 1.4 });
+  underline(ctx, T + 334, ease(u, 116, 116.6, E.outExpo));
+  rise(ctx, '+211 920 998 562', CX, T + 398, 42, C.chalk, u, 113.6, { fam: UI, w: 400, align: 'center', stagger: 0.01 });
+  rise(ctx, 'enquiries@spearline.africa', CX, T + 452, 42, C.chalk2, u, 114.0, { fam: UI, w: 300, align: 'center', stagger: 0.008 });
   const fp = clamp(springU(u, 116.5, SPRING.gentle));
   ctx.save(); ctx.globalAlpha = 0.85 * fp;
   text(ctx, 'Illustrative footage. Enquiry-led: scope, pricing and arrangements', CX, 1740, font(25, 400, UI), C.chalk2, 'center');
@@ -503,7 +505,7 @@ function endScene(ctx, u, IMG) {
   ctx.restore();
   rise(ctx, 'ONE LINE.', CX, 1150, 92, C.chalk, u, 106.4, { align: 'center', stagger: 0.03, exit: 109.0 });
   rise(ctx, 'MORE POSSIBILITIES.', CX, 1250, 74, C.gold2, u, 106.8, { align: 'center', stagger: 0.02, exit: 109.05 });
-  if (u >= 109.9) endSheet(ctx, u);
+  if (u >= 110.2) endSheet(ctx, u);
 }
 
 // ------------------------------------------------------------------ the film
