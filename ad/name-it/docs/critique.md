@@ -34,4 +34,25 @@ Fixes: NAME IT now rises at 5.93 s, overlapping the tuck. The road keeps its gol
 
 ## Round 3: after the full render
 
-See the end of this log.
+| Hook | Readability | Motion | Variety | Brand | Sync |
+| --- | --- | --- | --- | --- | --- |
+| 8 | 8 | 8 | 9 | 9 | 8 |
+
+The full render is 3,600 frames at 60 fps, exactly 60.000 s, with sub-frame motion blur, and took 42 minutes. Frames pulled from the mixed `final.mp4` at 0.5, 7.5, 13, 19, 35.5, 43.5, 46, 49, 53.5 and 59.5 s all match the contact sheet, so the encode has not changed the picture.
+
+Sound: the master is −14.1 LUFS integrated and −1.3 dBTP. 23 of the 57 picture hits land within 20 ms of a sound onset, and the median offset is 21 ms.
+
+Deliverables, all H.264 yuv420p with BT.709 primaries and AAC audio:
+
+| File | Size | Frame rate | Video bitrate | Loudness | Peak |
+| --- | --- | --- | --- | --- | --- |
+| `spear-line-name-it-60s-1080x1920.mp4` | 62.8 MB | 60 fps | 8.4 Mb/s | −15.1 LUFS | −2.1 dB |
+| `spear-line-name-it-60s-whatsapp-720x1280.mp4` | 15.1 MB, under WhatsApp's 16 MB | 30 fps | 2.0 Mb/s | −16.1 LUFS | −1.5 dB |
+| `spear-line-name-it-16s-1080x1920.mp4` | 18.6 MB | 60 fps | 9.3 Mb/s | −15.9 LUFS | −1.2 dB |
+
+The poster moved from 57 s to 3 s. At 57 s it caught the end number partway through its roll. At 3 s it shows the wordmark, the caller and the whole number.
+
+Still open, for the next pass:
+1. Whooshes register about a frame late, because the detector finds their onset at the start of the swell. That is intended, but the swells could be trimmed so the peak sits on the cut.
+2. The WhatsApp copy at 30 fps blurs the whips more than the 60 fps master. A 60 fps copy at the same size would need a lower bitrate, and the type would soften.
+3. The film is music and type only. A short voice line on the opening ("Name it.") would land the idea for viewers who watch with sound on.
