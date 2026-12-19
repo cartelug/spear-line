@@ -1,0 +1,9 @@
+# Licensed Mixkit media, the models and everything rendered from them stay out of git
+/clips
+/models
+/assets/frames
+/assets/living
+/audio
+/src/__pycache__
+/src/spear.cube
+/src/lut.npy

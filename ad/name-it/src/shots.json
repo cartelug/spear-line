@@ -1,0 +1,43 @@
+{
+ "_": "Footage for NAME IT. img = a site photo (ad/img/<img>.webp) made into a living still (living.py): move, amt, cx/cy (window centre), zoom (window tightness), blur (px), ease, dur (s, at 60 fps). clip = a Mixkit clip (clips/<id>.mp4): src in-point, dur, cx crop centre. key = the green-screen caller (keyed, graded, tracked).",
+ "caller": {"key": "28286", "src": 0.0, "dur": 12.0},
+
+ "city": {"img": "39-city-dusk", "move": "dolly", "amt": 0.8, "cx": 0.56, "blur": 5, "dur": 6.6},
+ "n1": {"img": "02-vehicles-suv", "move": "truckR", "amt": 1.4, "cx": 0.42, "blur": 2.5, "dur": 1.4},
+ "n2": {"img": "24-site-materials", "move": "dolly", "amt": 1.4, "cx": 0.70, "blur": 2.5, "dur": 1.4},
+ "n3": {"img": "18-market-produce", "move": "truckL", "amt": 1.4, "cx": 0.50, "blur": 2.5, "dur": 1.4},
+ "n4": {"img": "04-logistics-truck", "move": "truckR", "amt": 1.4, "cx": 0.62, "blur": 2.5, "dur": 1.4},
+ "n5": {"img": "27-property-visit", "move": "dolly", "amt": 1.4, "cx": 0.45, "blur": 2.5, "dur": 1.4},
+ "n6": {"img": "25-track-sunrise", "move": "truckL", "amt": 1.4, "cx": 0.62, "blur": 2.5, "dur": 1.6},
+ "road": {"img": "13-mobile-hero-1024", "move": "dolly", "amt": 1.6, "cx": 0.5, "dur": 2.5, "ease": "smooth"},
+
+ "d1a": {"img": "24-site-materials", "move": "truckL", "amt": 1.2, "cx": 0.76, "dur": 2.4},
+ "d1b": {"img": "30-forklift-bay", "move": "dolly", "amt": 1.2, "cx": 0.52, "dur": 2.4},
+ "d2a": {"img": "43-dust-pickup", "move": "truckR", "amt": 1.3, "cx": 0.55, "dur": 2.4},
+ "d2b": {"img": "44-ignition", "move": "dolly", "amt": 1.1, "cx": 0.55, "dur": 2.4},
+ "d3a": {"img": "37-crates-loading", "move": "truckL", "amt": 1.2, "cx": 0.62, "dur": 2.4},
+ "d3b": {"img": "05-foodstuffs", "move": "dolly", "amt": 1.2, "cx": 0.30, "dur": 2.4},
+ "d4a": {"img": "25-track-sunrise", "move": "truckR", "amt": 1.2, "cx": 0.30, "dur": 2.4},
+ "d4b": {"img": "25-track-sunrise", "move": "dolly", "amt": 1.2, "cx": 0.82, "dur": 2.4},
+ "d5a": {"img": "27-property-visit", "move": "rise", "amt": 1.2, "cx": 0.30, "dur": 2.4},
+ "d5b": {"img": "14-keys-handover", "move": "dolly", "amt": 1.1, "cx": 0.55, "dur": 2.4},
+ "d6a": {"img": "26-rooftop-social", "move": "truckL", "amt": 1.2, "cx": 0.62, "dur": 2.4},
+ "d6b": {"img": "26-rooftop-social", "move": "dolly", "amt": 1.2, "cx": 0.30, "dur": 2.4},
+ "d7a": {"img": "62-records-desk", "move": "dolly", "amt": 1.1, "cx": 0.55, "dur": 2.4},
+ "d7b": {"img": "36-market-vendor", "move": "truckR", "amt": 1.2, "cx": 0.40, "dur": 2.4},
+
+ "hu1": {"clip": "39808", "src": 0.2, "dur": 3.6, "cx": 0.42},
+ "hu2": {"img": "60-market-laugh", "move": "dolly", "amt": 1.0, "cx": 0.66, "dur": 3.4, "ease": "smooth"},
+
+ "m0": {"img": "40-night-haul", "move": "truckL", "amt": 2.2, "cx": 0.60, "dur": 1.2},
+ "m1": {"img": "41-dusk-loading", "move": "dolly", "amt": 2.0, "cx": 0.35, "dur": 1.2},
+ "m2": {"img": "46-river-crossing", "move": "dolly", "amt": 2.2, "cx": 0.62, "dur": 1.2},
+ "m3": {"img": "16-aerial-road", "move": "rise", "amt": 2.2, "cx": 0.70, "dur": 1.2},
+ "m4": {"img": "49-port-sunset", "move": "truckR", "amt": 2.0, "cx": 0.55, "dur": 1.2},
+ "m5": {"img": "32-cargo-strapping", "move": "dolly", "amt": 2.0, "cx": 0.35, "dur": 1.2},
+ "m6": {"img": "33-road-freight", "move": "truckL", "amt": 2.2, "cx": 0.62, "dur": 1.2},
+ "m7": {"img": "31-van-loading", "move": "dolly", "amt": 2.0, "cx": 0.45, "dur": 1.2},
+
+ "river": {"img": "63-river-sunset", "move": "dolly", "amt": 0.9, "cx": 0.36, "dur": 3.6, "ease": "smooth"},
+ "city2": {"img": "39-city-dusk", "move": "pull", "amt": 0.7, "cx": 0.50, "blur": 5, "dur": 5.8}
+}
