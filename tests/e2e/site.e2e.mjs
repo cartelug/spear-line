@@ -24,7 +24,7 @@ let server, base, dataDir, browser;
 test.before(async () => {
   const port = await freePort(); base = "http://127.0.0.1:" + port;
   dataDir = await mkdtemp(resolve(tmpdir(), "spear-line-e2e-"));
-  server = spawn(process.execPath, ["server.mjs"], { cwd: root, env: { ...process.env, HOST: "127.0.0.1", PORT: String(port), PUBLIC_ORIGIN: base, DATA_DIR: dataDir, ENQUIRIES_ENABLED: "false", NODE_ENV: "test", PUBLIC_CONTACT_EMAIL: "enquiries@spearline.africa", PUBLIC_CONTACT_PHONE: "+256 708 735 878", PUBLIC_CONTACT_PHONE_SECONDARY: "+211 920 998 562", NOTIFY_WEBHOOK_URL: "" }, stdio: ["ignore", "pipe", "pipe"] });
+  server = spawn(process.execPath, ["server.mjs"], { cwd: root, env: { ...process.env, HOST: "127.0.0.1", PORT: String(port), PUBLIC_ORIGIN: base, DATA_DIR: dataDir, ENQUIRIES_ENABLED: "false", NODE_ENV: "test", PUBLIC_CONTACT_EMAIL: "enquiries@spearline.africa", PUBLIC_CONTACT_PHONE: "+256 708 735 878", PUBLIC_CONTACT_PHONE_SECONDARY: "+211 920 998 562", PUBLIC_WHATSAPP: "+256708735878", NOTIFY_WEBHOOK_URL: "" }, stdio: ["ignore", "pipe", "pipe"] });
   await new Promise((done, fail) => { const timer = setTimeout(() => fail(new Error("Server did not start")), 10000); server.stdout.on("data", chunk => { if (String(chunk).includes("listening")) { clearTimeout(timer); done(); } }); server.once("exit", code => fail(new Error("Server exited " + code))); });
   browser = await chromium.launch({ executablePath: process.env.E2E_CHROME || undefined, args: ["--no-sandbox"] });
 });
