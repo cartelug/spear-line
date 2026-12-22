@@ -1,4 +1,4 @@
-import { validateEnquiry } from "./validation.js?v=ead2e515ae";
+import { validateEnquiry } from "./validation.js?v=909d9990d1";
 const config = window.SPEAR_CONFIG || {};
 const preview = window.SPEAR_PREVIEW === true;
 const canSubmit = config.enquiriesEnabled === true && !preview;
@@ -293,7 +293,7 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || new URLSe
 
 /* Motion layer: loaded separately so a failure never affects navigation or the enquiry form. */
 // It measures the layout, so it starts once the full stylesheet applies (window.spearCss, from the inline boot script).
-Promise.all([import("./motion.js?v=ead2e515ae"), window.spearCss]).then(([{ createMotion }]) => createMotion({ root, preference: motionPreference })).catch(() => {
+Promise.all([import("./motion.js?v=909d9990d1"), window.spearCss]).then(([{ createMotion }]) => createMotion({ root, preference: motionPreference })).catch(() => {
   root.classList.remove("motion-ok");
   $$("[data-motion-toggle]").forEach(button => { button.hidden = true; });
 });
@@ -360,7 +360,7 @@ if (form) {
     if (destination && field && !field.value) field.value = destination;
   }
   fillDestination(selected);
-  let downloadURL = null, busy = false;
+  let busy = false;
   function clearErrors() {
     $$(".field-error", form).forEach(el => { el.textContent = ""; });
     $$("[aria-invalid]", form).forEach(el => el.removeAttribute("aria-invalid"));
@@ -376,7 +376,7 @@ if (form) {
   }
   $$('input[name="service"]', form).forEach(el => el.addEventListener("change", updateService));
   updateService();
-  mode.textContent = canSubmit ? "Send your requirements to Spear Line. We’ll show a reference after the request has been received." : (preview ? "Preview mode: prepare a downloadable enquiry. Nothing is sent to Spear Line." : "Online submission is not open yet. You can prepare and download your requirements here.");
+  mode.textContent = canSubmit ? "Send your requirements to Spear Line. We’ll show a reference after the request has been received." : (preview ? "Preview mode: prepare an enquiry. Nothing is sent to Spear Line." : "Fill this in, then send it to Spear Line on WhatsApp or by email.");
   label.textContent = canSubmit ? "Send enquiry" : "Prepare enquiry";
   submit.disabled = false;
   function show(text, kind = "") {
@@ -401,14 +401,24 @@ if (form) {
     const result = validateEnquiry(raw);
     if (!result.ok) { renderErrors(result.errors); return; }
     if (!canSubmit) {
+      // No enquiry server on this host: write the enquiry out and hand it to WhatsApp or email, where the visitor presses send.
       const names = { service: "Service", name: "Name", contact: "Contact", model: "Vehicle", budget: "Budget", location: "Vehicle destination", products: "Products & specifications", quantity: "Quantities & packaging", supplyDestination: "Delivery destination", supplyTiming: "Preferred timing", pickup: "Pickup", destination: "Delivery destination", load: "Cargo & estimated load", timing: "Preferred timing", notes: "Additional details" };
-      const text = "SPEAR LINE — ENQUIRY DRAFT\nNot submitted. Prepared on " + new Date().toISOString().slice(0, 10) + "\n\n" + Object.entries(result.value).filter(([key, value]) => names[key] && value).map(([key, value]) => names[key] + ": " + value).join("\n");
-      if (downloadURL) URL.revokeObjectURL(downloadURL);
-      downloadURL = URL.createObjectURL(new Blob([text], { type: "text/plain;charset=utf-8" }));
-      show("Your enquiry is ready to download. Nothing has been sent to Spear Line.");
-      const link = document.createElement("a"); link.className = "download-link"; link.href = downloadURL;
-      link.download = "spear-line-" + result.value.service + "-enquiry.txt"; link.textContent = "Download your enquiry";
-      const downloadRow = document.createElement("p"); downloadRow.append(link); message.append(downloadRow);
+      const services = { vehicle: "Vehicles", supplies: "Supplies", logistics: "Logistics" };
+      const lines = Object.entries(result.value).filter(([key, value]) => names[key] && value).map(([key, value]) => names[key] + ": " + (key === "service" ? services[value] || value : value));
+      const text = "Hello Spear Line, here is my enquiry from your website.\n\n" + lines.join("\n");
+      const subject = "Website enquiry: " + (services[result.value.service] || result.value.service) + " (" + result.value.name + ")";
+      const waNumber = typeof config.whatsapp === "string" && /^\+?\d{7,15}$/.test(config.whatsapp) ? config.whatsapp.replace(/\D/g, "") : "";
+      const button = (cls, labelText, href, external) => { const a = document.createElement("a"); a.className = cls; a.href = href; const span = document.createElement("span"); span.className = "btn-label"; span.textContent = labelText; a.append(span); if (external) { a.target = "_blank"; a.rel = "noopener noreferrer"; } return a; };
+      const actions = document.createElement("div"); actions.className = "send-actions";
+      if (waNumber) actions.append(button("btn btn-primary", "Send on WhatsApp", "https://wa.me/" + waNumber + "?text=" + encodeURIComponent(text), true));
+      if (emailOK) actions.append(button(waNumber ? "btn btn-glass" : "btn btn-primary", "Send by email", "mailto:" + config.email + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(text)));
+      const copy = document.createElement("button"); copy.type = "button"; copy.className = "btn btn-glass"; const copyLabel = document.createElement("span"); copyLabel.className = "btn-label"; copyLabel.textContent = "Copy the text"; copy.append(copyLabel);
+      copy.addEventListener("click", async () => { try { await navigator.clipboard.writeText(text); copyLabel.textContent = "Copied"; } catch { copyLabel.textContent = "Copy failed. Select the text instead"; } });
+      actions.append(copy);
+      show(actions.querySelector("a") ? "Your enquiry is ready. Choose WhatsApp or email: it opens with everything written out, and you press send there. Nothing has been sent to Spear Line yet." : "Your enquiry is ready. Copy the text and send it to Spear Line. Nothing has been sent yet.");
+      const textBox = document.createElement("pre"); textBox.className = "send-preview"; textBox.textContent = text;
+      message.append(actions, textBox);
+      actions.querySelector("a, button")?.focus();
       return;
     }
     busy = true; submit.disabled = true; label.textContent = "Sending…";
@@ -428,5 +438,4 @@ if (form) {
       show(error.name === "AbortError" ? "Receipt could not be confirmed in time. Your details are still here. Contact Spear Line before retrying to avoid a duplicate." : error.message, "error");
     } finally { clearTimeout(timeout); busy = false; submit.disabled = false; label.textContent = "Send enquiry"; }
   });
-  window.addEventListener("beforeunload", () => { if (downloadURL) URL.revokeObjectURL(downloadURL); });
 }

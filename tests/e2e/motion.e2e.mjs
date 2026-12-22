@@ -135,8 +135,11 @@ test("a blocked animation runtime leaves the whole page usable and fully visible
   const now = await state(page);
   assert.equal(now.on, false); assert.equal(now.staged, false); assert.equal(now.owned, 0);
   assert.equal(await page.evaluate(() => document.documentElement.classList.contains("is-preloading")), false, "no loader is left behind");
-  await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight)); await page.waitForTimeout(500);
-  assert.equal(await page.evaluate(() => [...document.querySelectorAll(".rv-arm")].filter(el => !el.classList.contains("is-in") && el.getBoundingClientRect().top < innerHeight).length), 0, "everything on screen is revealed");
+  await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
+  // A slow CI runner can take longer than half a second to reveal the last screen, so wait for the result rather than a fixed time.
+  const unrevealed = () => [...document.querySelectorAll(".rv-arm")].filter(el => !el.classList.contains("is-in") && el.getBoundingClientRect().top < innerHeight).length;
+  await page.waitForFunction(() => ![...document.querySelectorAll(".rv-arm")].some(el => !el.classList.contains("is-in") && el.getBoundingClientRect().top < innerHeight), null, { timeout: 5000 }).catch(() => {});
+  assert.equal(await page.evaluate(unrevealed), 0, "everything on screen is revealed");
   assert.equal(await page.evaluate(() => [...document.querySelectorAll(".svc-card h3")].every(h => h.getBoundingClientRect().height > 0)), true);
   assert.deepEqual(problems.filter(p => !/vendor|ERR_FAILED|Failed to load|scenes/.test(p)), []);
   await context.close();

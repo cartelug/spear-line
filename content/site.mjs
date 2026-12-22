@@ -456,7 +456,7 @@ export const faq = [
 ];
 // Shown for the "Can I send an enquiry online?" answer, switched automatically by site configuration.
 export const onlineAnswer = {
-  closed: 'Online submission is not currently open. You can prepare your enquiry on the website, which creates a downloadable draft. Nothing is sent to Spear Line until online submission opens. Check the contact page for direct channels.',
+  closed: 'Yes. Fill in the enquiry form, then choose WhatsApp or email. Your app opens with the enquiry written out, and you press send there. You can also call or message Spear Line directly from the contact page.',
   open: 'Yes. Choose a service on the enquiry page, complete the short form and send it. You will receive a reference once it is received.'
 };
 

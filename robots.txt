@@ -1,8 +1,4 @@
-User-agent: facebookexternalhit
-User-agent: Twitterbot
-User-agent: LinkedInBot
-User-agent: WhatsApp
+User-agent: *
 Allow: /
 
-User-agent: *
-Disallow: /
+Sitemap: https://cartelug.github.io/spear-line/sitemap.xml

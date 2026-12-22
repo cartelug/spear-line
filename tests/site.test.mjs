@@ -32,12 +32,16 @@ test("every page has one h1, unique ids, described and sized images, and no inli
   }
 });
 
+const { release: { origin: siteOrigin } } = await import("../content/release.mjs");
+
 test("local resources resolve and only declared research and credit links leave the site", async () => {
   const researchLinks = new Set([vehiclePriceGuide.termsUrl, ...vehiclePriceGuide.vehicles.map(car => car.sourceUrl)]);
   for (const page of pages) {
     const html = await read(page), ids = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]));
     for (const [, attribute, ref] of html.matchAll(/(href|src)="([^"#?][^"]*)"/g)) {
       if (/^(mailto:|tel:)/.test(ref)) continue;
+      // Canonical addresses name the page itself at its public address.
+      if (attribute === "href" && ref === siteOrigin + "/" + (page === "index.html" ? "" : page) && html.includes('<link rel="canonical" href="' + ref + '">')) continue;
       // The only outbound links are the font and icon credits the licence asks for; nothing external is loaded.
       if (/^https:\/\/www\.onlinewebfonts\.com(\/icon)?$/.test(ref)) { assert.ok(html.includes(`<a href="${ref}">`), page + " credit is a plain link"); continue; }
       if (Object.values(pageGuides).some(g => g.sources.some(s => s.url === ref.replace(/&amp;/g, "&"))) || ["https://wa.me/256708735878", "https://wa.me/211920998562"].includes(ref)) { assert.ok(/<a[^>]+href=/.test(html)); continue; }
@@ -181,8 +185,8 @@ test("no invented stock claims or unsourced prices, and every footer discloses i
     const outsideGuide = html.replace(/<section\b[^>]*class="[^"]*market-guide[^"]*"[\s\S]*?<\/section>/g, "").replace(/<section\b[^>]*\bid="car-catalogue"[\s\S]*?<\/section>/, "");
     assert.doesNotMatch(visibleText(outsideGuide), /\bUSD \d|\$\s?\d/i, page + " prices only appear in the sourced research guide");
   }
-  assert.match(await read("enquire.html"), /Online submission is not currently open/);
-  assert.match(await read("app.js"), /Nothing has been sent to Spear Line/);
+  assert.match(await read("enquire.html"), /send it to Spear Line on WhatsApp or by email/);
+  assert.match(await read("app.js"), /Nothing has been sent to Spear Line yet/);
   assert.match(await read("timber-logistics.html"), /Timber loads need their own plan/);
 });
 
@@ -257,10 +261,22 @@ test("both confirmed contact lines and the business mailbox are configured", asy
   assert.match(await read("contact.html"), /Joh Ayom \/ South Sudan/);
 });
 
-test("pages stay out of search results until a launch origin is supplied", async () => {
-  for (const page of pages) assert.match(await read(page), /<meta name="robots" content="noindex,nofollow">/, page);
-  assert.match(await read("robots.txt"), /Disallow: \//);
-  assert.equal(await exists("sitemap.xml"), false);
+test("search engines may list the public pages, with a sitemap, canonical addresses and no listing for the 404 page", async () => {
+  const { release } = await import("../content/release.mjs");
+  const origin = release.origin;
+  assert.match(origin, /^https:\/\/[^/]+(\/[\w-]+)*$/);
+  for (const page of pages) {
+    const html = await read(page);
+    if (page === "404.html") { assert.match(html, /<meta name="robots" content="noindex,nofollow">/, page); continue; }
+    assert.match(html, /<meta name="robots" content="index,follow">/, page);
+    assert.match(html, new RegExp('<link rel="canonical" href="' + origin.replace(/[.\/]/g, "\\$&") + '/'), page);
+    assert.match(html, /<meta name="description" content="[^"]{40,}">/, page);
+  }
+  const robots = await read("robots.txt"), sitemap = await read("sitemap.xml");
+  assert.doesNotMatch(robots, /Disallow: \/\s*$/m);
+  assert.match(robots, new RegExp("Sitemap: " + origin.replace(/[.\/]/g, "\\$&") + "/sitemap\\.xml"));
+  assert.match(sitemap, new RegExp("<loc>" + origin.replace(/[.\/]/g, "\\$&") + "/</loc>"));
+  assert.doesNotMatch(sitemap, /404\.html/);
 });
 
 test("motion respects Reduce motion, pauses what is offscreen and while scrolling, and uses the tokens", async () => {

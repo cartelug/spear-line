@@ -17,6 +17,22 @@ export function launchErrors(config) {
   return errors;
 }
 
+// A static launch (GitHub Pages, no enquiry server) needs a real HTTPS address and a way to reach the business.
+export function staticLaunchErrors(origin, siteConfig = '') {
+  const errors = [];
+  try {
+    const url = new URL(origin);
+    if (url.protocol !== 'https:' || url.username || url.password || url.search || url.hash || origin.endsWith('/') || /^(localhost|127\.|0\.0\.0\.0|your-|example\.|test\.)/i.test(url.hostname)) errors.push('The release origin must be the public HTTPS address without a trailing slash.');
+  } catch { errors.push('The release origin must be the public HTTPS address.'); }
+  if (!/email:"[^"\s@]+@[^"\s@]+\.[^"\s@]+"/.test(siteConfig) && !/whatsapp:"\+?\d{7,15}"/.test(siteConfig)) errors.push('Set a public email or WhatsApp number in site-config.js so enquiries can reach Spear Line.');
+  return errors;
+}
+
+export function assertStaticLaunch(origin, siteConfig) {
+  const errors = staticLaunchErrors(origin, siteConfig);
+  if (errors.length) throw new Error('Search listing is blocked:\n- ' + errors.join('\n- '));
+}
+
 export function assertLaunchConfig(config = env) {
   const errors = launchErrors(config);
   if (errors.length) throw new Error('Public launch is blocked:\n- ' + errors.join('\n- '));

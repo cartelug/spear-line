@@ -171,15 +171,21 @@ test("the homepage consignment note opens the enquiry with service and destinati
   assert.ok(await keyboard.page.evaluate(() => document.querySelector(".waybill input[value=supplies]").checked)); await keyboard.context.close();
 });
 
-test("an enquiry can be prepared as a draft while online submission is off", { timeout: 60000 }, async () => {
+test("a finished enquiry opens WhatsApp or email with everything written out", { timeout: 60000 }, async () => {
   const { page, context } = await open("/enquire.html?service=logistics");
   await page.fill("[name=name]", "Test Buyer"); await page.fill("[name=contact]", "buyer@example.com");
   await page.fill("[name=pickup]", "Jinja"); await page.fill("[name=destination]", "Kampala"); await page.fill("[name=load]", "10 tonnes"); await page.fill("[name=timing]", "November");
   await page.check("[name=consent]");
   await page.click("#submit-enquiry");
-  await page.waitForSelector("#form-message .download-link", { timeout: 5000 });
-  assert.match(await page.textContent("#form-message"), /Nothing has been sent to Spear Line/);
-  assert.match(await page.getAttribute("#form-message .download-link", "download"), /^spear-line-logistics-enquiry\.txt$/);
+  await page.waitForSelector("#form-message .send-actions a", { timeout: 5000 });
+  assert.match(await page.textContent("#form-message"), /Nothing has been sent to Spear Line yet/);
+  const wa = new URL(await page.getAttribute("#form-message a[href^='https://wa.me/']", "href"));
+  assert.equal(wa.pathname, "/256708735878");
+  assert.match(wa.searchParams.get("text"), /Service: Logistics[\s\S]*Pickup: Jinja[\s\S]*Delivery destination: Kampala/);
+  const mail = await page.getAttribute("#form-message a[href^='mailto:']", "href");
+  assert.match(mail, /^mailto:enquiries@spearline\.africa\?subject=Website%20enquiry%3A%20Logistics/);
+  assert.match(decodeURIComponent(mail), /Cargo & estimated load: 10 tonnes/);
+  assert.equal(await page.$("#form-message .download-link"), null, "no file download any more");
   await context.close();
 });
 
