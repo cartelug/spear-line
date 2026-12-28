@@ -1,0 +1,509 @@
+You are the photographer for a series of adverts and short videos for Spear Line, a trading, supply and logistics company working in Uganda and South Sudan. Make the photographs in the numbered shot list below. They must look like real, candid photographs taken by a person who was there, not like stock photos and not like AI art.
+
+HOW TO RUN THIS
+- Generate a separate image for every shot number. One shot = one image file. Never put several shots in one picture. No grids, collages, split screens, borders or captions.
+- Work through the list in order. Make as many images as you can in each reply. Above each image write only its number, for example SL-013.
+- Do not ask me questions, do not describe the images, and do not suggest changes. Keep generating.
+- When you have to stop, finish with one line: "Next: SL-0xx". When I write "next", carry on from there.
+- "from 120" means jump to SL-120. "again 045" means make SL-045 again because something was wrong. "take two 045" means the same scene a few seconds later from a different angle.
+- For every image, give the image tool the LOOK section, the CAST line for anyone named, and the full shot text. Do not shorten or beautify them. Do this for shot 400 exactly as you did for shot 1.
+- If a shot is refused, write its number and "skipped" and go on.
+
+LOOK (applies to every image)
+Photorealistic candid photograph. Real, ordinary moment caught halfway through, not posed. Available light only, exactly as the shot describes it: white noon sun, flat cloud, open shade, rain, tube light, one bulb. Do not turn everything into golden hour. Natural, slightly muted colour. Real skin with pores, sweat, lines, uneven tone and dust. Clothes that have been worn and washed many times. Real clutter in the background. Small human imperfections in the photograph: a slightly tilted horizon, a shoulder cut by the frame, a hand a little blurred, someone in the foreground out of focus. People look at what they are doing, not at the camera, unless the shot says so. Correct hands with five fingers, correct tools, correct weight and shadows. No heavy retouching, no glow, no HDR, no plastic skin, no film-poster colour, no perfect symmetry.
+
+CAMERA (the word after the ratio)
+PHONE = snapshot on an ordinary phone held in the hand, wide lens, deep focus, slightly careless framing, a little noise.
+DOC = documentary photograph, 35 mm lens, close to the people, natural contrast.
+LONG = 85 to 135 mm lens from further away, soft foreground and background.
+NIGHT = very low light, high ISO, visible grain, some motion blur, true dark blacks.
+PLATE = camera on a tripod, nobody in frame, level and calm, large plain area for text.
+CUT = person on a plain, even chroma-green background for cutting out.
+
+FRAMING
+- 9:16 is upright for phones. If you cannot make 9:16, make 2:3 upright. Keep faces and hands in the middle of the height. Keep the top fifth and the bottom quarter simple (sky, wall, road, shadow), because the company name goes at the top and the phone number at the bottom.
+- 4:5 is upright for posts and flyers. 3:2 is wide for banners.
+- Wherever it fits, give the picture depth: something soft and close, the subject, and a background well behind. These stills will be turned into moving shots.
+- Use the highest quality and the largest size you have.
+
+PLACE
+Uganda: Kampala's hills, red murram roads, iron and clay-tile roofs, banana gardens, tea hills, Lake Victoria, white minibus taxis with a plain blue-checked band, motorcycle taxis, yellow jerrycans, eucalyptus-pole scaffolding, plastic chairs, barred windows, marabou storks. Traffic keeps left and steering wheels are on the right.
+South Sudan: Juba, the wide brown White Nile, mango trees, iron-sheet shops, hot white light, fine pale dust.
+People are East African, of all ages, builds and skin tones, including South Asian Ugandans, Muslim and Christian families, and tall, very dark-skinned South Sudanese people. Everyone is dressed for the weather and the job, and shown with dignity: capable, funny, tired, busy. No poverty clichés, no safari clichés.
+
+NEVER SHOW
+- Any readable text, letters or numbers: signs, sacks, cartons, screens, papers, clothing and vehicles are blank, turned away or out of focus. No watermarks.
+- Any logo or brand, including Spear Line's own, car badges, phone brands, drink brands, app screens or mobile-money colours.
+- Number plates (leave them blank or out of frame), flags, party colours, police, soldiers or official uniforms.
+- Famous or real people. Everyone is invented.
+- Alcohol, cigarettes, weapons, injuries, readable banknotes.
+- Anything a company could not prove: awards, certificates, "in stock" displays, crowds of customers cheering.
+
+CAST (twelve invented people who return; keep them identical every time)
+ROSE: 46, market wholesaler. Broad shoulders, round face, dark brown skin, small gap between her front teeth, mustard headwrap, faded printed dress, blue-grey apron with deep pockets.
+DENG: 38, trader from Juba. Very tall and slim, very dark skin, close-cropped hair, short pale-blue shirt with a pen in the pocket, steel watch.
+OKELLO: 52, building contractor. Stocky, dark brown skin, grey stubble, faded olive cap, checked shirt with rolled sleeves, reading glasses on a cord, dusty boots.
+NAKATO: 29, shop owner. Medium-brown skin, long braids tied back, small gold hoops, white T-shirt under an open denim shirt.
+JOSEPH: 44, long-distance truck driver. Heavyset, dark brown skin, moustache, faded maroon polo shirt, small towel round his neck, sandals.
+GRACE: 35, accountant. Slim, dark brown skin, short twists, round glasses, plain green blouse, dark trousers. (In CUT shots her blouse is cream.)
+SUNIL: 57, hardware shop owner, Ugandan of South Asian descent. Greying moustache, thinning hair, cream short-sleeved shirt, pen behind his ear.
+AMINA: 33, restaurant owner. Brown skin, plum headscarf, sleeves rolled to the elbow, striped apron.
+BRIAN: 24, motorcycle courier. Lean, dark brown skin, short fade, plain faded red jersey, reflective vest, plain black helmet.
+ACHOL: 31, architect from South Sudan. Very tall, very dark skin, hair cropped almost to the scalp, long plain orange dress, one beaded bracelet, flat sandals.
+MOSES: 61, farmer and landowner. White hair, weathered dark brown skin, brown jacket a size too big, gumboots, carved walking stick.
+LYDIA and PETER: early thirties, a couple. She has a short natural afro and a yellow cardigan; he is broad with a short beard and a grey T-shirt. Their toddler is two years old and wears a blue jumper.
+
+SHOT LIST (400 images: SL-001 to SL-400)
+
+A. THE CAST
+Make these first. Everyone here comes back later, so keep each face, build and outfit the same every time their name appears.
+SL-001 | 9:16 | DOC | ROSE at her produce stall before the rush, wiping her hands on her apron, half a smile at someone just left of the camera. Overcast morning, plastic tarp overhead turning the light slightly blue, onions out of focus in front of her.
+SL-002 | 9:16 | DOC | DENG standing in the doorway of a small trading shop in Juba, one hand on the frame, squinting because the noon sun outside is harsh. Dim interior behind him, dust on the step, his shirt slightly untucked on one side.
+SL-003 | 9:16 | DOC | OKELLO on an unfinished concrete floor, glasses pushed up on his forehead, looking straight into the lens as if interrupted mid-sentence. Grey daylight through empty window openings, cement dust on his sleeves.
+SL-004 | 9:16 | PHONE | NAKATO sitting on a stack of plain cartons in a narrow shop aisle, laughing at something off camera, one shoe half off. Mixed light from a cool ceiling tube and the warm street door.
+SL-005 | 9:16 | DOC | JOSEPH leaning on the open door of an old truck cab, towel round his neck, tired and friendly. Early light, long shadows, condensation still on the windscreen.
+SL-006 | 9:16 | DOC | GRACE at a crowded desk, chin on her hand, looking up from a ledger with a small sceptical smile. Window light from one side, a standing fan and a mug of tea in soft focus.
+SL-007 | 9:16 | DOC | SUNIL behind the counter of a packed hardware shop, arms folded on the counter, mildly amused. Shelves of unlabelled boxes, hanging hosepipe coils, one bare bulb above him.
+SL-008 | 9:16 | DOC | AMINA in the kitchen doorway of a small restaurant, sleeves rolled up, holding a ladle, turned as though someone has just called her name. Steam behind her, daylight from the street on her face.
+SL-009 | 9:16 | PHONE | BRIAN sitting sideways on his parked motorcycle, helmet on the fuel tank, grinning at a friend beside the camera. Bright shade under a mango tree, spots of sun on his knees.
+SL-010 | 9:16 | DOC | ACHOL on a red-earth plot of land, hand up to shade her eyes, wind pulling at her orange dress. High sun, hard shadow, dry grass and one marker post behind her.
+SL-011 | 9:16 | DOC | MOSES on a wooden bench outside his house, both hands on a walking stick, looking directly and calmly at the camera. Soft light under the iron-roof veranda, chickens blurred behind.
+SL-012 | 9:16 | PHONE | LYDIA and PETER with their toddler on Peter's shoulders, outside a gate in a quiet street, all three looking at different things. Late afternoon, not golden, thin cloud.
+
+B. THE CALL
+One person, one phone, one need. The background shows what they are asking for. Phones are plain dark slabs with the screen turned away or blank.
+SL-013 | 9:16 | DOC | ROSE on the phone at her stall, a finger in her other ear against the noise, counting on the table with a tomato. Crowd passing behind her, one shopper blurred across the edge of the frame.
+SL-014 | 9:16 | DOC | DENG pacing outside a closed shutter with the phone to his ear, free hand drawing a shape in the air as he explains a size. Harsh midday light, short shadow, dust.
+SL-015 | 9:16 | DOC | OKELLO on the phone at the top of a concrete staircase with no rail, looking down at a wall that has stopped halfway because the blocks ran out. Flat white sky.
+SL-016 | 9:16 | LONG | JOSEPH on the phone beside a long line of parked trucks, laughing hard, eyes shut. Heat shimmer, other drivers sitting in the shade under a trailer behind him.
+SL-017 | 9:16 | DOC | NAKATO on the phone in front of a nearly empty shelf, pointing at the gap though nobody can see her. Fluorescent light, one carton open at her feet.
+SL-018 | 9:16 | DOC | AMINA with the phone held between ear and shoulder, stirring a very large pot with both hands. Steam, a kitchen helper blurred past the doorway.
+SL-019 | 9:16 | PHONE | BRIAN stopped at the roadside, helmet pushed back, phone to his ear, one foot on the ground. Kampala traffic blurred behind, light rain on the handlebars.
+SL-020 | 9:16 | DOC | GRACE walking down an office corridor on a call, folder pressed to her chest, mid-stride and slightly blurred. Daylight from a stairwell window ahead of her.
+SL-021 | 9:16 | DOC | SUNIL on the shop phone writing on the back of a torn carton, pen moving, glasses low on his nose. A customer's elbow and shoulder soft in the foreground.
+SL-022 | 9:16 | LONG | ACHOL on the phone in the middle of an empty plot, tiny against the land, one arm pointing at where a house could stand. Big pale sky above her with room for text.
+SL-023 | 9:16 | DOC | MOSES holding the phone slightly away from his ear, shouting cheerfully the way people do on a bad line. Maize behind him, rubber boots, morning mist lifting.
+SL-024 | 9:16 | PHONE | PETER on the phone on a balcony hung with washing, toddler tugging at his trouser leg. City hillside behind, cloudy evening.
+SL-025 | 9:16 | DOC | LYDIA on the phone in an empty rented room, turning slowly to describe it, her reflection in the bare window. One plastic chair, afternoon light on a patchy wall.
+SL-026 | 9:16 | DOC | A hotel storekeeper in her fifties on the phone, reading quantities from a clipboard inside a cool pantry, breath held as she counts. Dim, one ceiling tube.
+SL-027 | 9:16 | DOC | A young site foreman on the phone in the rain, sheltering under a sheet of roofing iron held up by a colleague. Both are laughing. Grey light, running water.
+SL-028 | 9:16 | DOC | A school bursar in his sixties on the phone at a window, looking out at a playground he is not really seeing. Paper files tied with string beside him.
+SL-029 | 9:16 | LONG | A woman in office clothes and flat shoes on the phone while crossing a busy Kampala street, one hand up to stop a motorcycle. Everything around her blurred.
+SL-030 | 9:16 | DOC | A mechanic lying half under a pickup with a phone on loudspeaker on the ground by his head, one greasy hand reaching for it. Low angle, workshop shade.
+SL-031 | 9:16 | DOC | A boat owner on the phone at a landing site on Lake Victoria, standing ankle-deep, trousers rolled. Wooden boats, birds, silver midday glare on the water.
+SL-032 | 9:16 | DOC | A tailor on the phone behind a sewing machine, pins between her lips, eyebrows up at what she is hearing. Cloth everywhere, daylight from the doorway.
+SL-033 | 9:16 | DOC | A gym instructor on the phone on the edge of a workout bench, towel over his shoulder, catching his breath. Plain concrete gym, open window.
+SL-034 | 9:16 | PHONE | A student on the phone sitting on a suitcase outside a hostel, trying to describe where she is. Friends unloading a mattress behind her.
+SL-035 | 9:16 | DOC | A pharmacy owner locking her shutter at dusk with the phone clamped to her shoulder. Street lamps just on, a queue of traffic lights and red tail lights behind her.
+SL-036 | 9:16 | NIGHT | A night watchman on the phone at a yard gate, face lit by one bulb, thermos beside him. Deep blue night, moths round the light.
+SL-037 | 9:16 | NIGHT | DENG on the phone inside a parked car, dashboard light on his chin, raindrops on the side window in sharp focus. City lights out of focus.
+SL-038 | 9:16 | NIGHT | ROSE counting the day's takings with the phone tucked against her shoulder, one lantern on the table. The market nearly dark behind her.
+SL-039 | 4:5 | DOC | OKELLO and a younger builder leaning over one phone on loudspeaker, both frowning, a rolled drawing under the older man's arm. Bright shade.
+SL-040 | 4:5 | DOC | NAKATO and her mother sharing one phone call in a shop, heads almost touching, the mother clearly about to interrupt. Warm bulb, blue daylight behind.
+SL-041 | 4:5 | DOC | Two brothers in a farm store arguing gently while one holds the phone up between them. Sacks, dust in a shaft of light.
+SL-042 | 4:5 | PHONE | Three friends round a cafe table, one on the phone holding up a hand for quiet, the other two trying not to laugh. Overcast window light.
+SL-043 | 3:2 | DOC | DENG on the phone on the left third of the frame, a long wall of plain grey shutters filling the rest. Clean space on the right for a headline. Noon.
+SL-044 | 3:2 | DOC | ROSE on the phone on the right third, a market lane falling away in soft focus on the left. Cloudy, colours a little dull.
+SL-045 | 3:2 | LONG | JOSEPH on the phone on the left third, an empty highway running away to the right. Early haze.
+SL-046 | 3:2 | DOC | GRACE on the phone at a window on the right third, dark office on the left with plenty of quiet shadow.
+SL-047 | 3:2 | DOC | ACHOL on the phone on the left third, red-earth land and white sky on the right.
+SL-048 | 9:16 | DOC | Close on a hand and ear only: a man's weathered hand pressing a phone to his ear, grey stubble, a pencil behind the ear. Everything else soft.
+SL-049 | 9:16 | DOC | Close on a mouth and phone only: a woman saying a word clearly, small gap in her teeth, sweat on her upper lip. Real skin, no make-up.
+SL-050 | 9:16 | DOC | Over the shoulder of a man on the phone as he looks at his handwritten list. The list is only loose scribbled lines, too soft to read.
+SL-051 | 9:16 | DOC | A phone ringing face down on a dusty workbench among nails and a tape measure, a hand just entering the frame to pick it up.
+SL-052 | 9:16 | DOC | The moment a call ends: a shop owner lowers the phone and breathes out, shoulders dropping, smiling to herself. Nobody else in frame.
+
+C. CUT-OUTS
+People to lift out and place over other pictures. Plain even chroma-green background (#00B140), full body or mid-thigh up, soft frontal light, no shadows on the green, no green clothing, whole outline inside the frame with a margin on every side.
+SL-053 | 9:16 | CUT | ROSE on the phone, mid-thigh up, free hand open in front of her, talking.
+SL-054 | 9:16 | CUT | DENG on the phone, mid-thigh up, pointing to something off to the left at shoulder height.
+SL-055 | 9:16 | CUT | OKELLO on the phone, mid-thigh up, holding a rolled drawing under one arm and nodding.
+SL-056 | 9:16 | CUT | JOSEPH on the phone, full body, weight on one leg, one hand in his pocket, laughing.
+SL-057 | 9:16 | CUT | NAKATO on the phone, mid-thigh up, looking straight at the camera and smiling with her mouth closed.
+SL-058 | 9:16 | CUT | AMINA on the phone, mid-thigh up, ladle in the other hand, listening hard.
+SL-059 | 9:16 | CUT | GRACE full body, walking towards the camera mid-step, folder in hand, phone at her ear.
+SL-060 | 9:16 | CUT | SUNIL from the waist up, both hands flat as if on a counter, eyebrows raised, waiting for an answer.
+SL-061 | 9:16 | CUT | BRIAN full body, helmet under one arm, other arm pointing down at the ground beside him.
+SL-062 | 9:16 | CUT | ACHOL full body, arms wide as if showing how big something is.
+SL-063 | 9:16 | CUT | MOSES full body with his stick, chin up, amused.
+SL-064 | 9:16 | CUT | PETER carrying a plain carton at chest height, full body, walking left to right, looking where he is going.
+SL-065 | 9:16 | CUT | LYDIA with the toddler on her hip, full body, both looking up at something above the frame.
+SL-066 | 9:16 | CUT | A young loader in a dusty grey T-shirt with a plain white sack on his shoulder, full body, side view, mid-step.
+SL-067 | 9:16 | CUT | A woman in a plain hard hat and faded blue work shirt, arms folded, mid-thigh up, looking at the camera without smiling.
+SL-068 | 9:16 | CUT | A man in running clothes tying his shoe, full body, crouched, looking up.
+
+D. BUILDING MATERIALS
+Dust, weight and measuring. Bags, blocks and boxes are plain, with no printing.
+SL-069 | 9:16 | DOC | Two men passing cement bags hand to hand off a truck, a cloud of grey dust caught mid-air, one with his eyes shut against it. Midday.
+SL-070 | 9:16 | DOC | A mason setting a level on a block wall, tongue between his teeth, string line running out of frame. Cloudy, soft light.
+SL-071 | 9:16 | DOC | Steel bars sliding off a flatbed, three men leaning back against the weight, a fourth shouting directions. Slight motion blur on the steel.
+SL-072 | 9:16 | DOC | OKELLO measuring a doorway with a tape, talking to someone behind the camera with the pencil in his mouth.
+SL-073 | 9:16 | DOC | Roofing sheets being carried across a site in the wind, bending between two men, one half running to keep up. Big sky.
+SL-074 | 9:16 | LONG | A woman mixing concrete with a shovel, headscarf, strong forearms, water splashing from a yellow jerrycan. Sun behind cloud.
+SL-075 | 9:16 | DOC | A painter on a wooden ladder rolling white paint on a new wall, paint freckles on his face and arms, radio on the floor.
+SL-076 | 9:16 | DOC | A tiler kneeling, tapping a floor tile with the handle of a trowel, ear tilted to hear if it is hollow. Low window light along the floor.
+SL-077 | 9:16 | DOC | Timber planks being chosen: a carpenter sighting along the edge of one with an eye shut, yard stacked behind him. Sawdust in the air.
+SL-078 | 9:16 | DOC | An electrician threading cable through a conduit in a bare wall, torch in his teeth, one coil round his shoulder.
+SL-079 | 9:16 | DOC | A plumber on his knees by a trench, laughing because water has just sprayed his shirt.
+SL-080 | 9:16 | PHONE | Lunch on site: five builders on upturned buckets eating from shared plates, helmets on the ground, one mid-story with his hands up.
+SL-081 | 9:16 | DOC | A hardware counter from the customer's side: a hand sorting screws on the wood, SUNIL counting under his breath.
+SL-082 | 9:16 | DOC | An apprentice in his early twenties carrying a wheelbarrow of sand up a plank, arms shaking a little, foreman watching.
+SL-083 | 9:16 | LONG | A crane hook and one bundle of steel against a completely white sky. Two tiny workers on the slab edge with safety lines. Lots of empty sky.
+SL-084 | 9:16 | DOC | A generator being unloaded down two planks by four people who all have a different opinion.
+SL-085 | 9:16 | DOC | Close on hands: thumb and finger testing the thickness of a roofing sheet edge. Scratches, a wedding ring, grey light.
+SL-086 | 9:16 | DOC | Close on a trowel cutting mortar along a line of blocks, grit visible, a drop about to fall.
+SL-087 | 9:16 | DOC | Close on a tape measure pulled across fresh timber, sawdust in the grain, a carpenter's pencil mark being made.
+SL-088 | 4:5 | DOC | OKELLO and ACHOL standing in the outline of a house marked in string on the ground, she pointing to where the kitchen goes, he scratching his head.
+SL-089 | 4:5 | DOC | A delivery of blocks being counted: two people touching each stack and counting out loud, one losing the count.
+SL-090 | 4:5 | DOC | A stack of plain cement bags under a flapping tarp in light rain, a man running in to hold down the corner.
+SL-091 | 3:2 | DOC | A small site at seven in the morning, workers arriving on foot along a wet murram road, one with a shovel on his shoulder. Mist, muted colour.
+SL-092 | 3:2 | DOC | A half-built two-storey house on a Kampala hillside, eucalyptus poles holding up the slab, washing on the line next door. Flat midday light.
+SL-093 | 3:2 | LONG | Long view down a row of hardware and timber yards on a dusty road, all signs blank or turned away, people loading a handcart.
+SL-094 | 3:2 | DOC | The first evening a house has a roof: a family standing inside with no walls plastered yet, looking up. Dusky blue light from the openings.
+
+E. MOTORS
+Used, driven, ordinary vehicles with no badges and no plates. In Uganda the steering wheel is on the right and traffic keeps left.
+SL-095 | 9:16 | DOC | PETER walking slowly round a used white SUV with his hands behind his back, crouching to look under it while the seller waits, arms folded. Overcast.
+SL-096 | 9:16 | DOC | LYDIA in the driver's seat for the first time, both hands on the wheel, seat too far back, laughing at the person taking the picture. Steering wheel on the right.
+SL-097 | 9:16 | PHONE | A family fitting far too much luggage into the back of an estate car, one bag balanced on another, a grandmother giving instructions from the front seat.
+SL-098 | 9:16 | DOC | A mechanic holding a torch in his mouth and pointing at something under a raised bonnet while the owner leans in with a worried face.
+SL-099 | 9:16 | LONG | A pickup loaded with mattresses, chairs and a goat's feed trough coming towards the camera on a murram road, dust rolling out behind. Noon.
+SL-100 | 9:16 | DOC | A thumb pressed into the tread of a worn tyre, red dust in the grooves, a new tyre leaning behind.
+SL-101 | 9:16 | DOC | A car being washed at a roadside bay: foam, a bucket, a man barefoot with trousers rolled, water arcing. Bright shade.
+SL-102 | 9:16 | DOC | The inside of a used car from the back seat: a buyer sniffing the upholstery, the seller watching him in the mirror.
+SL-103 | 9:16 | NIGHT | A mechanic working under one hanging bulb on the engine of a minibus, two passengers asleep on their bags beside it.
+SL-104 | 9:16 | DOC | BRIAN carefully polishing the fuel tank of his motorcycle with his shirt sleeve, kneeling, very serious.
+SL-105 | 9:16 | DOC | A woman farmer slapping the bonnet of a pickup twice, satisfied, seller holding out the keys. Hands and faces both in frame.
+SL-106 | 9:16 | LONG | A white minibus taxi leaning out of a roundabout in Kampala, conductor half out of the sliding door, everything else streaked. Grey morning.
+SL-107 | 9:16 | DOC | A driver asleep across the front seats of a parked van at midday, bare feet out of the window, one shoe on the dashboard.
+SL-108 | 9:16 | DOC | A hand turning a car key, elbow on the window ledge, dust dancing in a stripe of sun over the dashboard.
+SL-109 | 9:16 | DOC | Two brothers pushing a stalled hatchback through a puddle, one steering through the window, both soaked and shouting. Rain just stopped.
+SL-110 | 9:16 | DOC | A rack of car keys with plain blank tags on a pegboard, one empty hook, a hand reaching in.
+SL-111 | 9:16 | LONG | A row of used cars in a gravel yard after rain, roofs beaded with water, one shopper with an umbrella between them. Plenty of grey sky.
+SL-112 | 9:16 | DOC | A child's hand and a parent's hand both on the wing mirror of a car, their reflections bent in it.
+SL-113 | 4:5 | DOC | A buyer and a seller at the exact moment of the handshake over a bonnet, the buyer's friend counting on his fingers behind them. Shade.
+SL-114 | 4:5 | DOC | The first photo with a new car: a couple standing stiffly beside it while a neighbour tries to work the phone camera. Faces honest and a bit awkward.
+SL-115 | 4:5 | DOC | Close on a speedometer and a dusty dashboard with a small plastic flower stuck to it, road blurred through the windscreen.
+SL-116 | 4:5 | PHONE | A driver leaning out of a pickup window to ask an old man for directions, the old man pointing the other way. Red road, banana trees.
+SL-117 | 3:2 | LONG | An ordinary silver SUV climbing a red road between banana gardens, seen from a hillside, dust hanging in still air. Green, hazy, not golden.
+SL-118 | 3:2 | DOC | A pickup parked outside a rural trading centre in the rain, people sheltering under the shop verandas behind it. Reflections in the mud.
+SL-119 | 3:2 | DOC | The view through a dusty windscreen from the passenger seat: a long straight road, the driver's hand on the wheel at the right edge of the frame.
+SL-120 | 3:2 | LONG | Kampala traffic from a footbridge: cars, minibuses and motorcycles filling the frame edge to edge under a grey sky.
+SL-121 | 3:2 | DOC | A car at the edge of a lake at midday, all four doors open, a family picnicking on the bonnet and in the boot.
+SL-122 | 3:2 | NIGHT | A lone pickup at a fuel stop with no signs, tube lights buzzing, driver stretching his back. Empty dark sky for text.
+
+F. FOOD AND BEVERAGES
+Real shops, kitchens and markets. Sacks, bottles and tins are plain and unlabelled. No alcohol.
+SL-123 | 9:16 | DOC | ROSE throwing a watermelon to a man in the back of a pickup, the melon in mid-air between them. Overcast market light.
+SL-124 | 9:16 | DOC | A man asleep on a mountain of plain rice sacks, cap over his face, radio on his chest. Cool warehouse light from one high window.
+SL-125 | 9:16 | DOC | Beans pouring from a tin measure into a woven bag, some bouncing off the rim, a woman's forearms with flour on them.
+SL-126 | 9:16 | DOC | AMINA tasting soup from a spoon with her eyes closed, a helper waiting for the verdict. Steam, blackened pots.
+SL-127 | 9:16 | DOC | A shopkeeper on tiptoe balancing a tower of plain cooking-oil bottles, holding his breath. Tube light.
+SL-128 | 9:16 | DOC | A girl in her twenties rolling out chapati dough on a street table, traffic behind her, flour on her cheek.
+SL-129 | 9:16 | DOC | Hands breaking open a sack seam by pulling the thread, the cotton line curling away. Close, grain visible inside.
+SL-130 | 9:16 | DOC | Green bananas being unloaded by a chain of people from the top of a truck, one bunch in the air. Light rain, plastic ponchos.
+SL-131 | 9:16 | LONG | A market lane at noon through plastic tarps, blue and orange light on people's shoulders, a man carrying six trays of eggs very carefully.
+SL-132 | 9:16 | DOC | Close on a mango being chosen: a thumb pressing the skin near the stem, other mangoes soft behind.
+SL-133 | 9:16 | DOC | A hotel cook signing a blank delivery sheet against the wall with the pen upside down at first, laughing. Crates of vegetables at his feet.
+SL-134 | 9:16 | DOC | A wholesaler's weighing scale with a sack swinging from the hook, a hand steadying it, faces above out of focus watching the needle.
+SL-135 | 9:16 | PHONE | A crate of plain soft-drink bottles in a tub of ice and water, a hand diving in to the elbow. Midday.
+SL-136 | 9:16 | DOC | Tea pickers walking home along a red road with full baskets, one singing. Cloudy highland light, mist on the hill.
+SL-137 | 9:16 | DOC | A bakery at four in the morning, trays of bread coming out of a clay oven, baker shielding his face from the heat.
+SL-138 | 9:16 | DOC | Tomatoes sorted by three women on a mat, a small argument about one tomato. Shade cloth light.
+SL-139 | 9:16 | DOC | A boda rider with three crates of eggs strapped behind him, looking back at them before he sets off.
+SL-140 | 9:16 | DOC | Smoked fish turned on a rack at a landing site, eyes narrowed against smoke. Hazy morning on the water.
+SL-141 | 4:5 | DOC | A family lunch on a mat: hands reaching in from every side to matoke, beans and greens, no faces, one small hand stealing something.
+SL-142 | 4:5 | DOC | Roadside rolex being rolled: chapati, egg and tomato, the cook's wrists quick and slightly blurred, a queue of legs behind.
+SL-143 | 4:5 | DOC | Sacks of beans of six colours with their tops rolled back, a cat asleep on the end one. Shop shade.
+SL-144 | 4:5 | DOC | SUNIL sharing tea and biscuits with a delivery driver at the back of a store, both sitting on sacks.
+SL-145 | 4:5 | DOC | Coffee cherries poured from a basket by a farmer, one hand catching strays. Bright shade, red and green.
+SL-146 | 3:2 | DOC | A wholesale market at six in the morning, blue light, hundreds of cabbages in a wall, headlamps of a reversing truck. Traders in coats.
+SL-147 | 3:2 | DOC | A long restaurant kitchen shelf being restocked by two people, tins and jars plain, one passing up, one placing.
+SL-148 | 3:2 | LONG | A field of beans with four people bent at work in the distance, storm cloud behind them. Heavy sky for text.
+SL-149 | 3:2 | DOC | A wide table of cut fruit, pots and plates before a wedding lunch, cooks rushing out of focus behind it. Marquee light.
+SL-150 | 3:2 | DOC | A village shop at dusk seen from across the road, one bulb, three customers, a bicycle, everything else blue.
+
+G. LOGISTICS
+Sweat, waiting, ropes, water and roads. Trucks and containers are plain, with no company names or numbers.
+SL-151 | 9:16 | DOC | JOSEPH tightening a tarpaulin rope with his whole body, one foot on the wheel, teeth gritted. White midday light.
+SL-152 | 9:16 | DOC | Two loaders carrying a fridge up a narrow outside staircase, the one below seeing nothing at all, a neighbour guiding with both hands.
+SL-153 | 9:16 | LONG | A line of trucks at a border stretching to the horizon, drivers cooking on a small stove between two trailers. Heat haze.
+SL-154 | 9:16 | DOC | The inside of a truck cab: a simple dashboard with a flask, a towel and a family photo turned away, JOSEPH chewing sugar cane.
+SL-155 | 9:16 | DOC | A hand slapping the side of a truck twice to say go, dust jumping off the metal.
+SL-156 | 9:16 | DOC | A container door swinging open and three people leaning in to see, faces lit by the daylight bouncing out.
+SL-157 | 9:16 | DOC | A wooden boat being loaded with plain sacks on the Nile, men waist-deep, one balancing on the edge with arms out. Silver light.
+SL-158 | 9:16 | DOC | A woman yard clerk in a reflective vest shouting up to a driver, clipboard as a sunshade. Hard sun.
+SL-159 | 9:16 | DOC | A parcel carried through a flooded street on someone's head, water at the knees, the carrier smiling as if it is normal. After heavy rain.
+SL-160 | 9:16 | NIGHT | Truck headlights in rain on an empty highway, a man in a poncho checking a wheel with a torch. Reflections, spray.
+SL-161 | 9:16 | DOC | BRIAN handing a plain parcel over a gate, the gate too high, only the customer's hands visible.
+SL-162 | 9:16 | DOC | A forklift driver looking back over his shoulder, tongue out in concentration, pallet edges filling the frame.
+SL-163 | 9:16 | DOC | A pallet being wrapped by a woman walking round and round it with the film, slightly dizzy, laughing.
+SL-164 | 9:16 | LONG | A truck crossing a long bridge over a wide brown river, birds beneath, seen through reeds. Overcast.
+SL-165 | 9:16 | DOC | Close on a ratchet strap biting into the corner of a wooden crate, dust and loose threads.
+SL-166 | 9:16 | DOC | Close on a driver's cracked hands peeling an orange over the steering wheel.
+SL-167 | 9:16 | DOC | An ox cart and a delivery van passing each other on a narrow red track, both drivers raising a hand.
+SL-168 | 9:16 | DOC | A customs-yard waiting bench: five people, five kinds of patience, papers used as fans. No uniforms, no signs.
+SL-169 | 9:16 | LONG | The port at midday: a wall of plain containers, one tiny man walking along the bottom with an umbrella against the sun.
+SL-170 | 4:5 | DOC | A delivery note being signed on somebody's back, the back's owner laughing. Rain-wet road.
+SL-171 | 4:5 | DOC | Two people studying a hand-drawn map in the dust, one drawing with a stick, truck wheel at the edge of the frame.
+SL-172 | 4:5 | DOC | The moment a shop shutter goes up and the delivery is already waiting outside. Early blue light.
+SL-173 | 4:5 | DOC | Tyres, ropes, a jack and a thermos laid out beside a truck, its driver flat on his back underneath.
+SL-174 | 3:2 | LONG | A single truck on a road through the plains of northern Uganda, rainstorm on the right half of the sky, sun on the left.
+SL-175 | 3:2 | DOC | A river ferry carrying two trucks, a bus and a crowd, seen from the ramp as it lands. Grey water, people already walking off.
+SL-176 | 3:2 | LONG | Red road from a drone height, one truck, its dust trail crossing the whole frame. Noon, short shadows.
+SL-177 | 3:2 | NIGHT | A truck stop at night, food stall steam, a television's glow on a group of drivers, dark trailers behind.
+SL-178 | 3:2 | DOC | A railway siding with plain wagons, grass between the rails, two loaders sitting in an open wagon door eating lunch.
+SL-179 | 3:2 | DOC | A warehouse with its doors open on heavy rain, forklift paused, everyone standing watching the weather.
+SL-180 | 3:2 | LONG | A mountain road in cloud, one set of headlights coming round the bend. Very quiet frame.
+
+H. FITNESS
+Ordinary bodies of every age and size in ordinary clothes. Effort and laughter. No before-and-after, no flexing at the camera.
+SL-181 | 9:16 | DOC | BRIAN on his first day in a plain gym, looking at a barbell as if it might bite, trainer grinning behind him.
+SL-182 | 9:16 | DOC | A woman in her fifties in a long T-shirt and leggings finishing a push-up on her knees, face screwed up, friend counting for her.
+SL-183 | 9:16 | PHONE | Five friends collapsed on the grass after a run, one still standing with hands on knees. Grey early morning.
+SL-184 | 9:16 | DOC | Skipping rope in a yard, rope a blur, dust puffing under old trainers, washing line behind.
+SL-185 | 9:16 | DOC | A boxing trainer in his sixties holding pads for a young woman, his eyes wide at how hard she hits. Tin-roof gym, dusty light.
+SL-186 | 9:16 | LONG | Office workers in shirts and sports shoes climbing a steep Kampala stairway, one two steps ahead showing off.
+SL-187 | 9:16 | DOC | A dance class seen in a scratched mirror, half the group going the wrong way and laughing.
+SL-188 | 9:16 | DOC | MOSES stretching one arm overhead in his garden with great dignity, granddaughter in her twenties copying him.
+SL-189 | 9:16 | DOC | Close on chalky hands gripping a pull-up bar, forearms shaking.
+SL-190 | 9:16 | DOC | A sweaty face under a tap, eyes shut, water running off the chin. Hard sun.
+SL-191 | 9:16 | DOC | Trainers being laced on a doorstep before dawn, one lamp, breath held in the quiet.
+SL-192 | 9:16 | DOC | A group stretching on a rooftop, city haze behind, a woman wobbling on one leg and grabbing her neighbour's shoulder.
+SL-193 | 9:16 | DOC | A swimmer with a kickboard at the edge of a plain pool, goggles pushed up, listening hard to the coach.
+SL-194 | 9:16 | LONG | A cyclist standing on the pedals up a long hill, banana trees, a boy on an old bicycle keeping pace beside him.
+SL-195 | 4:5 | DOC | A workplace stretching break: six colleagues between desks, arms up, one pretending to work.
+SL-196 | 4:5 | DOC | A football game on a red pitch at dusk, players of very different ages, the ball just out of frame.
+SL-197 | 4:5 | DOC | A trainer writing a plan on a pad resting on a tyre, trainee drinking water, both leaning on the wall. Page too soft to read.
+SL-198 | 4:5 | PHONE | Two mothers fast-walking with prams on a quiet road, deep in talk.
+SL-199 | 3:2 | DOC | An empty gym at six in the morning, mats rolled, one window open, light falling in a long bar. Room for text.
+SL-200 | 3:2 | LONG | Runners in a loose line on a lakeside road, low cloud, the last one waving at the camera.
+SL-201 | 3:2 | DOC | A red running track after rain, lanes full of sky, one person far away warming up.
+SL-202 | 3:2 | DOC | A community aerobics class in a car park, forty people, one speaker, nobody in step.
+
+I. REAL ESTATE
+Lived-in or nearly finished homes, never show-homes. Keys, gates, stairs and first nights.
+SL-203 | 9:16 | DOC | LYDIA opening curtains in an empty flat and light hitting the dust, PETER behind her testing a tap.
+SL-204 | 9:16 | DOC | A key turning stiffly in a new lock, shoulder against the door, a carton held between the knees.
+SL-205 | 9:16 | DOC | ACHOL and MOSES walking the edge of a plot, he pointing with his stick, she lifting her hem over wet grass.
+SL-206 | 9:16 | DOC | A couple on the floor of a bare living room eating chips from paper, one lamp, no furniture yet. First night.
+SL-207 | 9:16 | DOC | An agent running ahead up a stairwell to open a door, visitors out of breath a floor below.
+SL-208 | 9:16 | DOC | A landlord on a stepladder changing a bulb while the new tenant holds his legs and passes him the wrong one.
+SL-209 | 9:16 | DOC | A child's height being marked on a doorframe in pencil, parent squinting to get the line straight.
+SL-210 | 9:16 | LONG | Apartment balconies on a cloudy day: washing, plants, a man shaving, a woman shaking out a rug.
+SL-211 | 9:16 | DOC | A mattress stuck in a doorway with someone at each end, one of them lying on it in defeat.
+SL-212 | 9:16 | DOC | A hand on a rough boundary stone in long grass, red soil under the nails.
+SL-213 | 9:16 | DOC | A woman standing alone in an empty shop unit with her arms out, measuring it in her head. Shutter half up, street behind.
+SL-214 | 9:16 | DOC | A kitchen in use: mismatched pots, steam on the window, somebody dancing with a wooden spoon.
+SL-215 | 9:16 | DOC | GRACE peering into a fuse box by phone light while a caretaker offers three different explanations.
+SL-216 | 9:16 | LONG | A hillside of tiled and iron roofs after rain, one roof being swept. Kampala, low cloud.
+SL-217 | 9:16 | DOC | A gate being painted by a caretaker, black paint on his sandals, a goat walking in behind him.
+SL-218 | 4:5 | DOC | A housewarming: too many people in one small room, plates on knees, someone tall ducking under the lamp.
+SL-219 | 4:5 | DOC | Paperwork on a car bonnet at a plot: papers held down with a stone, two heads bent over them. Wind.
+SL-220 | 4:5 | DOC | A removal pickup outside a house, a sofa on the grass with a grandmother already sitting on it.
+SL-221 | 4:5 | DOC | An empty office floor with cables hanging, three founders arguing about where the desks go.
+SL-222 | 3:2 | DOC | A wide plot of land with string lines and pegs, distant trees, pale sky. Nobody in frame.
+SL-223 | 3:2 | DOC | A quiet residential street in Entebbe, jacaranda, a sleeping dog, two people chatting over a gate.
+SL-224 | 3:2 | DOC | The view from an unfinished top floor across a green city, a plastic chair, a hard hat on it.
+SL-225 | 3:2 | NIGHT | A block of flats in the evening, about half the windows lit, one person on a balcony with a cup.
+SL-226 | 3:2 | DOC | A farmhouse veranda with a wooden table laid for lunch, hills behind, wind lifting the cloth.
+
+J. LEISURE AND HOSPITALITY
+Food, music and company. Soft drinks, juice, tea and coffee only. No alcohol, bottles of spirits or bar shelves.
+SL-227 | 9:16 | DOC | AMINA setting down four plates at once, a customer pulling his elbows in, everybody looking at the food.
+SL-228 | 9:16 | DOC | A waiter in his fifties laughing with a regular, tray under his arm, cloth on his shoulder. Afternoon shade.
+SL-229 | 9:16 | NIGHT | A guitarist between songs on a small stage, tuning by ear, one warm lamp, dark room.
+SL-230 | 9:16 | DOC | Fresh passion-fruit juice poured from high into a glass, a splash escaping. Side light from a window.
+SL-231 | 9:16 | DOC | A chef on her break on the back step, clogs off, face up to the breeze.
+SL-232 | 9:16 | NIGHT | Friends squeezed on one bench under string lights, somebody mid-joke, somebody wiping tears of laughter. Direct phone flash.
+SL-233 | 9:16 | DOC | A birthday cake coming through a doorway, faces lit from below, one candle already out.
+SL-234 | 9:16 | DOC | Tables being set before opening: a hand smoothing a plain cloth, chairs still upside down.
+SL-235 | 9:16 | DOC | Coffee roasted in a pan on charcoal, smoke, a woman leaning back from it with half-closed eyes.
+SL-236 | 9:16 | DOC | A hotel porter with four bags and a rolled carpet, refusing help with a smile.
+SL-237 | 4:5 | DOC | A table from above after the meal: bones, orange peel, wet rings from glasses, phones face down, elbows.
+SL-238 | 4:5 | PHONE | A dance floor at a wedding, aunties in front, one shoe on the floor. Flash and blur.
+SL-239 | 4:5 | DOC | Grilled tilapia, lime and kachumbari on a dented metal tray, a hand already pulling a piece off.
+SL-240 | 4:5 | DOC | A barista and a customer both looking doubtfully at a very bad heart drawn in milk.
+SL-241 | 3:2 | NIGHT | An open-air screening of a football match, faces lit blue, half the crowd standing. Screen out of frame.
+SL-242 | 3:2 | DOC | A garden restaurant before the guests: long table, plastic chairs, a man raking leaves, soft cloud.
+SL-243 | 3:2 | DOC | A lakeside deck at noon, two people asleep in chairs, a paperback open on the floor.
+SL-244 | 3:2 | NIGHT | An empty terrace under string lights after closing, one chair turned round, city lights soft behind. Room for text.
+
+K. MONEY AND SMALL BUSINESS
+Records, plans and trust. Notes are folded, partly hidden and never readable. No card or bank names.
+SL-245 | 9:16 | DOC | A savings group in a circle on benches, one woman reading from an exercise book, others checking with their own lips moving.
+SL-246 | 9:16 | DOC | ROSE writing in a ledger with the pencil stub tied to it by string, sacks as a desk.
+SL-247 | 9:16 | DOC | GRACE explaining a page to an older farmer, both fingers on the same line, his eyebrows rising as he gets it.
+SL-248 | 9:16 | DOC | A woman unlocking her own small shop for the first time, looking back at someone with pride. Morning.
+SL-249 | 9:16 | DOC | A tin box of folded notes and coins being closed by two hands, wedding ring, worn lid.
+SL-250 | 9:16 | DOC | A young couple at a kitchen table late in the evening, receipts in rows, one asleep on their folded arms.
+SL-251 | 9:16 | DOC | A carpenter showing a chair to a customer who sits down and refuses to get up.
+SL-252 | 9:16 | DOC | DENG waiting on a bench outside an office, papers in a plastic sleeve, polishing one shoe on the back of his trouser leg.
+SL-253 | 9:16 | DOC | A calculator, a cup of tea and a ledger on a shop counter, a hand hovering over the total. Close, soft window light.
+SL-254 | 9:16 | LONG | A street vendor pushing a cart up a hill at dawn, leaning so hard that her body is a straight line.
+SL-255 | 9:16 | DOC | A welder lifting his mask to look at his finished gate, sparks still cooling on the ground.
+SL-256 | 9:16 | DOC | Twin sisters running a salon, one braiding, one taking a payment by phone, both talking at once. Phone screen hidden.
+SL-257 | 4:5 | DOC | Two hands exchanging a plain envelope and a receipt book over a counter, faces out of frame.
+SL-258 | 4:5 | DOC | A stall owner arranging her first stock in a perfect line, stepping back to look.
+SL-259 | 4:5 | DOC | A farmer and his son measuring sacks against a list, disagreeing politely.
+SL-260 | 4:5 | DOC | A meeting under a tree, plastic chairs in the dust, a treasurer standing with a notebook, everyone listening.
+SL-261 | 3:2 | DOC | A trading street waking up, shutters halfway, sweepers, long blue shadows.
+SL-262 | 3:2 | DOC | A bookkeeper's desk by a barred window, files tied with string, an empty chair pushed back. Space on the wall for text.
+SL-263 | 3:2 | LONG | A woman walking along the top of a ridge with a basin on her head, tiny under a huge cloudy sky.
+SL-264 | 3:2 | DOC | A workshop with three people at three benches, all concentrating, sawdust and radio.
+
+L. DIGITAL SERVICES
+Work on screens without showing the screens. Displays are turned away, blank or too soft to read.
+SL-265 | 9:16 | DOC | NAKATO photographing her own shop goods on a white sheet hung from a shelf, a friend holding up a lamp.
+SL-266 | 9:16 | DOC | A designer in his twenties rubbing his eyes at a laptop, face lit by it, ink on his fingers. Late.
+SL-267 | 9:16 | DOC | A videographer walking backwards filming a cook, about to bump into a chair, assistant's hand out to stop him.
+SL-268 | 9:16 | DOC | A shop owner in her sixties being shown something on a phone by her nephew, glasses at the end of her nose.
+SL-269 | 4:5 | DOC | Sketches of a page layout spread on a floor, three pairs of feet around them.
+SL-270 | 4:5 | DOC | Two people at one desk, one typing, the other pointing at the back of the screen with a samosa.
+SL-271 | 4:5 | DOC | A phone on a tiny tripod filming a plate of food, everything important happening behind it.
+SL-272 | 3:2 | DOC | A small studio with one window, two desks, cables, a plant that needs water, nobody there.
+SL-273 | 3:2 | DOC | A team lunch round a desk pushed clear of laptops, one person still wearing headphones.
+SL-274 | 3:2 | DOC | A wall of plain sticky notes in late light, a hand moving one of them.
+
+M. HANDS AND SMALL THINGS
+Very close shots for quick cuts. Fill the frame, one action, shallow focus, real skin and dirt.
+SL-275 | 9:16 | DOC | A pencil pressed so hard on a notepad that the lead snaps. The writing is only loose lines.
+SL-276 | 9:16 | DOC | A thumb flicking dust off a phone lying face down on a wooden counter.
+SL-277 | 9:16 | DOC | Keys dropped into an open palm, the palm just closing.
+SL-278 | 9:16 | DOC | A rubber stamp hitting an ink pad, blue ink on two fingers.
+SL-279 | 9:16 | DOC | String being pulled tight round a brown parcel, a finger holding the knot.
+SL-280 | 9:16 | DOC | Rice running between fingers back into a sack.
+SL-281 | 9:16 | DOC | A padlock snapping shut on a shutter, flakes of old paint falling.
+SL-282 | 9:16 | DOC | Tea being poured from a flask lid held in a gloved hand, steam against cold air.
+SL-283 | 9:16 | DOC | A hand on a gear stick, vibration, dust in the seams of the leather.
+SL-284 | 9:16 | DOC | A spirit-level bubble settling in the middle, a thumb at the edge.
+SL-285 | 9:16 | DOC | Two hands meeting in a real handshake, one floury, one oily, sleeves pushed up.
+SL-286 | 9:16 | DOC | A page of a school exercise book being turned with a wet fingertip, page blank or blurred.
+SL-287 | 9:16 | DOC | A shutter handle being pushed up with both hands, light entering from below.
+SL-288 | 9:16 | DOC | A light switch pressed for the first time, wet paint round it, a fingerprint left in the paint.
+SL-289 | 9:16 | DOC | A ball of red earth crumbled between a farmer's fingers.
+SL-290 | 9:16 | DOC | Water filling a yellow jerrycan at a tap, overflow running across bare toes.
+SL-291 | 9:16 | DOC | A tyre being pumped, the needle of a scratched gauge climbing, face reflected in the glass.
+SL-292 | 9:16 | DOC | An apron being tied behind a back in a quick double knot.
+SL-293 | 9:16 | DOC | A folded paper being tucked into a shirt pocket and patted twice.
+SL-294 | 9:16 | DOC | A hand flat on a car roof in the rain, drops jumping round it.
+SL-295 | 9:16 | DOC | Boot prints crossing wet cement, somebody's stick already smoothing one of them out.
+SL-296 | 9:16 | DOC | A crate label torn off, plain cardboard fibres curling, a nail in a hand beside it.
+
+N. PLACES WITHOUT PEOPLE
+Quiet pictures for headlines and phone numbers to sit on. Keep one large calm area: sky, road, wall, water or shadow.
+SL-297 | 9:16 | PLATE | A straight tarmac road through green hills under heavy white cloud, road filling the bottom half, empty.
+SL-298 | 9:16 | PLATE | A red murram road after rain, puddles full of sky, banana leaves leaning in from the left.
+SL-299 | 9:16 | PLATE | Kampala's hills from a rooftop at midday, haze, a few marabou storks on a mast, large empty sky.
+SL-300 | 9:16 | PLATE | Kampala at blue hour just after rain, wet roofs, first windows lit, sky deep navy.
+SL-301 | 9:16 | PLATE | The White Nile at Juba, wide, brown and flat, one reed bank, high white sun.
+SL-302 | 9:16 | PLATE | A plain plaster wall in shade with one stripe of sun, faded blue paint, a nail with nothing on it.
+SL-303 | 9:16 | PLATE | The empty loading bay of a warehouse, wet concrete floor reflecting a grey doorway.
+SL-304 | 9:16 | PLATE | A wall of plain sacks from floor to frame edge, shaft of cold light across the top third.
+SL-305 | 9:16 | PLATE | A wall of plain shipping containers in faded blue, rust streaks, tarmac below.
+SL-306 | 9:16 | PLATE | A dark shop interior seen from the street, one bulb far inside, open door, deep shadow all round.
+SL-307 | 9:16 | PLATE | A wooden market table, scrubbed and empty, market blurred behind it.
+SL-308 | 9:16 | PLATE | An unfinished concrete room with a square window opening and only sky outside.
+SL-309 | 9:16 | PLATE | An empty car park with fresh rain and one painted line running to the horizon.
+SL-310 | 9:16 | PLATE | A long grass verge and telephone wires against a pale sky, one bird.
+SL-311 | 9:16 | PLATE | A hardware shop's back wall of plain drawers and tins, evenly lit, slightly dusty.
+SL-312 | 9:16 | PLATE | A lakeside at dawn, no sun yet, water the same colour as the sky, a tied-up canoe.
+SL-313 | 9:16 | PLATE | A red running track, lanes curving out of the frame, cloudy light.
+SL-314 | 9:16 | PLATE | A kitchen worktop by a window, tomatoes on one side, bare wood on the other.
+SL-315 | 9:16 | PLATE | A stairwell in an apartment block looking up, plain walls, daylight at the top.
+SL-316 | 9:16 | PLATE | An empty terrace with stacked chairs, string lights off, city haze.
+SL-317 | 9:16 | NIGHT | An empty highway at night with only cat's-eye reflections and one far headlight. Mostly black.
+SL-318 | 9:16 | NIGHT | Rain on a windscreen at night, coloured lights dissolved into dots, wipers just stopped.
+SL-319 | 3:2 | PLATE | The same straight road through green hills, wide, white sky, road entering bottom centre.
+SL-320 | 3:2 | PLATE | Tea hills in broken cloud, one thin road line through them.
+SL-321 | 3:2 | PLATE | A wide savannah road in northern Uganda, storm light, nothing moving.
+SL-322 | 3:2 | PLATE | The edge of Juba from a low hill, iron roofs, mango trees, dust in the air, noon.
+SL-323 | 3:2 | PLATE | Lake Victoria under low grey cloud, one line of land.
+SL-324 | 3:2 | PLATE | A big empty yard of packed red earth, wall along the back, tyre marks.
+SL-325 | 3:2 | PLATE | Stacked timber filling the left third, open yard and pale sky on the right.
+SL-326 | 3:2 | PLATE | A clean concrete floor and a bare block wall, soft daylight from the left.
+SL-327 | 3:2 | PLATE | A border road at dawn, barrier up, no signs, no one there, mist.
+SL-328 | 3:2 | PLATE | A harbour at midday, cranes small on the horizon, flat water in front.
+SL-329 | 4:5 | PLATE | A brown cardboard box, plain, closed, on a doorstep, rain just starting on the step.
+SL-330 | 4:5 | PLATE | A set of keys on a bare window ledge, garden blurred outside.
+SL-331 | 4:5 | PLATE | A plain notebook and a stub of pencil on a dusty truck bonnet, the page empty.
+SL-332 | 4:5 | PLATE | One plastic chair in the shade of a mango tree, swept red earth all round it.
+
+P. EIGHT SHORT STORIES
+Five frames each, in order, same people, same clothes, same place, same weather. Each frame is a few minutes later. Generate each story as five separate images.
+SL-333 | 9:16 | DOC | STORY 1, THE WALL, frame 1: OKELLO and three builders look at a wall that stops at waist height. The last block has just been laid. Overcast.
+SL-334 | 9:16 | DOC | STORY 1 frame 2: OKELLO walks away from them with the phone to his ear, one hand on his hip.
+SL-335 | 9:16 | DOC | STORY 1 frame 3: a plain flatbed of blocks reverses towards the site, a builder waving it in with his cap.
+SL-336 | 9:16 | DOC | STORY 1 frame 4: a chain of hands passing blocks along, OKELLO in the middle of it, laughing.
+SL-337 | 9:16 | DOC | STORY 1 frame 5: the same wall, now above head height, builders sitting along the bottom eating lunch.
+SL-338 | 9:16 | DOC | STORY 2, THE SHELF, frame 1: NAKATO's shop, one customer pointing at an empty shelf, NAKATO wincing.
+SL-339 | 9:16 | DOC | STORY 2 frame 2: NAKATO on an upturned crate, phone at her ear, making a list on her own forearm in pen strokes too loose to read.
+SL-340 | 9:16 | DOC | STORY 2 frame 3: BRIAN and a loader stacking plain cartons in the doorway, blocking out the light.
+SL-341 | 9:16 | DOC | STORY 2 frame 4: NAKATO on tiptoe filling the shelf, BRIAN passing up a carton without looking.
+SL-342 | 9:16 | DOC | STORY 2 frame 5: the same customer walking out with full arms, holding the door open with one foot.
+SL-343 | 9:16 | DOC | STORY 3, THE CAR, frame 1: LYDIA, PETER and the toddler standing at a bus stop in the rain, one umbrella for three.
+SL-344 | 9:16 | DOC | STORY 3 frame 2: PETER on the phone under a shop awning, the toddler pulling his ear.
+SL-345 | 9:16 | DOC | STORY 3 frame 3: the family circling a used silver hatchback in a gravel yard, the toddler already inside.
+SL-346 | 9:16 | DOC | STORY 3 frame 4: LYDIA holding the key and pretending she is not going to cry.
+SL-347 | 9:16 | DOC | STORY 3 frame 5: the same bus stop from inside the car, rain on the window, the toddler asleep in a car seat.
+SL-348 | 9:16 | DOC | STORY 4, THE LOAD, frame 1: JOSEPH and DENG looking at a hill of sacks in a yard in Juba, both silent. White noon.
+SL-349 | 9:16 | DOC | STORY 4 frame 2: DENG on the phone pacing along the sacks, touching each one as he counts.
+SL-350 | 9:16 | DOC | STORY 4 frame 3: the truck half loaded, a loader asleep on top of it, JOSEPH throwing a cap at him.
+SL-351 | 9:16 | LONG | STORY 4 frame 4: the truck alone on a long road, late grey light, dust behind.
+SL-352 | 9:16 | DOC | STORY 4 frame 5: a gate opening from inside, JOSEPH's face appearing in the gap, dusty, grinning.
+SL-353 | 9:16 | DOC | STORY 5, THE KITCHEN, frame 1: AMINA opening a nearly empty sack of rice and looking into it. Early morning.
+SL-354 | 9:16 | DOC | STORY 5 frame 2: AMINA on the phone in the kitchen doorway, a full restaurant behind her already waiting.
+SL-355 | 9:16 | DOC | STORY 5 frame 3: sacks and crates coming through the back door, a cat escaping between legs.
+SL-356 | 9:16 | DOC | STORY 5 frame 4: lids coming off big pots, steam hiding everybody's faces.
+SL-357 | 9:16 | DOC | STORY 5 frame 5: AMINA finally sitting down to eat after the rush, alone, shoes off, happy.
+SL-358 | 9:16 | DOC | STORY 6, THE PLOT, frame 1: ACHOL alone on a bare plot, turning round to take it in.
+SL-359 | 9:16 | DOC | STORY 6 frame 2: ACHOL on the phone, drawing a rectangle in the earth with her sandal.
+SL-360 | 9:16 | DOC | STORY 6 frame 3: MOSES and ACHOL walking the boundary with string and pegs, goats following.
+SL-361 | 9:16 | DOC | STORY 6 frame 4: ACHOL and OKELLO inside the first knee-high walls, she stepping through where a door will be.
+SL-362 | 9:16 | DOC | STORY 6 frame 5: ACHOL on the finished doorstep at breakfast time, cup in hand, looking at the same view.
+SL-363 | 9:16 | DOC | STORY 7, THE RUN, frame 1: BRIAN on the edge of his bed before dawn staring at a pair of old trainers.
+SL-364 | 9:16 | DOC | STORY 7 frame 2: BRIAN on the phone on a doorstep, shoes on, not yet convinced.
+SL-365 | 9:16 | DOC | STORY 7 frame 3: BRIAN last in a group run, one arm stretched out to say wait.
+SL-366 | 9:16 | DOC | STORY 7 frame 4: BRIAN in the middle of the group, wetter, happier, rain falling.
+SL-367 | 9:16 | DOC | STORY 7 frame 5: BRIAN waiting at the corner for a new beginner who is last, clapping.
+SL-368 | 9:16 | DOC | STORY 8, THE LEDGER, frame 1: ROSE at her stall at closing time with a ledger full of loose papers falling out.
+SL-369 | 9:16 | DOC | STORY 8 frame 2: ROSE on the phone, pinning the papers down with an onion.
+SL-370 | 9:16 | DOC | STORY 8 frame 3: GRACE and ROSE side by side on sacks, one page between them, GRACE pointing.
+SL-371 | 9:16 | DOC | STORY 8 frame 4: ROSE nodding slowly, pencil to her lips, the numbers finally making sense.
+SL-372 | 9:16 | DOC | STORY 8 frame 5: ROSE opening a second stall in the morning, cloth coming off a new table, neighbours clapping.
+
+Q. BEFORE AND AFTER
+Pairs from one fixed camera position. The second image must match the first exactly in angle, lens and framing, so one can dissolve into the other.
+SL-373 | 3:2 | PLATE | PAIR 1a: an empty plot with grass, string and four pegs, a tree on the right, white sky.
+SL-374 | 3:2 | PLATE | PAIR 1b: the same view with a simple finished bungalow on it, the same tree, washing on a line.
+SL-375 | 9:16 | PLATE | PAIR 2a: bare wooden shop shelves with dust and one forgotten tin.
+SL-376 | 9:16 | PLATE | PAIR 2b: the same shelves full of plain sacks, bottles and boxes, slightly untidy.
+SL-377 | 9:16 | PLATE | PAIR 3a: an empty concrete room with a bulb on a wire.
+SL-378 | 9:16 | PLATE | PAIR 3b: the same room lived in: sofa, rug, curtains, a school bag on the floor.
+SL-379 | 3:2 | PLATE | PAIR 4a: an empty yard of packed earth in the morning.
+SL-380 | 3:2 | PLATE | PAIR 4b: the same yard with a plain truck half loaded and people working round it.
+SL-381 | 9:16 | PLATE | PAIR 5a: a bare restaurant table with one wobbling leg folded over.
+SL-382 | 9:16 | PLATE | PAIR 5b: the same table crowded with food, eight hands and spilled juice.
+SL-383 | 3:2 | PLATE | PAIR 6a: a dry murram road at noon, nobody on it.
+SL-384 | 3:2 | PLATE | PAIR 6b: the same road at dusk with a line of headlights coming towards us.
+SL-385 | 9:16 | PLATE | PAIR 7a: a bare room with a cracked mirror and one rolled mat.
+SL-386 | 9:16 | PLATE | PAIR 7b: the same room as a busy small gym class, mirror full of people.
+SL-387 | 9:16 | PLATE | PAIR 8a: a garage space with a shape under a dusty sheet.
+SL-388 | 9:16 | PLATE | PAIR 8b: the same space with the sheet on the floor and an ordinary clean pickup, door open.
+
+R. FACES FOR HALF A SECOND
+Tight portraits for fast cuts. Straight into the lens unless it says otherwise. Every pore, no make-up look, no studio light.
+SL-389 | 9:16 | LONG | A woman of seventy trying not to smile and failing. Open shade, white headscarf, green leaves behind.
+SL-390 | 9:16 | LONG | A man of thirty who has just understood something, mouth slightly open. Window light from one side, dark room.
+SL-391 | 9:16 | LONG | SUNIL raising one eyebrow at a number he has just been told. One bulb above, shop dark behind him.
+SL-392 | 9:16 | LONG | A young woman in a plain hard hat blowing a drip of rain off the end of her nose. Grey sky.
+SL-393 | 9:16 | LONG | A cook looking up through steam, half her face hidden, eyes bright.
+SL-394 | 9:16 | LONG | A driver at a wet side window waiting for an answer, drops sharp in front of his cheek.
+SL-395 | 9:16 | LONG | A market porter with a rolled cloth on his head, out of breath, looking past the camera. Noon.
+SL-396 | 9:16 | LONG | A woman mouthing two words slowly and clearly, as if to somebody on the other side of a window.
+SL-397 | 9:16 | LONG | A man laughing so hard that he has rocked back out of focus. Bright shade.
+SL-398 | 9:16 | LONG | A shopkeeper in her forties counting silently, lips moving, eyes up and to the left. Tube light.
+SL-399 | 9:16 | LONG | DENG listening, completely still, one bead of sweat at his temple. White wall behind.
+SL-400 | 9:16 | LONG | ACHOL at the end of a long day, pale dust on her lashes and forehead, content. Last light, already cool.
+
+Start now with SL-001. Do not reply with text first.

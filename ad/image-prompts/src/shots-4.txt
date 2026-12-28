@@ -1,0 +1,131 @@
+# M | Hands and small things | Very close shots for quick cuts. Fill the frame, one action, shallow focus, real skin and dirt.
+V DOC a pencil pressed so hard on a notepad that the lead snaps. The writing is only loose lines.
+V DOC a thumb flicking dust off a phone lying face down on a wooden counter.
+V DOC keys dropped into an open palm, the palm just closing.
+V DOC a rubber stamp hitting an ink pad, blue ink on two fingers.
+V DOC string being pulled tight round a brown parcel, a finger holding the knot.
+V DOC rice running between fingers back into a sack.
+V DOC a padlock snapping shut on a shutter, flakes of old paint falling.
+V DOC tea being poured from a flask lid held in a gloved hand, steam against cold air.
+V DOC a hand on a gear stick, vibration, dust in the seams of the leather.
+V DOC a spirit-level bubble settling in the middle, a thumb at the edge.
+V DOC two hands meeting in a real handshake, one floury, one oily, sleeves pushed up.
+V DOC a page of a school exercise book being turned with a wet fingertip, page blank or blurred.
+V DOC a shutter handle being pushed up with both hands, light entering from below.
+V DOC a light switch pressed for the first time, wet paint round it, a fingerprint left in the paint.
+V DOC a ball of red earth crumbled between a farmer's fingers.
+V DOC water filling a yellow jerrycan at a tap, overflow running across bare toes.
+V DOC a tyre being pumped, the needle of a scratched gauge climbing, face reflected in the glass.
+V DOC an apron being tied behind a back in a quick double knot.
+V DOC a folded paper being tucked into a shirt pocket and patted twice.
+V DOC a hand flat on a car roof in the rain, drops jumping round it.
+V DOC boot prints crossing wet cement, somebody's stick already smoothing one of them out.
+V DOC a crate label torn off, plain cardboard fibres curling, a nail in a hand beside it.
+# N | Places without people | Quiet pictures for headlines and phone numbers to sit on. Keep one large calm area: sky, road, wall, water or shadow.
+V PLATE a straight tarmac road through green hills under heavy white cloud, road filling the bottom half, empty.
+V PLATE a red murram road after rain, puddles full of sky, banana leaves leaning in from the left.
+V PLATE Kampala's hills from a rooftop at midday, haze, a few marabou storks on a mast, large empty sky.
+V PLATE Kampala at blue hour just after rain, wet roofs, first windows lit, sky deep navy.
+V PLATE the White Nile at Juba, wide, brown and flat, one reed bank, high white sun.
+V PLATE a plain plaster wall in shade with one stripe of sun, faded blue paint, a nail with nothing on it.
+V PLATE the empty loading bay of a warehouse, wet concrete floor reflecting a grey doorway.
+V PLATE a wall of plain sacks from floor to frame edge, shaft of cold light across the top third.
+V PLATE a wall of plain shipping containers in faded blue, rust streaks, tarmac below.
+V PLATE a dark shop interior seen from the street, one bulb far inside, open door, deep shadow all round.
+V PLATE a wooden market table, scrubbed and empty, market blurred behind it.
+V PLATE an unfinished concrete room with a square window opening and only sky outside.
+V PLATE an empty car park with fresh rain and one painted line running to the horizon.
+V PLATE a long grass verge and telephone wires against a pale sky, one bird.
+V PLATE a hardware shop's back wall of plain drawers and tins, evenly lit, slightly dusty.
+V PLATE a lakeside at dawn, no sun yet, water the same colour as the sky, a tied-up canoe.
+V PLATE a red running track, lanes curving out of the frame, cloudy light.
+V PLATE a kitchen worktop by a window, tomatoes on one side, bare wood on the other.
+V PLATE a stairwell in an apartment block looking up, plain walls, daylight at the top.
+V PLATE an empty terrace with stacked chairs, string lights off, city haze.
+V NIGHT an empty highway at night with only cat's-eye reflections and one far headlight. Mostly black.
+V NIGHT rain on a windscreen at night, coloured lights dissolved into dots, wipers just stopped.
+L PLATE the same straight road through green hills, wide, white sky, road entering bottom centre.
+L PLATE tea hills in broken cloud, one thin road line through them.
+L PLATE a wide savannah road in northern Uganda, storm light, nothing moving.
+L PLATE the edge of Juba from a low hill, iron roofs, mango trees, dust in the air, noon.
+L PLATE Lake Victoria under low grey cloud, one line of land.
+L PLATE a big empty yard of packed red earth, wall along the back, tyre marks.
+L PLATE stacked timber filling the left third, open yard and pale sky on the right.
+L PLATE a clean concrete floor and a bare block wall, soft daylight from the left.
+L PLATE a border road at dawn, barrier up, no signs, no one there, mist.
+L PLATE a harbour at midday, cranes small on the horizon, flat water in front.
+S PLATE a brown cardboard box, plain, closed, on a doorstep, rain just starting on the step.
+S PLATE a set of keys on a bare window ledge, garden blurred outside.
+S PLATE a plain notebook and a stub of pencil on a dusty truck bonnet, the page empty.
+S PLATE one plastic chair in the shade of a mango tree, swept red earth all round it.
+# P | Eight short stories | Five frames each, in order, same people, same clothes, same place, same weather. Each frame is a few minutes later. Generate each story as five separate images.
+V DOC STORY 1, THE WALL, frame 1: OKELLO and three builders look at a wall that stops at waist height. The last block has just been laid. Overcast.
+V DOC STORY 1 frame 2: OKELLO walks away from them with the phone to his ear, one hand on his hip.
+V DOC STORY 1 frame 3: a plain flatbed of blocks reverses towards the site, a builder waving it in with his cap.
+V DOC STORY 1 frame 4: a chain of hands passing blocks along, OKELLO in the middle of it, laughing.
+V DOC STORY 1 frame 5: the same wall, now above head height, builders sitting along the bottom eating lunch.
+V DOC STORY 2, THE SHELF, frame 1: NAKATO's shop, one customer pointing at an empty shelf, NAKATO wincing.
+V DOC STORY 2 frame 2: NAKATO on an upturned crate, phone at her ear, making a list on her own forearm in pen strokes too loose to read.
+V DOC STORY 2 frame 3: BRIAN and a loader stacking plain cartons in the doorway, blocking out the light.
+V DOC STORY 2 frame 4: NAKATO on tiptoe filling the shelf, BRIAN passing up a carton without looking.
+V DOC STORY 2 frame 5: the same customer walking out with full arms, holding the door open with one foot.
+V DOC STORY 3, THE CAR, frame 1: LYDIA, PETER and the toddler standing at a bus stop in the rain, one umbrella for three.
+V DOC STORY 3 frame 2: PETER on the phone under a shop awning, the toddler pulling his ear.
+V DOC STORY 3 frame 3: the family circling a used silver hatchback in a gravel yard, the toddler already inside.
+V DOC STORY 3 frame 4: LYDIA holding the key and pretending she is not going to cry.
+V DOC STORY 3 frame 5: the same bus stop from inside the car, rain on the window, the toddler asleep in a car seat.
+V DOC STORY 4, THE LOAD, frame 1: JOSEPH and DENG looking at a hill of sacks in a yard in Juba, both silent. White noon.
+V DOC STORY 4 frame 2: DENG on the phone pacing along the sacks, touching each one as he counts.
+V DOC STORY 4 frame 3: the truck half loaded, a loader asleep on top of it, JOSEPH throwing a cap at him.
+V LONG STORY 4 frame 4: the truck alone on a long road, late grey light, dust behind.
+V DOC STORY 4 frame 5: a gate opening from inside, JOSEPH's face appearing in the gap, dusty, grinning.
+V DOC STORY 5, THE KITCHEN, frame 1: AMINA opening a nearly empty sack of rice and looking into it. Early morning.
+V DOC STORY 5 frame 2: AMINA on the phone in the kitchen doorway, a full restaurant behind her already waiting.
+V DOC STORY 5 frame 3: sacks and crates coming through the back door, a cat escaping between legs.
+V DOC STORY 5 frame 4: lids coming off big pots, steam hiding everybody's faces.
+V DOC STORY 5 frame 5: AMINA finally sitting down to eat after the rush, alone, shoes off, happy.
+V DOC STORY 6, THE PLOT, frame 1: ACHOL alone on a bare plot, turning round to take it in.
+V DOC STORY 6 frame 2: ACHOL on the phone, drawing a rectangle in the earth with her sandal.
+V DOC STORY 6 frame 3: MOSES and ACHOL walking the boundary with string and pegs, goats following.
+V DOC STORY 6 frame 4: ACHOL and OKELLO inside the first knee-high walls, she stepping through where a door will be.
+V DOC STORY 6 frame 5: ACHOL on the finished doorstep at breakfast time, cup in hand, looking at the same view.
+V DOC STORY 7, THE RUN, frame 1: BRIAN on the edge of his bed before dawn staring at a pair of old trainers.
+V DOC STORY 7 frame 2: BRIAN on the phone on a doorstep, shoes on, not yet convinced.
+V DOC STORY 7 frame 3: BRIAN last in a group run, one arm stretched out to say wait.
+V DOC STORY 7 frame 4: BRIAN in the middle of the group, wetter, happier, rain falling.
+V DOC STORY 7 frame 5: BRIAN waiting at the corner for a new beginner who is last, clapping.
+V DOC STORY 8, THE LEDGER, frame 1: ROSE at her stall at closing time with a ledger full of loose papers falling out.
+V DOC STORY 8 frame 2: ROSE on the phone, pinning the papers down with an onion.
+V DOC STORY 8 frame 3: GRACE and ROSE side by side on sacks, one page between them, GRACE pointing.
+V DOC STORY 8 frame 4: ROSE nodding slowly, pencil to her lips, the numbers finally making sense.
+V DOC STORY 8 frame 5: ROSE opening a second stall in the morning, cloth coming off a new table, neighbours clapping.
+# Q | Before and after | Pairs from one fixed camera position. The second image must match the first exactly in angle, lens and framing, so one can dissolve into the other.
+L PLATE PAIR 1a: an empty plot with grass, string and four pegs, a tree on the right, white sky.
+L PLATE PAIR 1b: the same view with a simple finished bungalow on it, the same tree, washing on a line.
+V PLATE PAIR 2a: bare wooden shop shelves with dust and one forgotten tin.
+V PLATE PAIR 2b: the same shelves full of plain sacks, bottles and boxes, slightly untidy.
+V PLATE PAIR 3a: an empty concrete room with a bulb on a wire.
+V PLATE PAIR 3b: the same room lived in: sofa, rug, curtains, a school bag on the floor.
+L PLATE PAIR 4a: an empty yard of packed earth in the morning.
+L PLATE PAIR 4b: the same yard with a plain truck half loaded and people working round it.
+V PLATE PAIR 5a: a bare restaurant table with one wobbling leg folded over.
+V PLATE PAIR 5b: the same table crowded with food, eight hands and spilled juice.
+L PLATE PAIR 6a: a dry murram road at noon, nobody on it.
+L PLATE PAIR 6b: the same road at dusk with a line of headlights coming towards us.
+V PLATE PAIR 7a: a bare room with a cracked mirror and one rolled mat.
+V PLATE PAIR 7b: the same room as a busy small gym class, mirror full of people.
+V PLATE PAIR 8a: a garage space with a shape under a dusty sheet.
+V PLATE PAIR 8b: the same space with the sheet on the floor and an ordinary clean pickup, door open.
+# R | Faces for half a second | Tight portraits for fast cuts. Straight into the lens unless it says otherwise. Every pore, no make-up look, no studio light.
+V LONG a woman of seventy trying not to smile and failing. Open shade, white headscarf, green leaves behind.
+V LONG a man of thirty who has just understood something, mouth slightly open. Window light from one side, dark room.
+V LONG SUNIL raising one eyebrow at a number he has just been told. One bulb above, shop dark behind him.
+V LONG a young woman in a plain hard hat blowing a drip of rain off the end of her nose. Grey sky.
+V LONG a cook looking up through steam, half her face hidden, eyes bright.
+V LONG a driver at a wet side window waiting for an answer, drops sharp in front of his cheek.
+V LONG a market porter with a rolled cloth on his head, out of breath, looking past the camera. Noon.
+V LONG a woman mouthing two words slowly and clearly, as if to somebody on the other side of a window.
+V LONG a man laughing so hard that he has rocked back out of focus. Bright shade.
+V LONG a shopkeeper in her forties counting silently, lips moving, eyes up and to the left. Tube light.
+V LONG DENG listening, completely still, one bead of sweat at his temple. White wall behind.
+V LONG ACHOL at the end of a long day, pale dust on her lashes and forehead, content. Last light, already cool.

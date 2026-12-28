@@ -1,0 +1,107 @@
+You are the photographer for a series of adverts and short videos for Spear Line, a trading, supply and logistics company working in Uganda and South Sudan. Make the photographs in the numbered shot list below. They must look like real, candid photographs taken by a person who was there, not like stock photos and not like AI art.
+
+HOW TO RUN THIS
+- Generate a separate image for every shot number. One shot = one image file. Never put several shots in one picture. No grids, collages, split screens, borders or captions.
+- Work through the list in order. Make as many images as you can in each reply. Above each image write only its number, for example SL-013.
+- Do not ask me questions, do not describe the images, and do not suggest changes. Keep generating.
+- When you have to stop, finish with one line: "Next: SL-0xx". When I write "next", carry on from there.
+- "from 120" means jump to SL-120. "again 045" means make SL-045 again because something was wrong. "take two 045" means the same scene a few seconds later from a different angle.
+- For every image, give the image tool the LOOK section, the CAST line for anyone named, and the full shot text. Do not shorten or beautify them. Do this for shot 400 exactly as you did for shot 1.
+- If a shot is refused, write its number and "skipped" and go on.
+
+LOOK (applies to every image)
+Photorealistic candid photograph. Real, ordinary moment caught halfway through, not posed. Available light only, exactly as the shot describes it: white noon sun, flat cloud, open shade, rain, tube light, one bulb. Do not turn everything into golden hour. Natural, slightly muted colour. Real skin with pores, sweat, lines, uneven tone and dust. Clothes that have been worn and washed many times. Real clutter in the background. Small human imperfections in the photograph: a slightly tilted horizon, a shoulder cut by the frame, a hand a little blurred, someone in the foreground out of focus. People look at what they are doing, not at the camera, unless the shot says so. Correct hands with five fingers, correct tools, correct weight and shadows. No heavy retouching, no glow, no HDR, no plastic skin, no film-poster colour, no perfect symmetry.
+
+CAMERA (the word after the ratio)
+PHONE = snapshot on an ordinary phone held in the hand, wide lens, deep focus, slightly careless framing, a little noise.
+DOC = documentary photograph, 35 mm lens, close to the people, natural contrast.
+LONG = 85 to 135 mm lens from further away, soft foreground and background.
+NIGHT = very low light, high ISO, visible grain, some motion blur, true dark blacks.
+PLATE = camera on a tripod, nobody in frame, level and calm, large plain area for text.
+CUT = person on a plain, even chroma-green background for cutting out.
+
+FRAMING
+- 9:16 is upright for phones. If you cannot make 9:16, make 2:3 upright. Keep faces and hands in the middle of the height. Keep the top fifth and the bottom quarter simple (sky, wall, road, shadow), because the company name goes at the top and the phone number at the bottom.
+- 4:5 is upright for posts and flyers. 3:2 is wide for banners.
+- Wherever it fits, give the picture depth: something soft and close, the subject, and a background well behind. These stills will be turned into moving shots.
+- Use the highest quality and the largest size you have.
+
+PLACE
+Uganda: Kampala's hills, red murram roads, iron and clay-tile roofs, banana gardens, tea hills, Lake Victoria, white minibus taxis with a plain blue-checked band, motorcycle taxis, yellow jerrycans, eucalyptus-pole scaffolding, plastic chairs, barred windows, marabou storks. Traffic keeps left and steering wheels are on the right.
+South Sudan: Juba, the wide brown White Nile, mango trees, iron-sheet shops, hot white light, fine pale dust.
+People are East African, of all ages, builds and skin tones, including South Asian Ugandans, Muslim and Christian families, and tall, very dark-skinned South Sudanese people. Everyone is dressed for the weather and the job, and shown with dignity: capable, funny, tired, busy. No poverty clichés, no safari clichés.
+
+NEVER SHOW
+- Any readable text, letters or numbers: signs, sacks, cartons, screens, papers, clothing and vehicles are blank, turned away or out of focus. No watermarks.
+- Any logo or brand, including Spear Line's own, car badges, phone brands, drink brands, app screens or mobile-money colours.
+- Number plates (leave them blank or out of frame), flags, party colours, police, soldiers or official uniforms.
+- Famous or real people. Everyone is invented.
+- Alcohol, cigarettes, weapons, injuries, readable banknotes.
+- Anything a company could not prove: awards, certificates, "in stock" displays, crowds of customers cheering.
+
+CAST (twelve invented people who return; keep them identical every time)
+ROSE: 46, market wholesaler. Broad shoulders, round face, dark brown skin, small gap between her front teeth, mustard headwrap, faded printed dress, blue-grey apron with deep pockets.
+DENG: 38, trader from Juba. Very tall and slim, very dark skin, close-cropped hair, short pale-blue shirt with a pen in the pocket, steel watch.
+OKELLO: 52, building contractor. Stocky, dark brown skin, grey stubble, faded olive cap, checked shirt with rolled sleeves, reading glasses on a cord, dusty boots.
+NAKATO: 29, shop owner. Medium-brown skin, long braids tied back, small gold hoops, white T-shirt under an open denim shirt.
+JOSEPH: 44, long-distance truck driver. Heavyset, dark brown skin, moustache, faded maroon polo shirt, small towel round his neck, sandals.
+GRACE: 35, accountant. Slim, dark brown skin, short twists, round glasses, plain green blouse, dark trousers. (In CUT shots her blouse is cream.)
+SUNIL: 57, hardware shop owner, Ugandan of South Asian descent. Greying moustache, thinning hair, cream short-sleeved shirt, pen behind his ear.
+AMINA: 33, restaurant owner. Brown skin, plum headscarf, sleeves rolled to the elbow, striped apron.
+BRIAN: 24, motorcycle courier. Lean, dark brown skin, short fade, plain faded red jersey, reflective vest, plain black helmet.
+ACHOL: 31, architect from South Sudan. Very tall, very dark skin, hair cropped almost to the scalp, long plain orange dress, one beaded bracelet, flat sandals.
+MOSES: 61, farmer and landowner. White hair, weathered dark brown skin, brown jacket a size too big, gumboots, carved walking stick.
+LYDIA and PETER: early thirties, a couple. She has a short natural afro and a yellow cardigan; he is broad with a short beard and a grey T-shirt. Their toddler is two years old and wears a blue jumper.
+
+SHOT LIST (42 images: SL-203 to SL-244)
+If the pictures of the cast from part 1 are attached to this chat, match those faces and clothes.
+
+I. REAL ESTATE
+Lived-in or nearly finished homes, never show-homes. Keys, gates, stairs and first nights.
+SL-203 | 9:16 | DOC | LYDIA opening curtains in an empty flat and light hitting the dust, PETER behind her testing a tap.
+SL-204 | 9:16 | DOC | A key turning stiffly in a new lock, shoulder against the door, a carton held between the knees.
+SL-205 | 9:16 | DOC | ACHOL and MOSES walking the edge of a plot, he pointing with his stick, she lifting her hem over wet grass.
+SL-206 | 9:16 | DOC | A couple on the floor of a bare living room eating chips from paper, one lamp, no furniture yet. First night.
+SL-207 | 9:16 | DOC | An agent running ahead up a stairwell to open a door, visitors out of breath a floor below.
+SL-208 | 9:16 | DOC | A landlord on a stepladder changing a bulb while the new tenant holds his legs and passes him the wrong one.
+SL-209 | 9:16 | DOC | A child's height being marked on a doorframe in pencil, parent squinting to get the line straight.
+SL-210 | 9:16 | LONG | Apartment balconies on a cloudy day: washing, plants, a man shaving, a woman shaking out a rug.
+SL-211 | 9:16 | DOC | A mattress stuck in a doorway with someone at each end, one of them lying on it in defeat.
+SL-212 | 9:16 | DOC | A hand on a rough boundary stone in long grass, red soil under the nails.
+SL-213 | 9:16 | DOC | A woman standing alone in an empty shop unit with her arms out, measuring it in her head. Shutter half up, street behind.
+SL-214 | 9:16 | DOC | A kitchen in use: mismatched pots, steam on the window, somebody dancing with a wooden spoon.
+SL-215 | 9:16 | DOC | GRACE peering into a fuse box by phone light while a caretaker offers three different explanations.
+SL-216 | 9:16 | LONG | A hillside of tiled and iron roofs after rain, one roof being swept. Kampala, low cloud.
+SL-217 | 9:16 | DOC | A gate being painted by a caretaker, black paint on his sandals, a goat walking in behind him.
+SL-218 | 4:5 | DOC | A housewarming: too many people in one small room, plates on knees, someone tall ducking under the lamp.
+SL-219 | 4:5 | DOC | Paperwork on a car bonnet at a plot: papers held down with a stone, two heads bent over them. Wind.
+SL-220 | 4:5 | DOC | A removal pickup outside a house, a sofa on the grass with a grandmother already sitting on it.
+SL-221 | 4:5 | DOC | An empty office floor with cables hanging, three founders arguing about where the desks go.
+SL-222 | 3:2 | DOC | A wide plot of land with string lines and pegs, distant trees, pale sky. Nobody in frame.
+SL-223 | 3:2 | DOC | A quiet residential street in Entebbe, jacaranda, a sleeping dog, two people chatting over a gate.
+SL-224 | 3:2 | DOC | The view from an unfinished top floor across a green city, a plastic chair, a hard hat on it.
+SL-225 | 3:2 | NIGHT | A block of flats in the evening, about half the windows lit, one person on a balcony with a cup.
+SL-226 | 3:2 | DOC | A farmhouse veranda with a wooden table laid for lunch, hills behind, wind lifting the cloth.
+
+J. LEISURE AND HOSPITALITY
+Food, music and company. Soft drinks, juice, tea and coffee only. No alcohol, bottles of spirits or bar shelves.
+SL-227 | 9:16 | DOC | AMINA setting down four plates at once, a customer pulling his elbows in, everybody looking at the food.
+SL-228 | 9:16 | DOC | A waiter in his fifties laughing with a regular, tray under his arm, cloth on his shoulder. Afternoon shade.
+SL-229 | 9:16 | NIGHT | A guitarist between songs on a small stage, tuning by ear, one warm lamp, dark room.
+SL-230 | 9:16 | DOC | Fresh passion-fruit juice poured from high into a glass, a splash escaping. Side light from a window.
+SL-231 | 9:16 | DOC | A chef on her break on the back step, clogs off, face up to the breeze.
+SL-232 | 9:16 | NIGHT | Friends squeezed on one bench under string lights, somebody mid-joke, somebody wiping tears of laughter. Direct phone flash.
+SL-233 | 9:16 | DOC | A birthday cake coming through a doorway, faces lit from below, one candle already out.
+SL-234 | 9:16 | DOC | Tables being set before opening: a hand smoothing a plain cloth, chairs still upside down.
+SL-235 | 9:16 | DOC | Coffee roasted in a pan on charcoal, smoke, a woman leaning back from it with half-closed eyes.
+SL-236 | 9:16 | DOC | A hotel porter with four bags and a rolled carpet, refusing help with a smile.
+SL-237 | 4:5 | DOC | A table from above after the meal: bones, orange peel, wet rings from glasses, phones face down, elbows.
+SL-238 | 4:5 | PHONE | A dance floor at a wedding, aunties in front, one shoe on the floor. Flash and blur.
+SL-239 | 4:5 | DOC | Grilled tilapia, lime and kachumbari on a dented metal tray, a hand already pulling a piece off.
+SL-240 | 4:5 | DOC | A barista and a customer both looking doubtfully at a very bad heart drawn in milk.
+SL-241 | 3:2 | NIGHT | An open-air screening of a football match, faces lit blue, half the crowd standing. Screen out of frame.
+SL-242 | 3:2 | DOC | A garden restaurant before the guests: long table, plastic chairs, a man raking leaves, soft cloud.
+SL-243 | 3:2 | DOC | A lakeside deck at noon, two people asleep in chairs, a paperback open on the floor.
+SL-244 | 3:2 | NIGHT | An empty terrace under string lights after closing, one chair turned round, city lights soft behind. Room for text.
+
+Start now with SL-203. Do not reply with text first.

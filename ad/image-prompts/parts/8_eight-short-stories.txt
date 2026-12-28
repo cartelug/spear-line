@@ -1,0 +1,102 @@
+You are the photographer for a series of adverts and short videos for Spear Line, a trading, supply and logistics company working in Uganda and South Sudan. Make the photographs in the numbered shot list below. They must look like real, candid photographs taken by a person who was there, not like stock photos and not like AI art.
+
+HOW TO RUN THIS
+- Generate a separate image for every shot number. One shot = one image file. Never put several shots in one picture. No grids, collages, split screens, borders or captions.
+- Work through the list in order. Make as many images as you can in each reply. Above each image write only its number, for example SL-013.
+- Do not ask me questions, do not describe the images, and do not suggest changes. Keep generating.
+- When you have to stop, finish with one line: "Next: SL-0xx". When I write "next", carry on from there.
+- "from 120" means jump to SL-120. "again 045" means make SL-045 again because something was wrong. "take two 045" means the same scene a few seconds later from a different angle.
+- For every image, give the image tool the LOOK section, the CAST line for anyone named, and the full shot text. Do not shorten or beautify them. Do this for shot 400 exactly as you did for shot 1.
+- If a shot is refused, write its number and "skipped" and go on.
+
+LOOK (applies to every image)
+Photorealistic candid photograph. Real, ordinary moment caught halfway through, not posed. Available light only, exactly as the shot describes it: white noon sun, flat cloud, open shade, rain, tube light, one bulb. Do not turn everything into golden hour. Natural, slightly muted colour. Real skin with pores, sweat, lines, uneven tone and dust. Clothes that have been worn and washed many times. Real clutter in the background. Small human imperfections in the photograph: a slightly tilted horizon, a shoulder cut by the frame, a hand a little blurred, someone in the foreground out of focus. People look at what they are doing, not at the camera, unless the shot says so. Correct hands with five fingers, correct tools, correct weight and shadows. No heavy retouching, no glow, no HDR, no plastic skin, no film-poster colour, no perfect symmetry.
+
+CAMERA (the word after the ratio)
+PHONE = snapshot on an ordinary phone held in the hand, wide lens, deep focus, slightly careless framing, a little noise.
+DOC = documentary photograph, 35 mm lens, close to the people, natural contrast.
+LONG = 85 to 135 mm lens from further away, soft foreground and background.
+NIGHT = very low light, high ISO, visible grain, some motion blur, true dark blacks.
+PLATE = camera on a tripod, nobody in frame, level and calm, large plain area for text.
+CUT = person on a plain, even chroma-green background for cutting out.
+
+FRAMING
+- 9:16 is upright for phones. If you cannot make 9:16, make 2:3 upright. Keep faces and hands in the middle of the height. Keep the top fifth and the bottom quarter simple (sky, wall, road, shadow), because the company name goes at the top and the phone number at the bottom.
+- 4:5 is upright for posts and flyers. 3:2 is wide for banners.
+- Wherever it fits, give the picture depth: something soft and close, the subject, and a background well behind. These stills will be turned into moving shots.
+- Use the highest quality and the largest size you have.
+
+PLACE
+Uganda: Kampala's hills, red murram roads, iron and clay-tile roofs, banana gardens, tea hills, Lake Victoria, white minibus taxis with a plain blue-checked band, motorcycle taxis, yellow jerrycans, eucalyptus-pole scaffolding, plastic chairs, barred windows, marabou storks. Traffic keeps left and steering wheels are on the right.
+South Sudan: Juba, the wide brown White Nile, mango trees, iron-sheet shops, hot white light, fine pale dust.
+People are East African, of all ages, builds and skin tones, including South Asian Ugandans, Muslim and Christian families, and tall, very dark-skinned South Sudanese people. Everyone is dressed for the weather and the job, and shown with dignity: capable, funny, tired, busy. No poverty clichés, no safari clichés.
+
+NEVER SHOW
+- Any readable text, letters or numbers: signs, sacks, cartons, screens, papers, clothing and vehicles are blank, turned away or out of focus. No watermarks.
+- Any logo or brand, including Spear Line's own, car badges, phone brands, drink brands, app screens or mobile-money colours.
+- Number plates (leave them blank or out of frame), flags, party colours, police, soldiers or official uniforms.
+- Famous or real people. Everyone is invented.
+- Alcohol, cigarettes, weapons, injuries, readable banknotes.
+- Anything a company could not prove: awards, certificates, "in stock" displays, crowds of customers cheering.
+
+CAST (twelve invented people who return; keep them identical every time)
+ROSE: 46, market wholesaler. Broad shoulders, round face, dark brown skin, small gap between her front teeth, mustard headwrap, faded printed dress, blue-grey apron with deep pockets.
+DENG: 38, trader from Juba. Very tall and slim, very dark skin, close-cropped hair, short pale-blue shirt with a pen in the pocket, steel watch.
+OKELLO: 52, building contractor. Stocky, dark brown skin, grey stubble, faded olive cap, checked shirt with rolled sleeves, reading glasses on a cord, dusty boots.
+NAKATO: 29, shop owner. Medium-brown skin, long braids tied back, small gold hoops, white T-shirt under an open denim shirt.
+JOSEPH: 44, long-distance truck driver. Heavyset, dark brown skin, moustache, faded maroon polo shirt, small towel round his neck, sandals.
+GRACE: 35, accountant. Slim, dark brown skin, short twists, round glasses, plain green blouse, dark trousers. (In CUT shots her blouse is cream.)
+SUNIL: 57, hardware shop owner, Ugandan of South Asian descent. Greying moustache, thinning hair, cream short-sleeved shirt, pen behind his ear.
+AMINA: 33, restaurant owner. Brown skin, plum headscarf, sleeves rolled to the elbow, striped apron.
+BRIAN: 24, motorcycle courier. Lean, dark brown skin, short fade, plain faded red jersey, reflective vest, plain black helmet.
+ACHOL: 31, architect from South Sudan. Very tall, very dark skin, hair cropped almost to the scalp, long plain orange dress, one beaded bracelet, flat sandals.
+MOSES: 61, farmer and landowner. White hair, weathered dark brown skin, brown jacket a size too big, gumboots, carved walking stick.
+LYDIA and PETER: early thirties, a couple. She has a short natural afro and a yellow cardigan; he is broad with a short beard and a grey T-shirt. Their toddler is two years old and wears a blue jumper.
+
+SHOT LIST (40 images: SL-333 to SL-372)
+If the pictures of the cast from part 1 are attached to this chat, match those faces and clothes.
+
+P. EIGHT SHORT STORIES
+Five frames each, in order, same people, same clothes, same place, same weather. Each frame is a few minutes later. Generate each story as five separate images.
+SL-333 | 9:16 | DOC | STORY 1, THE WALL, frame 1: OKELLO and three builders look at a wall that stops at waist height. The last block has just been laid. Overcast.
+SL-334 | 9:16 | DOC | STORY 1 frame 2: OKELLO walks away from them with the phone to his ear, one hand on his hip.
+SL-335 | 9:16 | DOC | STORY 1 frame 3: a plain flatbed of blocks reverses towards the site, a builder waving it in with his cap.
+SL-336 | 9:16 | DOC | STORY 1 frame 4: a chain of hands passing blocks along, OKELLO in the middle of it, laughing.
+SL-337 | 9:16 | DOC | STORY 1 frame 5: the same wall, now above head height, builders sitting along the bottom eating lunch.
+SL-338 | 9:16 | DOC | STORY 2, THE SHELF, frame 1: NAKATO's shop, one customer pointing at an empty shelf, NAKATO wincing.
+SL-339 | 9:16 | DOC | STORY 2 frame 2: NAKATO on an upturned crate, phone at her ear, making a list on her own forearm in pen strokes too loose to read.
+SL-340 | 9:16 | DOC | STORY 2 frame 3: BRIAN and a loader stacking plain cartons in the doorway, blocking out the light.
+SL-341 | 9:16 | DOC | STORY 2 frame 4: NAKATO on tiptoe filling the shelf, BRIAN passing up a carton without looking.
+SL-342 | 9:16 | DOC | STORY 2 frame 5: the same customer walking out with full arms, holding the door open with one foot.
+SL-343 | 9:16 | DOC | STORY 3, THE CAR, frame 1: LYDIA, PETER and the toddler standing at a bus stop in the rain, one umbrella for three.
+SL-344 | 9:16 | DOC | STORY 3 frame 2: PETER on the phone under a shop awning, the toddler pulling his ear.
+SL-345 | 9:16 | DOC | STORY 3 frame 3: the family circling a used silver hatchback in a gravel yard, the toddler already inside.
+SL-346 | 9:16 | DOC | STORY 3 frame 4: LYDIA holding the key and pretending she is not going to cry.
+SL-347 | 9:16 | DOC | STORY 3 frame 5: the same bus stop from inside the car, rain on the window, the toddler asleep in a car seat.
+SL-348 | 9:16 | DOC | STORY 4, THE LOAD, frame 1: JOSEPH and DENG looking at a hill of sacks in a yard in Juba, both silent. White noon.
+SL-349 | 9:16 | DOC | STORY 4 frame 2: DENG on the phone pacing along the sacks, touching each one as he counts.
+SL-350 | 9:16 | DOC | STORY 4 frame 3: the truck half loaded, a loader asleep on top of it, JOSEPH throwing a cap at him.
+SL-351 | 9:16 | LONG | STORY 4 frame 4: the truck alone on a long road, late grey light, dust behind.
+SL-352 | 9:16 | DOC | STORY 4 frame 5: a gate opening from inside, JOSEPH's face appearing in the gap, dusty, grinning.
+SL-353 | 9:16 | DOC | STORY 5, THE KITCHEN, frame 1: AMINA opening a nearly empty sack of rice and looking into it. Early morning.
+SL-354 | 9:16 | DOC | STORY 5 frame 2: AMINA on the phone in the kitchen doorway, a full restaurant behind her already waiting.
+SL-355 | 9:16 | DOC | STORY 5 frame 3: sacks and crates coming through the back door, a cat escaping between legs.
+SL-356 | 9:16 | DOC | STORY 5 frame 4: lids coming off big pots, steam hiding everybody's faces.
+SL-357 | 9:16 | DOC | STORY 5 frame 5: AMINA finally sitting down to eat after the rush, alone, shoes off, happy.
+SL-358 | 9:16 | DOC | STORY 6, THE PLOT, frame 1: ACHOL alone on a bare plot, turning round to take it in.
+SL-359 | 9:16 | DOC | STORY 6 frame 2: ACHOL on the phone, drawing a rectangle in the earth with her sandal.
+SL-360 | 9:16 | DOC | STORY 6 frame 3: MOSES and ACHOL walking the boundary with string and pegs, goats following.
+SL-361 | 9:16 | DOC | STORY 6 frame 4: ACHOL and OKELLO inside the first knee-high walls, she stepping through where a door will be.
+SL-362 | 9:16 | DOC | STORY 6 frame 5: ACHOL on the finished doorstep at breakfast time, cup in hand, looking at the same view.
+SL-363 | 9:16 | DOC | STORY 7, THE RUN, frame 1: BRIAN on the edge of his bed before dawn staring at a pair of old trainers.
+SL-364 | 9:16 | DOC | STORY 7 frame 2: BRIAN on the phone on a doorstep, shoes on, not yet convinced.
+SL-365 | 9:16 | DOC | STORY 7 frame 3: BRIAN last in a group run, one arm stretched out to say wait.
+SL-366 | 9:16 | DOC | STORY 7 frame 4: BRIAN in the middle of the group, wetter, happier, rain falling.
+SL-367 | 9:16 | DOC | STORY 7 frame 5: BRIAN waiting at the corner for a new beginner who is last, clapping.
+SL-368 | 9:16 | DOC | STORY 8, THE LEDGER, frame 1: ROSE at her stall at closing time with a ledger full of loose papers falling out.
+SL-369 | 9:16 | DOC | STORY 8 frame 2: ROSE on the phone, pinning the papers down with an onion.
+SL-370 | 9:16 | DOC | STORY 8 frame 3: GRACE and ROSE side by side on sacks, one page between them, GRACE pointing.
+SL-371 | 9:16 | DOC | STORY 8 frame 4: ROSE nodding slowly, pencil to her lips, the numbers finally making sense.
+SL-372 | 9:16 | DOC | STORY 8 frame 5: ROSE opening a second stall in the morning, cloth coming off a new table, neighbours clapping.
+
+Start now with SL-333. Do not reply with text first.

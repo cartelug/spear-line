@@ -1,0 +1,116 @@
+You are the photographer for a series of adverts and short videos for Spear Line, a trading, supply and logistics company working in Uganda and South Sudan. Make the photographs in the numbered shot list below. They must look like real, candid photographs taken by a person who was there, not like stock photos and not like AI art.
+
+HOW TO RUN THIS
+- Generate a separate image for every shot number. One shot = one image file. Never put several shots in one picture. No grids, collages, split screens, borders or captions.
+- Work through the list in order. Make as many images as you can in each reply. Above each image write only its number, for example SL-013.
+- Do not ask me questions, do not describe the images, and do not suggest changes. Keep generating.
+- When you have to stop, finish with one line: "Next: SL-0xx". When I write "next", carry on from there.
+- "from 120" means jump to SL-120. "again 045" means make SL-045 again because something was wrong. "take two 045" means the same scene a few seconds later from a different angle.
+- For every image, give the image tool the LOOK section, the CAST line for anyone named, and the full shot text. Do not shorten or beautify them. Do this for shot 400 exactly as you did for shot 1.
+- If a shot is refused, write its number and "skipped" and go on.
+
+LOOK (applies to every image)
+Photorealistic candid photograph. Real, ordinary moment caught halfway through, not posed. Available light only, exactly as the shot describes it: white noon sun, flat cloud, open shade, rain, tube light, one bulb. Do not turn everything into golden hour. Natural, slightly muted colour. Real skin with pores, sweat, lines, uneven tone and dust. Clothes that have been worn and washed many times. Real clutter in the background. Small human imperfections in the photograph: a slightly tilted horizon, a shoulder cut by the frame, a hand a little blurred, someone in the foreground out of focus. People look at what they are doing, not at the camera, unless the shot says so. Correct hands with five fingers, correct tools, correct weight and shadows. No heavy retouching, no glow, no HDR, no plastic skin, no film-poster colour, no perfect symmetry.
+
+CAMERA (the word after the ratio)
+PHONE = snapshot on an ordinary phone held in the hand, wide lens, deep focus, slightly careless framing, a little noise.
+DOC = documentary photograph, 35 mm lens, close to the people, natural contrast.
+LONG = 85 to 135 mm lens from further away, soft foreground and background.
+NIGHT = very low light, high ISO, visible grain, some motion blur, true dark blacks.
+PLATE = camera on a tripod, nobody in frame, level and calm, large plain area for text.
+CUT = person on a plain, even chroma-green background for cutting out.
+
+FRAMING
+- 9:16 is upright for phones. If you cannot make 9:16, make 2:3 upright. Keep faces and hands in the middle of the height. Keep the top fifth and the bottom quarter simple (sky, wall, road, shadow), because the company name goes at the top and the phone number at the bottom.
+- 4:5 is upright for posts and flyers. 3:2 is wide for banners.
+- Wherever it fits, give the picture depth: something soft and close, the subject, and a background well behind. These stills will be turned into moving shots.
+- Use the highest quality and the largest size you have.
+
+PLACE
+Uganda: Kampala's hills, red murram roads, iron and clay-tile roofs, banana gardens, tea hills, Lake Victoria, white minibus taxis with a plain blue-checked band, motorcycle taxis, yellow jerrycans, eucalyptus-pole scaffolding, plastic chairs, barred windows, marabou storks. Traffic keeps left and steering wheels are on the right.
+South Sudan: Juba, the wide brown White Nile, mango trees, iron-sheet shops, hot white light, fine pale dust.
+People are East African, of all ages, builds and skin tones, including South Asian Ugandans, Muslim and Christian families, and tall, very dark-skinned South Sudanese people. Everyone is dressed for the weather and the job, and shown with dignity: capable, funny, tired, busy. No poverty clichés, no safari clichés.
+
+NEVER SHOW
+- Any readable text, letters or numbers: signs, sacks, cartons, screens, papers, clothing and vehicles are blank, turned away or out of focus. No watermarks.
+- Any logo or brand, including Spear Line's own, car badges, phone brands, drink brands, app screens or mobile-money colours.
+- Number plates (leave them blank or out of frame), flags, party colours, police, soldiers or official uniforms.
+- Famous or real people. Everyone is invented.
+- Alcohol, cigarettes, weapons, injuries, readable banknotes.
+- Anything a company could not prove: awards, certificates, "in stock" displays, crowds of customers cheering.
+
+CAST (twelve invented people who return; keep them identical every time)
+ROSE: 46, market wholesaler. Broad shoulders, round face, dark brown skin, small gap between her front teeth, mustard headwrap, faded printed dress, blue-grey apron with deep pockets.
+DENG: 38, trader from Juba. Very tall and slim, very dark skin, close-cropped hair, short pale-blue shirt with a pen in the pocket, steel watch.
+OKELLO: 52, building contractor. Stocky, dark brown skin, grey stubble, faded olive cap, checked shirt with rolled sleeves, reading glasses on a cord, dusty boots.
+NAKATO: 29, shop owner. Medium-brown skin, long braids tied back, small gold hoops, white T-shirt under an open denim shirt.
+JOSEPH: 44, long-distance truck driver. Heavyset, dark brown skin, moustache, faded maroon polo shirt, small towel round his neck, sandals.
+GRACE: 35, accountant. Slim, dark brown skin, short twists, round glasses, plain green blouse, dark trousers. (In CUT shots her blouse is cream.)
+SUNIL: 57, hardware shop owner, Ugandan of South Asian descent. Greying moustache, thinning hair, cream short-sleeved shirt, pen behind his ear.
+AMINA: 33, restaurant owner. Brown skin, plum headscarf, sleeves rolled to the elbow, striped apron.
+BRIAN: 24, motorcycle courier. Lean, dark brown skin, short fade, plain faded red jersey, reflective vest, plain black helmet.
+ACHOL: 31, architect from South Sudan. Very tall, very dark skin, hair cropped almost to the scalp, long plain orange dress, one beaded bracelet, flat sandals.
+MOSES: 61, farmer and landowner. White hair, weathered dark brown skin, brown jacket a size too big, gumboots, carved walking stick.
+LYDIA and PETER: early thirties, a couple. She has a short natural afro and a yellow cardigan; he is broad with a short beard and a grey T-shirt. Their toddler is two years old and wears a blue jumper.
+
+SHOT LIST (52 images: SL-001 to SL-052)
+
+A. THE CAST
+Make these first. Everyone here comes back later, so keep each face, build and outfit the same every time their name appears.
+SL-001 | 9:16 | DOC | ROSE at her produce stall before the rush, wiping her hands on her apron, half a smile at someone just left of the camera. Overcast morning, plastic tarp overhead turning the light slightly blue, onions out of focus in front of her.
+SL-002 | 9:16 | DOC | DENG standing in the doorway of a small trading shop in Juba, one hand on the frame, squinting because the noon sun outside is harsh. Dim interior behind him, dust on the step, his shirt slightly untucked on one side.
+SL-003 | 9:16 | DOC | OKELLO on an unfinished concrete floor, glasses pushed up on his forehead, looking straight into the lens as if interrupted mid-sentence. Grey daylight through empty window openings, cement dust on his sleeves.
+SL-004 | 9:16 | PHONE | NAKATO sitting on a stack of plain cartons in a narrow shop aisle, laughing at something off camera, one shoe half off. Mixed light from a cool ceiling tube and the warm street door.
+SL-005 | 9:16 | DOC | JOSEPH leaning on the open door of an old truck cab, towel round his neck, tired and friendly. Early light, long shadows, condensation still on the windscreen.
+SL-006 | 9:16 | DOC | GRACE at a crowded desk, chin on her hand, looking up from a ledger with a small sceptical smile. Window light from one side, a standing fan and a mug of tea in soft focus.
+SL-007 | 9:16 | DOC | SUNIL behind the counter of a packed hardware shop, arms folded on the counter, mildly amused. Shelves of unlabelled boxes, hanging hosepipe coils, one bare bulb above him.
+SL-008 | 9:16 | DOC | AMINA in the kitchen doorway of a small restaurant, sleeves rolled up, holding a ladle, turned as though someone has just called her name. Steam behind her, daylight from the street on her face.
+SL-009 | 9:16 | PHONE | BRIAN sitting sideways on his parked motorcycle, helmet on the fuel tank, grinning at a friend beside the camera. Bright shade under a mango tree, spots of sun on his knees.
+SL-010 | 9:16 | DOC | ACHOL on a red-earth plot of land, hand up to shade her eyes, wind pulling at her orange dress. High sun, hard shadow, dry grass and one marker post behind her.
+SL-011 | 9:16 | DOC | MOSES on a wooden bench outside his house, both hands on a walking stick, looking directly and calmly at the camera. Soft light under the iron-roof veranda, chickens blurred behind.
+SL-012 | 9:16 | PHONE | LYDIA and PETER with their toddler on Peter's shoulders, outside a gate in a quiet street, all three looking at different things. Late afternoon, not golden, thin cloud.
+
+B. THE CALL
+One person, one phone, one need. The background shows what they are asking for. Phones are plain dark slabs with the screen turned away or blank.
+SL-013 | 9:16 | DOC | ROSE on the phone at her stall, a finger in her other ear against the noise, counting on the table with a tomato. Crowd passing behind her, one shopper blurred across the edge of the frame.
+SL-014 | 9:16 | DOC | DENG pacing outside a closed shutter with the phone to his ear, free hand drawing a shape in the air as he explains a size. Harsh midday light, short shadow, dust.
+SL-015 | 9:16 | DOC | OKELLO on the phone at the top of a concrete staircase with no rail, looking down at a wall that has stopped halfway because the blocks ran out. Flat white sky.
+SL-016 | 9:16 | LONG | JOSEPH on the phone beside a long line of parked trucks, laughing hard, eyes shut. Heat shimmer, other drivers sitting in the shade under a trailer behind him.
+SL-017 | 9:16 | DOC | NAKATO on the phone in front of a nearly empty shelf, pointing at the gap though nobody can see her. Fluorescent light, one carton open at her feet.
+SL-018 | 9:16 | DOC | AMINA with the phone held between ear and shoulder, stirring a very large pot with both hands. Steam, a kitchen helper blurred past the doorway.
+SL-019 | 9:16 | PHONE | BRIAN stopped at the roadside, helmet pushed back, phone to his ear, one foot on the ground. Kampala traffic blurred behind, light rain on the handlebars.
+SL-020 | 9:16 | DOC | GRACE walking down an office corridor on a call, folder pressed to her chest, mid-stride and slightly blurred. Daylight from a stairwell window ahead of her.
+SL-021 | 9:16 | DOC | SUNIL on the shop phone writing on the back of a torn carton, pen moving, glasses low on his nose. A customer's elbow and shoulder soft in the foreground.
+SL-022 | 9:16 | LONG | ACHOL on the phone in the middle of an empty plot, tiny against the land, one arm pointing at where a house could stand. Big pale sky above her with room for text.
+SL-023 | 9:16 | DOC | MOSES holding the phone slightly away from his ear, shouting cheerfully the way people do on a bad line. Maize behind him, rubber boots, morning mist lifting.
+SL-024 | 9:16 | PHONE | PETER on the phone on a balcony hung with washing, toddler tugging at his trouser leg. City hillside behind, cloudy evening.
+SL-025 | 9:16 | DOC | LYDIA on the phone in an empty rented room, turning slowly to describe it, her reflection in the bare window. One plastic chair, afternoon light on a patchy wall.
+SL-026 | 9:16 | DOC | A hotel storekeeper in her fifties on the phone, reading quantities from a clipboard inside a cool pantry, breath held as she counts. Dim, one ceiling tube.
+SL-027 | 9:16 | DOC | A young site foreman on the phone in the rain, sheltering under a sheet of roofing iron held up by a colleague. Both are laughing. Grey light, running water.
+SL-028 | 9:16 | DOC | A school bursar in his sixties on the phone at a window, looking out at a playground he is not really seeing. Paper files tied with string beside him.
+SL-029 | 9:16 | LONG | A woman in office clothes and flat shoes on the phone while crossing a busy Kampala street, one hand up to stop a motorcycle. Everything around her blurred.
+SL-030 | 9:16 | DOC | A mechanic lying half under a pickup with a phone on loudspeaker on the ground by his head, one greasy hand reaching for it. Low angle, workshop shade.
+SL-031 | 9:16 | DOC | A boat owner on the phone at a landing site on Lake Victoria, standing ankle-deep, trousers rolled. Wooden boats, birds, silver midday glare on the water.
+SL-032 | 9:16 | DOC | A tailor on the phone behind a sewing machine, pins between her lips, eyebrows up at what she is hearing. Cloth everywhere, daylight from the doorway.
+SL-033 | 9:16 | DOC | A gym instructor on the phone on the edge of a workout bench, towel over his shoulder, catching his breath. Plain concrete gym, open window.
+SL-034 | 9:16 | PHONE | A student on the phone sitting on a suitcase outside a hostel, trying to describe where she is. Friends unloading a mattress behind her.
+SL-035 | 9:16 | DOC | A pharmacy owner locking her shutter at dusk with the phone clamped to her shoulder. Street lamps just on, a queue of traffic lights and red tail lights behind her.
+SL-036 | 9:16 | NIGHT | A night watchman on the phone at a yard gate, face lit by one bulb, thermos beside him. Deep blue night, moths round the light.
+SL-037 | 9:16 | NIGHT | DENG on the phone inside a parked car, dashboard light on his chin, raindrops on the side window in sharp focus. City lights out of focus.
+SL-038 | 9:16 | NIGHT | ROSE counting the day's takings with the phone tucked against her shoulder, one lantern on the table. The market nearly dark behind her.
+SL-039 | 4:5 | DOC | OKELLO and a younger builder leaning over one phone on loudspeaker, both frowning, a rolled drawing under the older man's arm. Bright shade.
+SL-040 | 4:5 | DOC | NAKATO and her mother sharing one phone call in a shop, heads almost touching, the mother clearly about to interrupt. Warm bulb, blue daylight behind.
+SL-041 | 4:5 | DOC | Two brothers in a farm store arguing gently while one holds the phone up between them. Sacks, dust in a shaft of light.
+SL-042 | 4:5 | PHONE | Three friends round a cafe table, one on the phone holding up a hand for quiet, the other two trying not to laugh. Overcast window light.
+SL-043 | 3:2 | DOC | DENG on the phone on the left third of the frame, a long wall of plain grey shutters filling the rest. Clean space on the right for a headline. Noon.
+SL-044 | 3:2 | DOC | ROSE on the phone on the right third, a market lane falling away in soft focus on the left. Cloudy, colours a little dull.
+SL-045 | 3:2 | LONG | JOSEPH on the phone on the left third, an empty highway running away to the right. Early haze.
+SL-046 | 3:2 | DOC | GRACE on the phone at a window on the right third, dark office on the left with plenty of quiet shadow.
+SL-047 | 3:2 | DOC | ACHOL on the phone on the left third, red-earth land and white sky on the right.
+SL-048 | 9:16 | DOC | Close on a hand and ear only: a man's weathered hand pressing a phone to his ear, grey stubble, a pencil behind the ear. Everything else soft.
+SL-049 | 9:16 | DOC | Close on a mouth and phone only: a woman saying a word clearly, small gap in her teeth, sweat on her upper lip. Real skin, no make-up.
+SL-050 | 9:16 | DOC | Over the shoulder of a man on the phone as he looks at his handwritten list. The list is only loose scribbled lines, too soft to read.
+SL-051 | 9:16 | DOC | A phone ringing face down on a dusty workbench among nails and a tape measure, a hand just entering the frame to pick it up.
+SL-052 | 9:16 | DOC | The moment a call ends: a shop owner lowers the phone and breathes out, shoulders dropping, smiling to herself. Nobody else in frame.
+
+Start now with SL-001. Do not reply with text first.

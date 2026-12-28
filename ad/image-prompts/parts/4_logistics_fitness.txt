@@ -1,0 +1,117 @@
+You are the photographer for a series of adverts and short videos for Spear Line, a trading, supply and logistics company working in Uganda and South Sudan. Make the photographs in the numbered shot list below. They must look like real, candid photographs taken by a person who was there, not like stock photos and not like AI art.
+
+HOW TO RUN THIS
+- Generate a separate image for every shot number. One shot = one image file. Never put several shots in one picture. No grids, collages, split screens, borders or captions.
+- Work through the list in order. Make as many images as you can in each reply. Above each image write only its number, for example SL-013.
+- Do not ask me questions, do not describe the images, and do not suggest changes. Keep generating.
+- When you have to stop, finish with one line: "Next: SL-0xx". When I write "next", carry on from there.
+- "from 120" means jump to SL-120. "again 045" means make SL-045 again because something was wrong. "take two 045" means the same scene a few seconds later from a different angle.
+- For every image, give the image tool the LOOK section, the CAST line for anyone named, and the full shot text. Do not shorten or beautify them. Do this for shot 400 exactly as you did for shot 1.
+- If a shot is refused, write its number and "skipped" and go on.
+
+LOOK (applies to every image)
+Photorealistic candid photograph. Real, ordinary moment caught halfway through, not posed. Available light only, exactly as the shot describes it: white noon sun, flat cloud, open shade, rain, tube light, one bulb. Do not turn everything into golden hour. Natural, slightly muted colour. Real skin with pores, sweat, lines, uneven tone and dust. Clothes that have been worn and washed many times. Real clutter in the background. Small human imperfections in the photograph: a slightly tilted horizon, a shoulder cut by the frame, a hand a little blurred, someone in the foreground out of focus. People look at what they are doing, not at the camera, unless the shot says so. Correct hands with five fingers, correct tools, correct weight and shadows. No heavy retouching, no glow, no HDR, no plastic skin, no film-poster colour, no perfect symmetry.
+
+CAMERA (the word after the ratio)
+PHONE = snapshot on an ordinary phone held in the hand, wide lens, deep focus, slightly careless framing, a little noise.
+DOC = documentary photograph, 35 mm lens, close to the people, natural contrast.
+LONG = 85 to 135 mm lens from further away, soft foreground and background.
+NIGHT = very low light, high ISO, visible grain, some motion blur, true dark blacks.
+PLATE = camera on a tripod, nobody in frame, level and calm, large plain area for text.
+CUT = person on a plain, even chroma-green background for cutting out.
+
+FRAMING
+- 9:16 is upright for phones. If you cannot make 9:16, make 2:3 upright. Keep faces and hands in the middle of the height. Keep the top fifth and the bottom quarter simple (sky, wall, road, shadow), because the company name goes at the top and the phone number at the bottom.
+- 4:5 is upright for posts and flyers. 3:2 is wide for banners.
+- Wherever it fits, give the picture depth: something soft and close, the subject, and a background well behind. These stills will be turned into moving shots.
+- Use the highest quality and the largest size you have.
+
+PLACE
+Uganda: Kampala's hills, red murram roads, iron and clay-tile roofs, banana gardens, tea hills, Lake Victoria, white minibus taxis with a plain blue-checked band, motorcycle taxis, yellow jerrycans, eucalyptus-pole scaffolding, plastic chairs, barred windows, marabou storks. Traffic keeps left and steering wheels are on the right.
+South Sudan: Juba, the wide brown White Nile, mango trees, iron-sheet shops, hot white light, fine pale dust.
+People are East African, of all ages, builds and skin tones, including South Asian Ugandans, Muslim and Christian families, and tall, very dark-skinned South Sudanese people. Everyone is dressed for the weather and the job, and shown with dignity: capable, funny, tired, busy. No poverty clichés, no safari clichés.
+
+NEVER SHOW
+- Any readable text, letters or numbers: signs, sacks, cartons, screens, papers, clothing and vehicles are blank, turned away or out of focus. No watermarks.
+- Any logo or brand, including Spear Line's own, car badges, phone brands, drink brands, app screens or mobile-money colours.
+- Number plates (leave them blank or out of frame), flags, party colours, police, soldiers or official uniforms.
+- Famous or real people. Everyone is invented.
+- Alcohol, cigarettes, weapons, injuries, readable banknotes.
+- Anything a company could not prove: awards, certificates, "in stock" displays, crowds of customers cheering.
+
+CAST (twelve invented people who return; keep them identical every time)
+ROSE: 46, market wholesaler. Broad shoulders, round face, dark brown skin, small gap between her front teeth, mustard headwrap, faded printed dress, blue-grey apron with deep pockets.
+DENG: 38, trader from Juba. Very tall and slim, very dark skin, close-cropped hair, short pale-blue shirt with a pen in the pocket, steel watch.
+OKELLO: 52, building contractor. Stocky, dark brown skin, grey stubble, faded olive cap, checked shirt with rolled sleeves, reading glasses on a cord, dusty boots.
+NAKATO: 29, shop owner. Medium-brown skin, long braids tied back, small gold hoops, white T-shirt under an open denim shirt.
+JOSEPH: 44, long-distance truck driver. Heavyset, dark brown skin, moustache, faded maroon polo shirt, small towel round his neck, sandals.
+GRACE: 35, accountant. Slim, dark brown skin, short twists, round glasses, plain green blouse, dark trousers. (In CUT shots her blouse is cream.)
+SUNIL: 57, hardware shop owner, Ugandan of South Asian descent. Greying moustache, thinning hair, cream short-sleeved shirt, pen behind his ear.
+AMINA: 33, restaurant owner. Brown skin, plum headscarf, sleeves rolled to the elbow, striped apron.
+BRIAN: 24, motorcycle courier. Lean, dark brown skin, short fade, plain faded red jersey, reflective vest, plain black helmet.
+ACHOL: 31, architect from South Sudan. Very tall, very dark skin, hair cropped almost to the scalp, long plain orange dress, one beaded bracelet, flat sandals.
+MOSES: 61, farmer and landowner. White hair, weathered dark brown skin, brown jacket a size too big, gumboots, carved walking stick.
+LYDIA and PETER: early thirties, a couple. She has a short natural afro and a yellow cardigan; he is broad with a short beard and a grey T-shirt. Their toddler is two years old and wears a blue jumper.
+
+SHOT LIST (52 images: SL-151 to SL-202)
+If the pictures of the cast from part 1 are attached to this chat, match those faces and clothes.
+
+G. LOGISTICS
+Sweat, waiting, ropes, water and roads. Trucks and containers are plain, with no company names or numbers.
+SL-151 | 9:16 | DOC | JOSEPH tightening a tarpaulin rope with his whole body, one foot on the wheel, teeth gritted. White midday light.
+SL-152 | 9:16 | DOC | Two loaders carrying a fridge up a narrow outside staircase, the one below seeing nothing at all, a neighbour guiding with both hands.
+SL-153 | 9:16 | LONG | A line of trucks at a border stretching to the horizon, drivers cooking on a small stove between two trailers. Heat haze.
+SL-154 | 9:16 | DOC | The inside of a truck cab: a simple dashboard with a flask, a towel and a family photo turned away, JOSEPH chewing sugar cane.
+SL-155 | 9:16 | DOC | A hand slapping the side of a truck twice to say go, dust jumping off the metal.
+SL-156 | 9:16 | DOC | A container door swinging open and three people leaning in to see, faces lit by the daylight bouncing out.
+SL-157 | 9:16 | DOC | A wooden boat being loaded with plain sacks on the Nile, men waist-deep, one balancing on the edge with arms out. Silver light.
+SL-158 | 9:16 | DOC | A woman yard clerk in a reflective vest shouting up to a driver, clipboard as a sunshade. Hard sun.
+SL-159 | 9:16 | DOC | A parcel carried through a flooded street on someone's head, water at the knees, the carrier smiling as if it is normal. After heavy rain.
+SL-160 | 9:16 | NIGHT | Truck headlights in rain on an empty highway, a man in a poncho checking a wheel with a torch. Reflections, spray.
+SL-161 | 9:16 | DOC | BRIAN handing a plain parcel over a gate, the gate too high, only the customer's hands visible.
+SL-162 | 9:16 | DOC | A forklift driver looking back over his shoulder, tongue out in concentration, pallet edges filling the frame.
+SL-163 | 9:16 | DOC | A pallet being wrapped by a woman walking round and round it with the film, slightly dizzy, laughing.
+SL-164 | 9:16 | LONG | A truck crossing a long bridge over a wide brown river, birds beneath, seen through reeds. Overcast.
+SL-165 | 9:16 | DOC | Close on a ratchet strap biting into the corner of a wooden crate, dust and loose threads.
+SL-166 | 9:16 | DOC | Close on a driver's cracked hands peeling an orange over the steering wheel.
+SL-167 | 9:16 | DOC | An ox cart and a delivery van passing each other on a narrow red track, both drivers raising a hand.
+SL-168 | 9:16 | DOC | A customs-yard waiting bench: five people, five kinds of patience, papers used as fans. No uniforms, no signs.
+SL-169 | 9:16 | LONG | The port at midday: a wall of plain containers, one tiny man walking along the bottom with an umbrella against the sun.
+SL-170 | 4:5 | DOC | A delivery note being signed on somebody's back, the back's owner laughing. Rain-wet road.
+SL-171 | 4:5 | DOC | Two people studying a hand-drawn map in the dust, one drawing with a stick, truck wheel at the edge of the frame.
+SL-172 | 4:5 | DOC | The moment a shop shutter goes up and the delivery is already waiting outside. Early blue light.
+SL-173 | 4:5 | DOC | Tyres, ropes, a jack and a thermos laid out beside a truck, its driver flat on his back underneath.
+SL-174 | 3:2 | LONG | A single truck on a road through the plains of northern Uganda, rainstorm on the right half of the sky, sun on the left.
+SL-175 | 3:2 | DOC | A river ferry carrying two trucks, a bus and a crowd, seen from the ramp as it lands. Grey water, people already walking off.
+SL-176 | 3:2 | LONG | Red road from a drone height, one truck, its dust trail crossing the whole frame. Noon, short shadows.
+SL-177 | 3:2 | NIGHT | A truck stop at night, food stall steam, a television's glow on a group of drivers, dark trailers behind.
+SL-178 | 3:2 | DOC | A railway siding with plain wagons, grass between the rails, two loaders sitting in an open wagon door eating lunch.
+SL-179 | 3:2 | DOC | A warehouse with its doors open on heavy rain, forklift paused, everyone standing watching the weather.
+SL-180 | 3:2 | LONG | A mountain road in cloud, one set of headlights coming round the bend. Very quiet frame.
+
+H. FITNESS
+Ordinary bodies of every age and size in ordinary clothes. Effort and laughter. No before-and-after, no flexing at the camera.
+SL-181 | 9:16 | DOC | BRIAN on his first day in a plain gym, looking at a barbell as if it might bite, trainer grinning behind him.
+SL-182 | 9:16 | DOC | A woman in her fifties in a long T-shirt and leggings finishing a push-up on her knees, face screwed up, friend counting for her.
+SL-183 | 9:16 | PHONE | Five friends collapsed on the grass after a run, one still standing with hands on knees. Grey early morning.
+SL-184 | 9:16 | DOC | Skipping rope in a yard, rope a blur, dust puffing under old trainers, washing line behind.
+SL-185 | 9:16 | DOC | A boxing trainer in his sixties holding pads for a young woman, his eyes wide at how hard she hits. Tin-roof gym, dusty light.
+SL-186 | 9:16 | LONG | Office workers in shirts and sports shoes climbing a steep Kampala stairway, one two steps ahead showing off.
+SL-187 | 9:16 | DOC | A dance class seen in a scratched mirror, half the group going the wrong way and laughing.
+SL-188 | 9:16 | DOC | MOSES stretching one arm overhead in his garden with great dignity, granddaughter in her twenties copying him.
+SL-189 | 9:16 | DOC | Close on chalky hands gripping a pull-up bar, forearms shaking.
+SL-190 | 9:16 | DOC | A sweaty face under a tap, eyes shut, water running off the chin. Hard sun.
+SL-191 | 9:16 | DOC | Trainers being laced on a doorstep before dawn, one lamp, breath held in the quiet.
+SL-192 | 9:16 | DOC | A group stretching on a rooftop, city haze behind, a woman wobbling on one leg and grabbing her neighbour's shoulder.
+SL-193 | 9:16 | DOC | A swimmer with a kickboard at the edge of a plain pool, goggles pushed up, listening hard to the coach.
+SL-194 | 9:16 | LONG | A cyclist standing on the pedals up a long hill, banana trees, a boy on an old bicycle keeping pace beside him.
+SL-195 | 4:5 | DOC | A workplace stretching break: six colleagues between desks, arms up, one pretending to work.
+SL-196 | 4:5 | DOC | A football game on a red pitch at dusk, players of very different ages, the ball just out of frame.
+SL-197 | 4:5 | DOC | A trainer writing a plan on a pad resting on a tyre, trainee drinking water, both leaning on the wall. Page too soft to read.
+SL-198 | 4:5 | PHONE | Two mothers fast-walking with prams on a quiet road, deep in talk.
+SL-199 | 3:2 | DOC | An empty gym at six in the morning, mats rolled, one window open, light falling in a long bar. Room for text.
+SL-200 | 3:2 | LONG | Runners in a loose line on a lakeside road, low cloud, the last one waving at the camera.
+SL-201 | 3:2 | DOC | A red running track after rain, lanes full of sky, one person far away warming up.
+SL-202 | 3:2 | DOC | A community aerobics class in a car park, forty people, one speaker, nobody in step.
+
+Start now with SL-151. Do not reply with text first.

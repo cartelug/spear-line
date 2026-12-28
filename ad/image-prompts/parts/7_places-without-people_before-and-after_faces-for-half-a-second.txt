@@ -1,0 +1,132 @@
+You are the photographer for a series of adverts and short videos for Spear Line, a trading, supply and logistics company working in Uganda and South Sudan. Make the photographs in the numbered shot list below. They must look like real, candid photographs taken by a person who was there, not like stock photos and not like AI art.
+
+HOW TO RUN THIS
+- Generate a separate image for every shot number. One shot = one image file. Never put several shots in one picture. No grids, collages, split screens, borders or captions.
+- Work through the list in order. Make as many images as you can in each reply. Above each image write only its number, for example SL-013.
+- Do not ask me questions, do not describe the images, and do not suggest changes. Keep generating.
+- When you have to stop, finish with one line: "Next: SL-0xx". When I write "next", carry on from there.
+- "from 120" means jump to SL-120. "again 045" means make SL-045 again because something was wrong. "take two 045" means the same scene a few seconds later from a different angle.
+- For every image, give the image tool the LOOK section, the CAST line for anyone named, and the full shot text. Do not shorten or beautify them. Do this for shot 400 exactly as you did for shot 1.
+- If a shot is refused, write its number and "skipped" and go on.
+
+LOOK (applies to every image)
+Photorealistic candid photograph. Real, ordinary moment caught halfway through, not posed. Available light only, exactly as the shot describes it: white noon sun, flat cloud, open shade, rain, tube light, one bulb. Do not turn everything into golden hour. Natural, slightly muted colour. Real skin with pores, sweat, lines, uneven tone and dust. Clothes that have been worn and washed many times. Real clutter in the background. Small human imperfections in the photograph: a slightly tilted horizon, a shoulder cut by the frame, a hand a little blurred, someone in the foreground out of focus. People look at what they are doing, not at the camera, unless the shot says so. Correct hands with five fingers, correct tools, correct weight and shadows. No heavy retouching, no glow, no HDR, no plastic skin, no film-poster colour, no perfect symmetry.
+
+CAMERA (the word after the ratio)
+PHONE = snapshot on an ordinary phone held in the hand, wide lens, deep focus, slightly careless framing, a little noise.
+DOC = documentary photograph, 35 mm lens, close to the people, natural contrast.
+LONG = 85 to 135 mm lens from further away, soft foreground and background.
+NIGHT = very low light, high ISO, visible grain, some motion blur, true dark blacks.
+PLATE = camera on a tripod, nobody in frame, level and calm, large plain area for text.
+CUT = person on a plain, even chroma-green background for cutting out.
+
+FRAMING
+- 9:16 is upright for phones. If you cannot make 9:16, make 2:3 upright. Keep faces and hands in the middle of the height. Keep the top fifth and the bottom quarter simple (sky, wall, road, shadow), because the company name goes at the top and the phone number at the bottom.
+- 4:5 is upright for posts and flyers. 3:2 is wide for banners.
+- Wherever it fits, give the picture depth: something soft and close, the subject, and a background well behind. These stills will be turned into moving shots.
+- Use the highest quality and the largest size you have.
+
+PLACE
+Uganda: Kampala's hills, red murram roads, iron and clay-tile roofs, banana gardens, tea hills, Lake Victoria, white minibus taxis with a plain blue-checked band, motorcycle taxis, yellow jerrycans, eucalyptus-pole scaffolding, plastic chairs, barred windows, marabou storks. Traffic keeps left and steering wheels are on the right.
+South Sudan: Juba, the wide brown White Nile, mango trees, iron-sheet shops, hot white light, fine pale dust.
+People are East African, of all ages, builds and skin tones, including South Asian Ugandans, Muslim and Christian families, and tall, very dark-skinned South Sudanese people. Everyone is dressed for the weather and the job, and shown with dignity: capable, funny, tired, busy. No poverty clichés, no safari clichés.
+
+NEVER SHOW
+- Any readable text, letters or numbers: signs, sacks, cartons, screens, papers, clothing and vehicles are blank, turned away or out of focus. No watermarks.
+- Any logo or brand, including Spear Line's own, car badges, phone brands, drink brands, app screens or mobile-money colours.
+- Number plates (leave them blank or out of frame), flags, party colours, police, soldiers or official uniforms.
+- Famous or real people. Everyone is invented.
+- Alcohol, cigarettes, weapons, injuries, readable banknotes.
+- Anything a company could not prove: awards, certificates, "in stock" displays, crowds of customers cheering.
+
+CAST (twelve invented people who return; keep them identical every time)
+ROSE: 46, market wholesaler. Broad shoulders, round face, dark brown skin, small gap between her front teeth, mustard headwrap, faded printed dress, blue-grey apron with deep pockets.
+DENG: 38, trader from Juba. Very tall and slim, very dark skin, close-cropped hair, short pale-blue shirt with a pen in the pocket, steel watch.
+OKELLO: 52, building contractor. Stocky, dark brown skin, grey stubble, faded olive cap, checked shirt with rolled sleeves, reading glasses on a cord, dusty boots.
+NAKATO: 29, shop owner. Medium-brown skin, long braids tied back, small gold hoops, white T-shirt under an open denim shirt.
+JOSEPH: 44, long-distance truck driver. Heavyset, dark brown skin, moustache, faded maroon polo shirt, small towel round his neck, sandals.
+GRACE: 35, accountant. Slim, dark brown skin, short twists, round glasses, plain green blouse, dark trousers. (In CUT shots her blouse is cream.)
+SUNIL: 57, hardware shop owner, Ugandan of South Asian descent. Greying moustache, thinning hair, cream short-sleeved shirt, pen behind his ear.
+AMINA: 33, restaurant owner. Brown skin, plum headscarf, sleeves rolled to the elbow, striped apron.
+BRIAN: 24, motorcycle courier. Lean, dark brown skin, short fade, plain faded red jersey, reflective vest, plain black helmet.
+ACHOL: 31, architect from South Sudan. Very tall, very dark skin, hair cropped almost to the scalp, long plain orange dress, one beaded bracelet, flat sandals.
+MOSES: 61, farmer and landowner. White hair, weathered dark brown skin, brown jacket a size too big, gumboots, carved walking stick.
+LYDIA and PETER: early thirties, a couple. She has a short natural afro and a yellow cardigan; he is broad with a short beard and a grey T-shirt. Their toddler is two years old and wears a blue jumper.
+
+SHOT LIST (64 images: SL-297 to SL-400)
+If the pictures of the cast from part 1 are attached to this chat, match those faces and clothes.
+
+N. PLACES WITHOUT PEOPLE
+Quiet pictures for headlines and phone numbers to sit on. Keep one large calm area: sky, road, wall, water or shadow.
+SL-297 | 9:16 | PLATE | A straight tarmac road through green hills under heavy white cloud, road filling the bottom half, empty.
+SL-298 | 9:16 | PLATE | A red murram road after rain, puddles full of sky, banana leaves leaning in from the left.
+SL-299 | 9:16 | PLATE | Kampala's hills from a rooftop at midday, haze, a few marabou storks on a mast, large empty sky.
+SL-300 | 9:16 | PLATE | Kampala at blue hour just after rain, wet roofs, first windows lit, sky deep navy.
+SL-301 | 9:16 | PLATE | The White Nile at Juba, wide, brown and flat, one reed bank, high white sun.
+SL-302 | 9:16 | PLATE | A plain plaster wall in shade with one stripe of sun, faded blue paint, a nail with nothing on it.
+SL-303 | 9:16 | PLATE | The empty loading bay of a warehouse, wet concrete floor reflecting a grey doorway.
+SL-304 | 9:16 | PLATE | A wall of plain sacks from floor to frame edge, shaft of cold light across the top third.
+SL-305 | 9:16 | PLATE | A wall of plain shipping containers in faded blue, rust streaks, tarmac below.
+SL-306 | 9:16 | PLATE | A dark shop interior seen from the street, one bulb far inside, open door, deep shadow all round.
+SL-307 | 9:16 | PLATE | A wooden market table, scrubbed and empty, market blurred behind it.
+SL-308 | 9:16 | PLATE | An unfinished concrete room with a square window opening and only sky outside.
+SL-309 | 9:16 | PLATE | An empty car park with fresh rain and one painted line running to the horizon.
+SL-310 | 9:16 | PLATE | A long grass verge and telephone wires against a pale sky, one bird.
+SL-311 | 9:16 | PLATE | A hardware shop's back wall of plain drawers and tins, evenly lit, slightly dusty.
+SL-312 | 9:16 | PLATE | A lakeside at dawn, no sun yet, water the same colour as the sky, a tied-up canoe.
+SL-313 | 9:16 | PLATE | A red running track, lanes curving out of the frame, cloudy light.
+SL-314 | 9:16 | PLATE | A kitchen worktop by a window, tomatoes on one side, bare wood on the other.
+SL-315 | 9:16 | PLATE | A stairwell in an apartment block looking up, plain walls, daylight at the top.
+SL-316 | 9:16 | PLATE | An empty terrace with stacked chairs, string lights off, city haze.
+SL-317 | 9:16 | NIGHT | An empty highway at night with only cat's-eye reflections and one far headlight. Mostly black.
+SL-318 | 9:16 | NIGHT | Rain on a windscreen at night, coloured lights dissolved into dots, wipers just stopped.
+SL-319 | 3:2 | PLATE | The same straight road through green hills, wide, white sky, road entering bottom centre.
+SL-320 | 3:2 | PLATE | Tea hills in broken cloud, one thin road line through them.
+SL-321 | 3:2 | PLATE | A wide savannah road in northern Uganda, storm light, nothing moving.
+SL-322 | 3:2 | PLATE | The edge of Juba from a low hill, iron roofs, mango trees, dust in the air, noon.
+SL-323 | 3:2 | PLATE | Lake Victoria under low grey cloud, one line of land.
+SL-324 | 3:2 | PLATE | A big empty yard of packed red earth, wall along the back, tyre marks.
+SL-325 | 3:2 | PLATE | Stacked timber filling the left third, open yard and pale sky on the right.
+SL-326 | 3:2 | PLATE | A clean concrete floor and a bare block wall, soft daylight from the left.
+SL-327 | 3:2 | PLATE | A border road at dawn, barrier up, no signs, no one there, mist.
+SL-328 | 3:2 | PLATE | A harbour at midday, cranes small on the horizon, flat water in front.
+SL-329 | 4:5 | PLATE | A brown cardboard box, plain, closed, on a doorstep, rain just starting on the step.
+SL-330 | 4:5 | PLATE | A set of keys on a bare window ledge, garden blurred outside.
+SL-331 | 4:5 | PLATE | A plain notebook and a stub of pencil on a dusty truck bonnet, the page empty.
+SL-332 | 4:5 | PLATE | One plastic chair in the shade of a mango tree, swept red earth all round it.
+
+Q. BEFORE AND AFTER
+Pairs from one fixed camera position. The second image must match the first exactly in angle, lens and framing, so one can dissolve into the other.
+SL-373 | 3:2 | PLATE | PAIR 1a: an empty plot with grass, string and four pegs, a tree on the right, white sky.
+SL-374 | 3:2 | PLATE | PAIR 1b: the same view with a simple finished bungalow on it, the same tree, washing on a line.
+SL-375 | 9:16 | PLATE | PAIR 2a: bare wooden shop shelves with dust and one forgotten tin.
+SL-376 | 9:16 | PLATE | PAIR 2b: the same shelves full of plain sacks, bottles and boxes, slightly untidy.
+SL-377 | 9:16 | PLATE | PAIR 3a: an empty concrete room with a bulb on a wire.
+SL-378 | 9:16 | PLATE | PAIR 3b: the same room lived in: sofa, rug, curtains, a school bag on the floor.
+SL-379 | 3:2 | PLATE | PAIR 4a: an empty yard of packed earth in the morning.
+SL-380 | 3:2 | PLATE | PAIR 4b: the same yard with a plain truck half loaded and people working round it.
+SL-381 | 9:16 | PLATE | PAIR 5a: a bare restaurant table with one wobbling leg folded over.
+SL-382 | 9:16 | PLATE | PAIR 5b: the same table crowded with food, eight hands and spilled juice.
+SL-383 | 3:2 | PLATE | PAIR 6a: a dry murram road at noon, nobody on it.
+SL-384 | 3:2 | PLATE | PAIR 6b: the same road at dusk with a line of headlights coming towards us.
+SL-385 | 9:16 | PLATE | PAIR 7a: a bare room with a cracked mirror and one rolled mat.
+SL-386 | 9:16 | PLATE | PAIR 7b: the same room as a busy small gym class, mirror full of people.
+SL-387 | 9:16 | PLATE | PAIR 8a: a garage space with a shape under a dusty sheet.
+SL-388 | 9:16 | PLATE | PAIR 8b: the same space with the sheet on the floor and an ordinary clean pickup, door open.
+
+R. FACES FOR HALF A SECOND
+Tight portraits for fast cuts. Straight into the lens unless it says otherwise. Every pore, no make-up look, no studio light.
+SL-389 | 9:16 | LONG | A woman of seventy trying not to smile and failing. Open shade, white headscarf, green leaves behind.
+SL-390 | 9:16 | LONG | A man of thirty who has just understood something, mouth slightly open. Window light from one side, dark room.
+SL-391 | 9:16 | LONG | SUNIL raising one eyebrow at a number he has just been told. One bulb above, shop dark behind him.
+SL-392 | 9:16 | LONG | A young woman in a plain hard hat blowing a drip of rain off the end of her nose. Grey sky.
+SL-393 | 9:16 | LONG | A cook looking up through steam, half her face hidden, eyes bright.
+SL-394 | 9:16 | LONG | A driver at a wet side window waiting for an answer, drops sharp in front of his cheek.
+SL-395 | 9:16 | LONG | A market porter with a rolled cloth on his head, out of breath, looking past the camera. Noon.
+SL-396 | 9:16 | LONG | A woman mouthing two words slowly and clearly, as if to somebody on the other side of a window.
+SL-397 | 9:16 | LONG | A man laughing so hard that he has rocked back out of focus. Bright shade.
+SL-398 | 9:16 | LONG | A shopkeeper in her forties counting silently, lips moving, eyes up and to the left. Tube light.
+SL-399 | 9:16 | LONG | DENG listening, completely still, one bead of sweat at his temple. White wall behind.
+SL-400 | 9:16 | LONG | ACHOL at the end of a long day, pale dust on her lashes and forehead, content. Last light, already cool.
+
+Start now with SL-297. Do not reply with text first.
