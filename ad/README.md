@@ -6,6 +6,14 @@
 - `index.html`: the same film as a playable web page (open it and press play). Its soundtrack is synthesised live in the browser.
 - `poster.jpg`: a still for thumbnails.
 
+## Posters, flyers and social pictures
+
+`print/` holds the "One line" print set: 11 A3 posters, 8 two-sided A5 flyers, a folded leaflet, a tear-off notice, a business card, a sticker, a roll-up, a vinyl banner and two billboards as print-ready PDFs, plus 11 feed posts and 11 WhatsApp statuses. See `print/README.md` for what to send to the printer.
+
+## Image prompts
+
+`image-prompts/SPEAR-LINE-IMAGE-PROMPT.txt` is one long prompt to paste into ChatGPT. It makes 400 candid pictures for future ads. See `image-prompts/README.md`.
+
 ## "Name It": the newest vertical ad (TikTok, Reels, Shorts, WhatsApp)
 
 `name-it/` holds the newest film, a 60-second vertical ad with a 16-second cut. A man on the phone, keyed in front of Kampala at dusk, names what he needs, and the country moves behind him. The wordmark is on screen from the first frame, and +256 708 735 878 rolls in within half a second and stays big for six seconds, then on one line until twelve. It comes back for the last five. Nearly every picture is one of the site's own photographs turned into a moving shot with real depth (upscaled, given a depth map, then moved with a 2.5-D camera). The film runs through six needs, the seven divisions, a human moment and a drop, then the wordmark and the caller again. It's rendered at 60 fps with motion blur.

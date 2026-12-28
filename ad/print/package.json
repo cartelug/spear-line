@@ -1,0 +1,7 @@
+{
+  "name": "spear-line-print",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node src/build.mjs" },
+  "dependencies": { "pdf-lib": "^1.17.1", "qrcode-generator": "^2.0.4" }
+}
