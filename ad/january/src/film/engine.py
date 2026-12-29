@@ -24,7 +24,7 @@ void main(){
 RELIEF_FS = """
 #version 330
 in vec2 t; in float vz; in vec2 q; out vec4 o; uniform sampler2D img, img2, msk; uniform vec2 asp; uniform float fade, gain, nearfade, soft, feather, useM, invert, mixw, wipe, alpha, sat; uniform vec3 tint; uniform float tintk;
-uniform int np; uniform vec2 poly[12]; uniform float rad; uniform vec4 shut[2]; uniform float openk; uniform mat3 shH; uniform float shOn; uniform vec4 wipebox; uniform float shade; uniform mat3 Hi; uniform vec3 wrow; uniform vec2 vp, jit2; uniform float behind, useq;
+uniform int np; uniform vec2 poly[12]; uniform float rad; uniform vec4 shut[2]; uniform float openk; uniform mat3 shH; uniform float shOn; uniform vec4 wipebox; uniform float shade; uniform mat3 Hi; uniform vec3 wrow; uniform vec2 vp, jit2; uniform float behind, useq; uniform vec4 jamb;
 float sdPoly(vec2 p){ float d=1e9, s=1.; for(int i=0,j=np-1;i<np;j=i,i++){ vec2 e=poly[j]-poly[i], w=p-poly[i]; vec2 b=w-e*clamp(dot(w,e)/dot(e,e),0.,1.); d=min(d,dot(b,b));
    bvec3 c=bvec3(p.y>=poly[i].y,p.y<poly[j].y,e.x*w.y>e.y*w.x); if(all(c)||all(not(c))) s*=-1.; } return s*sqrt(d); }
 void main(){
@@ -39,6 +39,7 @@ void main(){
   if(useM>.5){ float m=textureLod(msk,u,0.).r; m=texture(msk,u).r; a*= invert>.5?1.-m:m; }
   if(feather>0.){ vec2 f=min(q,1.-q)/feather; a*=smoothstep(0.,1.,min(f.x,1.))*smoothstep(0.,1.,min(f.y,1.)); }
   vec4 c = texture(img,u);
+  if(jamb.a>0.&&t.x<0.&&useq<.5){ float e=-t.x; c.rgb=jamb.rgb*(1.-.30*smoothstep(.1,1.1,t.y))*mix(.62,1.,smoothstep(0.,.018,e))*(1.-.18*smoothstep(.02,.4,e)); }   // the end of a wall instead of a mirrored edge
   if(mixw>0.){ float k=1.-smoothstep(wipe-.004,wipe+.004,1.-t.y); float inb=step(wipebox.x,t.x)*step(t.x,wipebox.z)*step(wipebox.y,t.y)*step(t.y,wipebox.w); c=mix(texture(img2,u),c,mix(1.,k,inb)); }
   a *= smoothstep(nearfade*.35,nearfade,vz)*alpha; if(a<.002) discard;
   vec3 l = pow(c.rgb,vec3(2.2)); float g=dot(l,vec3(.2126,.7152,.0722)); l=mix(vec3(g),l,sat); l=mix(l,tint*(g*1.6+.05),tintk)*gain*shade;
@@ -71,10 +72,10 @@ in vec2 uv; out vec2 t; void main(){ t=uv; gl_Position=vec4(uv*2.-1.,0.,1.); }
 """
 FINAL_FS = """
 #version 330
-in vec2 t; out vec4 o; uniform sampler2D acc; uniform float n, expo, scrim, topscrim, vig, seed, lift; uniform vec3 navy; uniform float roll, topend;
+in vec2 t; out vec4 o; uniform sampler2D acc; uniform float n, expo, scrim, topscrim, vig, seed, lift; uniform vec3 navy; uniform float roll, topend, low0, low1;
 float h(vec2 p){ return fract(sin(dot(p,vec2(12.9898,78.233))+seed)*43758.5453); }
 void main(){ vec3 c=texture(acc,t).rgb/n*expo; float y=1.-t.y; vec2 d=(t-.5)*vec2(.75,1.); c*=1.-vig*smoothstep(.28,.72,length(d));
-  c=mix(c,navy,scrim*smoothstep(.44,.80,y)); c=mix(c,navy,topscrim*(1.-smoothstep(.02,topend,y)));
+  c=mix(c,navy,scrim*smoothstep(low0,low1,y)); c=mix(c,navy,topscrim*(1.-smoothstep(.02,topend,y)));
   c=c/(1.+max(c-.82,0.)*roll); c=pow(max(c,0.),vec3(1./2.2)); c+=(h(gl_FragCoord.xy)-.5+h(gl_FragCoord.yx+7.)-.5)/255.*lift; o=vec4(c,1.); }
 """
 
@@ -131,13 +132,13 @@ class Stage:
         s.jit = (jitter[0]*2/s.W, jitter[1]*2/s.H); s.clip(None); s.sub.use(); s.c.enable(moderngl.BLEND); s.c.blend_func = moderngl.SRC_ALPHA, moderngl.ONE_MINUS_SRC_ALPHA, moderngl.ZERO, moderngl.ONE; s.sub.clear(*s.bg, 1.)
     def end_sub(s, w=1.):
         s.clip(None); s.acc.use(); s.c.disable(moderngl.DEPTH_TEST); s.c.enable(moderngl.BLEND); s.c.blend_func = moderngl.ONE, moderngl.ONE; s.sub.color_attachments[0].use(0); s.set('add', acc=0); s.quad['add'].render(moderngl.TRIANGLE_STRIP); s.n += w; s.flush()
-    def relief(s, M, img, asp, eye, dep=None, amp=0., dref=0., rfix=0., win=(0, 0, 1, 1), poly=None, rad=0., soft=0., msk=None, invert=False, gain=1., nearfade=.02, feather=0., img2=None, wipe=0., wipebox=(0, 0, 1, 1), alpha=1., fade=1., shutter=None, openk=0., H=None, tint=(1, 1, 1), tintk=0., sat=1., shade=1., grid=None, behind=False, own=False):
+    def relief(s, M, img, asp, eye, dep=None, amp=0., dref=0., rfix=0., win=(0, 0, 1, 1), poly=None, rad=0., soft=0., msk=None, invert=False, gain=1., nearfade=.02, feather=0., img2=None, wipe=0., wipebox=(0, 0, 1, 1), alpha=1., fade=1., shutter=None, openk=0., H=None, tint=(1, 1, 1), tintk=0., sat=1., shade=1., grid=None, behind=False, own=False, jamb=None):
         """M: picture space to clip space."""
         c = s.c; c.enable(moderngl.DEPTH_TEST); s.sub.color_mask = (False,)*4; s.sub.clear(depth=1.); s.sub.color_mask = (True,)*4; s.sub.use()  # each surface sorts only against itself; surfaces are painted back to front
         img.use(0); (dep or s.white).use(1); (msk or s.white).use(2); (img2 or img).use(3); n = 0 if poly is None else len(poly); p = np.zeros((12, 2), 'f4')
         if n: p[:n] = np.asarray(poly, 'f4')*[asp, 1.]
         s.set('rel', M=M, asp=(asp, 1.), eye=tuple(eye), img=0, dep=1, msk=2, img2=3, amp=amp, dref=dref, rfix=rfix if dep is None or rfix else 0., win=tuple(win), jit=s.jit, np=n, poly=p.ravel(), rad=rad, soft=soft, useM=float(msk is not None), invert=float(invert), gain=gain, nearfade=nearfade, feather=feather,
-              mixw=float(img2 is not None), wipe=wipe, wipebox=tuple(wipebox), alpha=alpha, fade=fade, useq=float(own), shOn=float(shutter is not None), openk=openk, useH=float(H is not None), tint=lin(tint), tintk=tintk, sat=sat, shade=shade)
+              mixw=float(img2 is not None), wipe=wipe, wipebox=tuple(wipebox), alpha=alpha, fade=fade, useq=float(own), jamb=(*(np.array(jamb)/255 if jamb is not None else (0, 0, 0)), float(jamb is not None)), shOn=float(shutter is not None), openk=openk, useH=float(H is not None), tint=lin(tint), tintk=tintk, sat=sat, shade=shade)
         if behind and n: A = M[np.ix_([0, 1, 3], [0, 1, 3])]; s.set('rel', behind=1., Hi=np.linalg.inv(A/np.abs(A).max()), wrow=(M[3, 0], M[3, 1], M[3, 3]), vp=(s.W, s.H), jit2=s.jit)
         else: s.set('rel', behind=0.)
         if dep is None and not rfix: s.set('rel', rfix=1.)
@@ -163,9 +164,9 @@ class Stage:
         """The same for a second part of the screen: the headline."""
         if box is None or k <= 0: s.set('line', kept=(0., 0., 1., 1.), keptk=0., kepts=1.); return
         x0, y0, x1, y1 = [v*s.k for v in box]; s.set('line', kept=(x0, s.H-y1, x1, s.H-y0), keptk=float(k), kepts=46.*s.k)
-    def finish(s, expo=1., scrim=0., topscrim=0., vig=.18, seed=0., roll=.75, topend=.24, overlay=None, later=False):
+    def finish(s, expo=1., scrim=0., topscrim=0., vig=.18, seed=0., roll=.75, topend=.24, low0=.44, low1=.80, overlay=None, later=False):
         """Averages the sub-frames, grades, then draws the overlay (sharp words) on top. Returns the frame as RGB bytes."""
-        s.out.use(); s.c.disable(moderngl.DEPTH_TEST); s.c.disable(moderngl.BLEND); s.acc.color_attachments[0].use(0); s.set('fin', acc=0, n=float(s.n), expo=expo, scrim=scrim, topscrim=topscrim, vig=vig, seed=seed % 97, lift=1.1, roll=roll, topend=topend, navy=lin(ABYSS)); s.quad['fin'].render(moderngl.TRIANGLE_STRIP); s.jit = (0., 0.)
+        s.out.use(); s.c.disable(moderngl.DEPTH_TEST); s.c.disable(moderngl.BLEND); s.acc.color_attachments[0].use(0); s.set('fin', acc=0, n=float(s.n), expo=expo, scrim=scrim, topscrim=topscrim, vig=vig, seed=seed % 97, lift=1.1, roll=roll, topend=topend, low0=low0, low1=low1, navy=lin(ABYSS)); s.quad['fin'].render(moderngl.TRIANGLE_STRIP); s.jit = (0., 0.)
         if overlay: s.c.enable(moderngl.BLEND); s.c.blend_func = moderngl.SRC_ALPHA, moderngl.ONE_MINUS_SRC_ALPHA; overlay()
         if not later: return s.out.read(components=3)
         if not hasattr(s, 'pbo'): s.pbo = [s.c.buffer(reserve=s.W*s.H*3) for _ in range(2)]; s.wait = []

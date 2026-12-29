@@ -119,7 +119,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   const br = await chromium.launch({ args: ['--allow-file-access-from-files'] }), pg = await br.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: layers ? 2 : 1 }); fs.mkdirSync(OUT, { recursive: true });
   for (const d of PLAN.days) {
     if (days.length && !days.includes(String(d.day))) continue;
-    const a = { ...ART[d.day] }, up = path.join(WORK, 'up', d.shot + '.png'), pic = fs.existsSync(up) ? up : path.join(PICS, d.shot + '.png'), cut = path.join(WORK, 'cut', d.shot + '.webp');
+    const a = { ...ART[d.day] }, up = path.join(WORK, 'up', d.shot + '.png'), pic = [up, path.join(WORK, 'fixed', d.shot + '.png'), path.join(PICS, d.shot + '.png')].find(fs.existsSync), cut = path.join(WORK, 'cut', d.shot + '.webp');
     for (const k of kinds) {
       const f = path.join(OUT, `${k}-${String(d.day).padStart(2, '0')}.html`); fs.writeFileSync(f, html(d, a, k, pic, fs.existsSync(cut) ? cut : null));
       await pg.setViewportSize({ width: 1080, height: FMT[k].H }); await pg.goto(pathToFileURL(f).href); await pg.evaluate(() => document.fonts.ready); const r = await pg.evaluate(READY);

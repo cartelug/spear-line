@@ -4,4 +4,4 @@ pics, work = sys.argv[1:3]; ids = [int(x) for x in sys.argv[3:]] or [int(os.path
 for i in ids:
     o = f'{work}/cut/SL-{i:03d}.webp'; m = f'{work}/matte/SL-{i:03d}.png'
     if os.path.exists(o) or not os.path.exists(m): continue
-    u = f'{work}/up/SL-{i:03d}.png'; im = cv2.imread(u if os.path.exists(u) else f'{pics}/SL-{i:03d}.png'); a = cv2.resize(cv2.imread(m, 0), im.shape[1::-1], interpolation=cv2.INTER_CUBIC); cv2.imwrite(o, np.dstack([im, a]), [cv2.IMWRITE_WEBP_QUALITY, 92]); print(i, end=' ', flush=True)
+    im = cv2.imread(next(p for p in (f'{work}/up/SL-{i:03d}.png', f'{work}/fixed/SL-{i:03d}.png', f'{pics}/SL-{i:03d}.png') if os.path.exists(p))); a = cv2.resize(cv2.imread(m, 0), im.shape[1::-1], interpolation=cv2.INTER_CUBIC); cv2.imwrite(o, np.dstack([im, a]), [cv2.IMWRITE_WEBP_QUALITY, 92]); print(i, end=' ', flush=True)

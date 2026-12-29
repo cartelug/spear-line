@@ -25,7 +25,7 @@ LEVELS = [
  dict(pic=351, ext=(.12, .12, .22, .12), focus=(59, 48), hole=[(52, 48.2), (79.8, 48), (79.9, 55.8), (52.2, 55.9)], gap=.35, amp=.55, patch=(44, 40, 86, 64), line=[(-4, 76), (18, 72), (40, 78), (62, 73), (60, 66), (53, 62), (52.2, 55.9)], start=3),
  dict(pic=330, focus=(50, 45), z=1.12, peek=30, hole=[(17.8, -60), (160, -60), (160, 72.4), (17.8, 61.4)], gap=.55, amp=.5, line=[(2, 101), (14, 90), (24, 74), (25, 68), (21, 67), (17.8, 61.4)], start=3, trace=[(17.8, 61.4), (60, 64.8), (101, 67.8)]),
  dict(pic=94, focus=(56, 42), path=(33, 47), hole=[(80.1, 29.6), (95.1, 28.3), (95.5, 56), (80.5, 56.4)], gap=.4, amp=.5, line=[(-2, 11), (20, 17), (40, 24.5), (56, 26.6), (70, 22), (80.1, 29.6)], start=0),
- dict(pic=187, ext=(.32, .12, .12, .12), focus=(62, 41), hole=[(56.6, 24.6), (79.3, 24.7), (79, 37.4), (57.6, 36.8)], gap=.22, amp=.5, patch=(48, 18, 88, 46), fg=.93, line=[(-4, 23.2), (20, 23.4), (44, 23.6), (56.6, 24.6)], start=0),
+ dict(pic=187, jamb=(118, 109, 96), ext=(.32, .12, .12, .12), focus=(62, 41), hole=[(56.6, 24.6), (79.3, 24.7), (79, 37.4), (57.6, 36.8)], gap=.22, amp=.5, patch=(48, 18, 88, 46), fg=.93, line=[(-4, 23.2), (20, 23.4), (44, 23.6), (56.6, 24.6)], start=0),
  dict(pic=386, ext=(.12, .12, .2, .12), focus=(66, 41), z=1.08, hole=[(62.1, 21.9), (87, 20.7), (87.2, 55), (62.1, 55.8)], gap=.4, amp=.5, fg=.88, line=[(-4, 64), (20, 65), (40, 65.4), (56, 64), (62.1, 55.8)], start=3),
  dict(pic=331, ext=(.12, .12, .4, 1.7), focus=(52, 60), hole=[(33.6, 66.4), (63.6, 65.4), (74, 84.3), (26.8, 86.8)], gap=0, amp=.5, page=.78, line=[(-3, 54.6), (20, 52.8), (44, 50), (58, 49), (52, 56), (34, 60), (33.6, 66.4)], start=0),
  dict(pic=370, ext=(.24, .12, .3, .12), focus=(55, 57), z=1.14, hole=[(41, 62.4), (84.4, 57.2), (79.8, 71.8), (45.6, 73.6)], gap=0, amp=.2, page=1.42, fg=.94, line=[(-4, 44), (6, 52), (18, 64), (30, 66), (41, 62.4)], start=0),
@@ -311,7 +311,7 @@ class Film:
         if f.holepts(k) is not None: q = np.clip(f.holepts(k), 0, 1); nf = min(.05, .15*D0*max(np.ptp(q[:, 0])*a/ASP, np.ptp(q[:, 1])))
         common = dict(dep=dep, amp=amp, dref=dr, gain=gain, nearfade=nf, fade=1-f.gone(k, s), **tk)
         fg = f.tex('fg', l['pic']) if l.get('fg') else None; base = f.tex('plate', l['pic']) if fg is not None else None
-        st.relief(M, base or img, a, E, grid=None if size > 420 else (40, 70) if size > 130 else (8, 12), win=WIN, poly=hole, rad=l.get('rad', 0.), soft=l.get('soft', 0.), behind=hole is not None and not l.get('shutter'), **common, **kw)
+        st.relief(M, base or img, a, E, grid=None if size > 420 else (40, 70) if size > 130 else (8, 12), win=WIN, poly=hole, rad=l.get('rad', 0.), soft=l.get('soft', 0.), behind=hole is not None and not l.get('shutter'), jamb=l.get('jamb'), **common, **kw)
         for p in ('patch', 'patch2'):
             if l.get(p) and size > 260 and f.tex(p, l['pic']) is not None:
                 x0, y0, x1, y1 = [v/100 for v in l[p]]; st.relief(M, f.tex(p, l['pic']), a, E, win=(x0, y0, x1, y1), poly=hole, rad=l.get('rad', 0.), feather=.10, grid=(24, 24), own=True, behind=hole is not None, alpha=float(SM((size-260)/300)), **common)
@@ -381,16 +381,17 @@ class Film:
     # ---- the logo must read against any sky: how bright the picture is behind it, and how much to shade the top for that
     SKY = (60, 190, 420, 300)
     def look(f, t): f.draw(t, 1, t)
-    def sky(f, t):
+    LOW = (60, 1130, 930, 1450)     # behind the words and the number: the brighter it is there, the darker the shade
+    def sky(f, t, low=False):
         if not hasattr(f, 'sk'):
-            from scipy.ndimage import maximum_filter1d; k = f.scale; x0, y0, x1, y1 = [int(v*k) for v in f.SKY]; ts = np.arange(0, f.T+.2, .2); b = []
-            for x in ts: f.look(min(x, f.T-.01)); a = np.frombuffer(f.st.acc.read(viewport=(x0, f.st.H-y1, x1-x0, y1-y0), components=3, dtype='f4'), 'f4').reshape(-1, 3)/f.st.n; b.append(np.percentile(a@np.float32([.21, .72, .07]), 75))
-            b = np.clip((np.array(b)-.16)/.34, 0, 1); f.sk = ts, gaussian_filter1d(maximum_filter1d(b, 3), 1.2)
-        return float(np.interp(t, *f.sk))
+            from scipy.ndimage import maximum_filter1d; k = f.scale; B = [[int(v*k) for v in q] for q in (f.SKY, f.LOW) if q]; ts = np.arange(0, f.T+.2, .2); b = []
+            for x in ts: f.look(min(x, f.T-.01)); b.append([np.percentile(np.frombuffer(f.st.acc.read(viewport=(x0, f.st.H-y1, x1-x0, y1-y0), components=3, dtype='f4'), 'f4').reshape(-1, 3)/f.st.n@np.float32([.21, .72, .07]), 75) for x0, y0, x1, y1 in B])
+            b = np.clip((np.array(b)-.16)/.34, 0, 1); f.sk = ts, gaussian_filter1d(maximum_filter1d(b, 3, axis=0), 1.2, axis=0)
+        return float(np.interp(t, f.sk[0], f.sk[1][:, int(low)]))
     def shade(f, t, k, base=.62, end=.24): w = f.sky(t); return dict(topscrim=(base+(.88-base)*w)*k, topend=end+(.40-end)*w)
     def grade(f, t):
         if not f.n: return dict(scrim=0., topscrim=0., vig=.0)
-        k = SM((t-f.p['dive']+.6)/.8)*(1-SM((t-f.T2+.9)/.7)); k2 = SM((t-f.p['hold']-.1)/.5)*(1-SM((t-f.T2+.35)/.4)); return dict(scrim=.80*k, vig=.14*k, **f.shade(t, k2))
+        k = SM((t-f.p['dive']+.6)/.8)*(1-SM((t-f.T2+.9)/.7)); k2 = SM((t-f.p['hold']-.1)/.5)*(1-SM((t-f.T2+.35)/.4)); w = f.sky(t, True); return dict(scrim=(.80+.15*w)*k, low0=.44-.10*w, low1=.80-.16*w, vig=.14*k, **f.shade(t, k2))
     def frame(f, t, sub=None, later=False):
         f.sky(t)
         fast = abs(f.s(t+.5/FPS)-f.s(t-.5/FPS)); s = f.s(t); fl = np.interp(s, f.grid, f.fl)*fast if f.n else 0; n = sub or int(np.clip(fl*1920*SHUT/2.8*f.scale, max(SUB, 16*f.pulling(t) if SUB > 4 else 0), 48)); f.draw(t, n, t); f.nsub = n

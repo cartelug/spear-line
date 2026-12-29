@@ -112,7 +112,7 @@ class Short(Film):
             if e > 0: f.text(nme, NX+(340 if nme == 'web' else 0), y+dy+(1-e)*22, e*(.92 if nme == 'fine' else 1), c)
     def lower(f, t):
         a = 1-soft(t, f.tp-.05, .3); f.text('tel', WX-3, 1316, a, tuple(GOLD2)); f.text('fine1', WX, 1428, a*.92, tuple(PAPER))
-    def grade(f, t): k = 1-soft(t, f.tp-.1, .55); return dict(scrim=.80*k, vig=.14*k, **f.shade(t, max(k, 0. if t < f.tp else 1-soft(t, f.T2-.45, .4)), *((.80, .30) if f.kind == 'division' else (.86, .30) if t > f.tp+.1 else (.62, .24))))
+    def grade(f, t): k = 1-soft(t, f.tp-.1, .55); w = f.sky(t, True); return dict(scrim=(.80+.15*w)*k, low0=.44-.10*w, low1=.80-.16*w, vig=.14*k, **f.shade(t, max(k, 0. if t < f.tp else 1-soft(t, f.T2-.45, .4)), *((.80, .30) if f.kind == 'division' else (.86, .30) if t > f.tp+.1 else (.62, .24))))
     def look(f, t): f.st.begin(ABYSS); f.st.begin_sub((0., 0.)); f.scene(t); f.st.end_sub()
     def overlay(f, t): f.lower(t); f.lines_(t); f.wordmark(t); f.ending(t)
     def lines_(f, t):
