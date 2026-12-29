@@ -17,10 +17,10 @@ export const NINE = [
   ['Food and beverages', '36-market-vendor', '40% 22%', 'Rice for three hundred.', 'Foodstuffs and drinks for shops, kitchens and events, once or regularly.'],
   ['Transport and logistics', '32-cargo-strapping', '30% 6%', 'Eleven tonnes. Kampala to Juba.', 'Cargo planned around what it is, where it is going and how it gets in the gate.'],
   ['Real estate', '27-property-visit', '50% 20%', 'Two bedrooms and a gate.', 'Searches for homes, business space and land, and help for owners.'],
-  ['Fitness and wellness', '25-track-sunrise', '60% 60%', 'One lap without stopping.', 'Gym access, coaching, small groups and workplace sessions, arranged around your week.'],
-  ['Finance', '62-records-desk', '60% 12%', 'I want to know what I keep.', 'Plain guidance on money for small businesses, and enquiries on clear written terms.'],
+  ['Fitness and wellness', '200-lake-run', '45% 62%', 'One lap without stopping.', 'Gym access, coaching, small groups and workplace sessions, arranged around your week.'],
+  ['Finance', '264-workshop', '52% 30%', 'I want to know what I keep.', 'Plain guidance on money for small businesses, and enquiries on clear written terms.'],
   ['Digital services', '54-phone-street', '50% 50%', 'A website that works.', 'Websites, branding, content and booking systems, built around how you work.'],
-  ['The Spear Line Bar', '26-rooftop-social', '50% 70%', 'A table outside and nowhere to be.', 'Food, music and company. Opening in 2027.'],
+  ['The Spear Line Bar', '244-night-terrace', '60% 62%', 'A table outside and nowhere to be.', 'Food, music and company. Opening in 2027.'],
 ];
 export const STEPS = [
   ['Say what you need', 'Call, WhatsApp or email. A rough list is enough to begin.'],

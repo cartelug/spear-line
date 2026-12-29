@@ -5,10 +5,13 @@ import sys, os, cv2, numpy as np
 from concurrent.futures import ProcessPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, '..', 'assets')
 UP, MATTE = sys.argv[1:3]
-EXTEND = {'26-rooftop-social': 1500, '43-dust-pickup': 400, '27-property-visit': 400}        # px of extra sky above the photo (at x2)
-SKY = {'26-rooftop-social': (116, 84, 78)}     # BGR the sky settles to at the top
-FEATHER = {'26-rooftop-social': 220}
-CUTS = {'59-city-call', '32-cargo-strapping', '24-site-materials', '36-market-vendor', '43-dust-pickup', '60-market-laugh', '62-records-desk', '25-track-sunrise', '26-rooftop-social'}
+EXTEND = {'26-rooftop-social': 1500, '43-dust-pickup': 400, '27-property-visit': 400, '200-lake-run': 400, '244-night-terrace': 640, '264-workshop': 260}        # px of extra sky above the photo (at x2)
+SKY = {'26-rooftop-social': (116, 84, 78), '244-night-terrace': (38, 24, 12), '264-workshop': (24, 26, 27)}     # BGR the sky settles to at the top
+FEATHER = {'26-rooftop-social': 220, '244-night-terrace': 300}
+LIFT = {'244-night-terrace': .74}        # gamma: opens up a dark picture for print
+CUTS = {'59-city-call', '32-cargo-strapping', '24-site-materials', '36-market-vendor', '43-dust-pickup', '60-market-laugh', '62-records-desk', '25-track-sunrise', '26-rooftop-social', '200-lake-run', '264-workshop'}
+
+FRONT = {'264-workshop': [(0, 0, 650, 1024), (925, 566, 1165, 1024)]}      # only these parts stand in front of the line (pixels of the 1536 x 1024 original)
 
 def box(a, r): return cv2.boxFilter(a, -1, (2*r+1, 2*r+1), borderType=cv2.BORDER_REFLECT)
 def guided(I, p, r, eps):                   # edge-aware refinement of the matte against the photo
@@ -22,6 +25,7 @@ def foreground(img, a, r):                  # blur-fusion estimate, so no backgr
 
 def one(stem):
     im = cv2.imread(f'{UP}/{stem}.png')
+    if stem in LIFT: im = cv2.LUT(im, (255*(np.arange(256)/255)**LIFT[stem] + .5).astype(np.uint8))
     ext = EXTEND.get(stem, 0)
     out = im
     if ext:                                 # grow the sky: a smooth wash of the top edge's own colour, feathered into the photo
@@ -38,6 +42,10 @@ def one(stem):
     if stem in CUTS and os.path.exists(mp):
         img = im.astype(np.float32) / 255
         a = cv2.resize(cv2.imread(mp, 0), (im.shape[1], im.shape[0]), interpolation=cv2.INTER_CUBIC).astype(np.float32) / 255
+        if stem in FRONT:
+            keep = np.zeros_like(a)
+            for x0, y0, x1, y1 in FRONT[stem]: keep[2*y0:2*y1, 2*x0:2*x1] = 1
+            a = a*cv2.GaussianBlur(keep, (0, 0), 6)
         a = cv2.GaussianBlur(a, (0, 0), 2.0)
         a = np.clip(guided(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY), a, 6, 1e-4), 0, 1)
         a = np.clip((a - 0.12) / 0.76, 0, 1)

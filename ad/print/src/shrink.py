@@ -15,7 +15,9 @@ def shrink(f):
             fill = lo(rgb * a) / np.maximum(lo(a), 1e-3)[..., None]; out = np.clip(np.where(a > 0, rgb, fill), 0, 255).astype(np.uint8)
             ok, j = cv2.imencode('.jpg', out[..., ::-1], [cv2.IMWRITE_JPEG_QUALITY, 92, cv2.IMWRITE_JPEG_SAMPLING_FACTOR, cv2.IMWRITE_JPEG_SAMPLING_FACTOR_444])
             d.update_stream(x, j.tobytes(), new=False, compress=False); d.xref_set_key(x, 'Filter', '/DCTDecode'); d.xref_set_key(x, 'DecodeParms', 'null')
-    if seen: d.save(f + '.tmp', garbage=1, deflate=False); os.replace(f + '.tmp', f)
+    if seen: d.save(f + '.tmp', garbage=1, deflate=False)
+    d.close()                               # Windows will not replace a file that is still open
+    if seen: os.replace(f + '.tmp', f)
     return f, n0, os.path.getsize(f)
 if __name__ == '__main__':
     with ProcessPoolExecutor(3) as ex: r = list(ex.map(shrink, sorted(glob.glob('pdf/*.pdf'))))

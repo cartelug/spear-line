@@ -32,7 +32,7 @@ There is no flyer 06: the Bar has not opened, so there is nothing to order yet.
 
 ## Photos
 
-The photos are the site's own AI-made pictures, enlarged. The small print on each piece says "Illustrative image". Joh Ayom's portraits are not used. To swap in new pictures (see `../image-prompts/`):
+The photos are the site's own AI-made pictures, enlarged. The small print on each piece says "Illustrative image". Joh Ayom's portraits are not used. In December 2026 three posters got better pictures from the 400 in `../image-prompts/`: 04 fitness (SL-200, six runners by the lake), 06 bar (SL-244, the terrace at night, with no bottles in sight) and 07 finance (SL-264, a workshop where someone reads the figures). The others were compared and kept: the old picture was as good or better. To swap in new pictures (see `../image-prompts/`):
 
 1. Put the enlarged picture in one folder, and its cut-out mask in another if someone should stand in front of the line.
 2. Run `src/assets.py` (it names the folders it wants).
