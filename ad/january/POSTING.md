@@ -31,6 +31,10 @@ Reply with a question, not a price: what, how many, where, and when would you li
 
 If there is money for only one thing, put it behind `Inside the number - 15 s` with the "Send WhatsApp message" button, and send people to +256 708 735 878. Use `Inside the number - 6 s` as the short reminder for people who have already watched the longer one.
 
+## Stickers
+
+The 12 stickers are in `Stickers`. Send the files to your phone, open a WhatsApp chat, tap the sticker button and then Create, and choose one picture at a time. Save each one as a favourite. After you send it, other people can tap it and keep it too. Menu names differ a little between phones.
+
 ## On the wall
 
 - Shops and offices: put up the campaign poster first, then the division poster that fits the shop. Hung side by side, the gold line joins from one sheet to the next.

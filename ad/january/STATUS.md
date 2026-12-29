@@ -6,10 +6,10 @@ Updated 29 December 2026. A new chat can carry on from here: read `BRIEF.md`, `p
 | --- | --- |
 | A. The big film | **Done.** 60 s, 30 s, 15 s, 6 s and a WhatsApp copy (14.5 MB) are in "Spear Line January / Films" on the Desktop. All pass `src/check_films.py`. Being drawn once more with a clearer logo and number over bright pictures, and without the mirrored man at the edge of the class scene. |
 | B. 31 posts, 31 statuses | **Done.** In "Spear Line January / Daily" on the Desktop and in `daily/` here. |
-| C. 56 short films | 53 of 56 finished, checked and on the Desktop (`Daily`, `Films`). Three stories (the plot, the run, the ledger) are being drawn once more to remove a stray scrap of the torn picture; then copy them with `src/deliver.py`. |
+| C. 56 short films | **Done.** 8 stories (15 s), 8 before-and-afters (8 s), 9 divisions (12 s) and 31 daily films (8 s), all 1080x1920, all checked and on the Desktop (`Films`, `Daily`). Not made: 1080x1350 versions of the films. |
 | D. Posters, calendars, flyer, stickers, covers | **Done.** 12 A3 posters, 2027 wall calendar (A3), January calendar (A4 and 1080x1350), A5 flyer, 12 stickers, page cover, WhatsApp profile picture and shop-screen slide. PDFs with 3 mm bleed are on the Desktop (`Posters`, `Print`, `Stickers`); pictures of them are in `print/` and `stickers/` here. All pass `src/check_print.py`, every QR code included. |
 | E. New pictures in `ad/print` | **Done.** Fitness, bar and finance have better pictures in every format; every flyer back now carries the logo; the leaflet uses the new pictures. All PDFs pass `ad/print/src/check.py`. Copies are on the Desktop. |
-| F. `POSTING.md` | Written (`captions.json` + `src/posting.py`). To do: run once more when all the films are on the Desktop. |
+| F. `POSTING.md` | **Done.** Every file it names is on the Desktop. `Captions.txt` and `Posting plan.md` are there too. Change words in `captions.json` or `src/posting_head.md`, then run `src/posting.py`. |
 
 ## How to run it
 
