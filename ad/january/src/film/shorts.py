@@ -172,7 +172,7 @@ class Short(Film):
         if prev is not None:
             u = (t-f.cuts[prev])/f.OPEN; e = float(np.clip(u, 0, 1)); e = e*e*(2.2-1.2*e); up, lo, ln, ym = f.parts_(prev); sh, z, s = cam(prev, t); z *= 1+.16*e; y = f.pl[prev]['c'][1]+(ym-.5)*f.pl[prev]['h']
             for m, sg in ((up, -1), (lo, 1)):
-                far = (ym if sg < 0 else 1-ym)*1.12+.10; Q = M@T_(0, sg*e*far, -.10*e)@T_(0, y)@R_(sg*.30*e, 0, sg*s*.05*e)@T_(0, -y)@S_(z)@sh; f.show(Q, f.pl[prev], amp, k=k, msk=m); f.draw_line(Q, f.pl[prev], ln, 1., k, width=8.5)
+                far = (ym if sg < 0 else 1-ym)*1.12+.10; Q = M@T_(0, sg*e*far, -.10*e)@T_(0, y)@R_(sg*.30*e, 0, sg*s*.05*e)@T_(0, -y)@S_(z)@sh; f.show(Q, f.pl[prev], amp, k=k, msk=m, flat=True); f.draw_line(Q, f.pl[prev], ln, 1., k, width=8.5)
     # ================================================================ 8 before-and-after
     def plan_change(f):
         d = f.d = PLAN['before_after'][int(f.id)-1]; f.D, f.tp = 8., 3.65; f.beat = 116; f.a, f.b = [num(x) for x in d['shots']]; f.dir = SPEC['sweep'][f.id]; f.sw = (1.15, 1.25); f.say = []; f.lean = (1 if f.dir in ('right', 'up') else -1, 1); pan = SPEC['pan'].get(f.id); f.pan = pan or (None, None)

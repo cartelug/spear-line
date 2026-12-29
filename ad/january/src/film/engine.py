@@ -24,7 +24,7 @@ void main(){
 RELIEF_FS = """
 #version 330
 in vec2 t; in float vz; in vec2 q; out vec4 o; uniform sampler2D img, img2, msk; uniform vec2 asp; uniform float fade, gain, nearfade, soft, feather, useM, invert, mixw, wipe, alpha, sat; uniform vec3 tint; uniform float tintk;
-uniform int np; uniform vec2 poly[12]; uniform float rad; uniform vec4 shut[2]; uniform float openk; uniform mat3 shH; uniform float shOn; uniform vec4 wipebox; uniform float shade; uniform mat3 Hi; uniform vec3 wrow; uniform vec2 vp, jit2; uniform float behind, useq; uniform vec4 jamb;
+uniform int np; uniform vec2 poly[12]; uniform float rad; uniform vec4 shut[2]; uniform float openk; uniform mat3 shH; uniform float shOn; uniform vec4 wipebox; uniform float shade; uniform mat3 Hi; uniform vec3 wrow; uniform vec2 vp, jit2; uniform float behind, useq, flatm; uniform vec4 jamb;
 float sdPoly(vec2 p){ float d=1e9, s=1.; for(int i=0,j=np-1;i<np;j=i,i++){ vec2 e=poly[j]-poly[i], w=p-poly[i]; vec2 b=w-e*clamp(dot(w,e)/dot(e,e),0.,1.); d=min(d,dot(b,b));
    bvec3 c=bvec3(p.y>=poly[i].y,p.y<poly[j].y,e.x*w.y>e.y*w.x); if(all(c)||all(not(c))) s*=-1.; } return s*sqrt(d); }
 void main(){
@@ -36,7 +36,8 @@ void main(){
       a = 1.-ins*gone; }
     else a = smoothstep(-w,w,d); }
   if(behind>.5&&np>0){ vec2 nd=gl_FragCoord.xy/vp*2.-1.-jit2; vec3 X=Hi*vec3(nd,1.); vec2 q2=X.xy/X.z; float wp=dot(wrow,vec3(q2,1.)); if(wp>0.&&vz>wp*1.004){ float d=sdPoly(vec2(q2.x+.5*asp.x,q2.y+.5))-rad; a*=smoothstep(-.7,.7,d/max(fwidth(d),1e-6)); } }   // nothing farther than the doorway shows inside it
-  if(useM>.5){ float m=textureLod(msk,u,0.).r; m=texture(msk,u).r; a*= invert>.5?1.-m:m; }
+  if(useM>.5){ float m=texture(msk, flatm>.5?clamp(t,.001,.999):u).r;   // a torn edge simply carries on past the picture; anything else is mirrored with it
+     a*= invert>.5?1.-m:m; }
   if(feather>0.){ vec2 f=min(q,1.-q)/feather; a*=smoothstep(0.,1.,min(f.x,1.))*smoothstep(0.,1.,min(f.y,1.)); }
   vec4 c = texture(img,u);
   if(jamb.a>0.&&t.x<0.&&useq<.5){ float e=-t.x; c.rgb=jamb.rgb*(1.-.30*smoothstep(.1,1.1,t.y))*mix(.62,1.,smoothstep(0.,.018,e))*(1.-.18*smoothstep(.02,.4,e)); }   // the end of a wall instead of a mirrored edge
@@ -132,13 +133,13 @@ class Stage:
         s.jit = (jitter[0]*2/s.W, jitter[1]*2/s.H); s.clip(None); s.sub.use(); s.c.enable(moderngl.BLEND); s.c.blend_func = moderngl.SRC_ALPHA, moderngl.ONE_MINUS_SRC_ALPHA, moderngl.ZERO, moderngl.ONE; s.sub.clear(*s.bg, 1.)
     def end_sub(s, w=1.):
         s.clip(None); s.acc.use(); s.c.disable(moderngl.DEPTH_TEST); s.c.enable(moderngl.BLEND); s.c.blend_func = moderngl.ONE, moderngl.ONE; s.sub.color_attachments[0].use(0); s.set('add', acc=0); s.quad['add'].render(moderngl.TRIANGLE_STRIP); s.n += w; s.flush()
-    def relief(s, M, img, asp, eye, dep=None, amp=0., dref=0., rfix=0., win=(0, 0, 1, 1), poly=None, rad=0., soft=0., msk=None, invert=False, gain=1., nearfade=.02, feather=0., img2=None, wipe=0., wipebox=(0, 0, 1, 1), alpha=1., fade=1., shutter=None, openk=0., H=None, tint=(1, 1, 1), tintk=0., sat=1., shade=1., grid=None, behind=False, own=False, jamb=None):
+    def relief(s, M, img, asp, eye, dep=None, amp=0., dref=0., rfix=0., win=(0, 0, 1, 1), poly=None, rad=0., soft=0., msk=None, invert=False, gain=1., nearfade=.02, feather=0., img2=None, wipe=0., wipebox=(0, 0, 1, 1), alpha=1., fade=1., shutter=None, openk=0., H=None, tint=(1, 1, 1), tintk=0., sat=1., shade=1., grid=None, behind=False, own=False, jamb=None, flat=False):
         """M: picture space to clip space."""
         c = s.c; c.enable(moderngl.DEPTH_TEST); s.sub.color_mask = (False,)*4; s.sub.clear(depth=1.); s.sub.color_mask = (True,)*4; s.sub.use()  # each surface sorts only against itself; surfaces are painted back to front
         img.use(0); (dep or s.white).use(1); (msk or s.white).use(2); (img2 or img).use(3); n = 0 if poly is None else len(poly); p = np.zeros((12, 2), 'f4')
         if n: p[:n] = np.asarray(poly, 'f4')*[asp, 1.]
         s.set('rel', M=M, asp=(asp, 1.), eye=tuple(eye), img=0, dep=1, msk=2, img2=3, amp=amp, dref=dref, rfix=rfix if dep is None or rfix else 0., win=tuple(win), jit=s.jit, np=n, poly=p.ravel(), rad=rad, soft=soft, useM=float(msk is not None), invert=float(invert), gain=gain, nearfade=nearfade, feather=feather,
-              mixw=float(img2 is not None), wipe=wipe, wipebox=tuple(wipebox), alpha=alpha, fade=fade, useq=float(own), jamb=(*(np.array(jamb)/255 if jamb is not None else (0, 0, 0)), float(jamb is not None)), shOn=float(shutter is not None), openk=openk, useH=float(H is not None), tint=lin(tint), tintk=tintk, sat=sat, shade=shade)
+              mixw=float(img2 is not None), wipe=wipe, wipebox=tuple(wipebox), alpha=alpha, fade=fade, useq=float(own), flatm=float(flat), jamb=(*(np.array(jamb)/255 if jamb is not None else (0, 0, 0)), float(jamb is not None)), shOn=float(shutter is not None), openk=openk, useH=float(H is not None), tint=lin(tint), tintk=tintk, sat=sat, shade=shade)
         if behind and n: A = M[np.ix_([0, 1, 3], [0, 1, 3])]; s.set('rel', behind=1., Hi=np.linalg.inv(A/np.abs(A).max()), wrow=(M[3, 0], M[3, 1], M[3, 3]), vp=(s.W, s.H), jit2=s.jit)
         else: s.set('rel', behind=0.)
         if dep is None and not rfix: s.set('rel', rfix=1.)
