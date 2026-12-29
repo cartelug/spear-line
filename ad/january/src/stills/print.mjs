@@ -53,7 +53,7 @@ X.push({ id: 'flyer-campaign', title: 'Spear Line flyer: Long January. Short cal
 
 // ---- 2027 on one line. Public holidays: the list of the Uganda Consulate in Mombasa (mofa.go.ug); New Year's Day from the UN list for Uganda.
 // Good Friday and Easter Monday are worked out from Easter 2027 (28 March). The two Eids follow the moon, so they are named, not dated.
-const HOLIDAYS = { '1-1': "New Year’s Day", '1-26': 'NRM Liberation Day', '2-16': 'Archbishop Janani Luwum Day', '3-8': 'International Women’s Day', '3-26': 'Good Friday', '3-29': 'Easter Monday', '5-1': 'Labour Day', '6-3': 'Martyrs’ Day', '6-9': 'National Heroes’ Day', '10-9': 'Independence Day', '12-25': 'Christmas Day', '12-26': 'Boxing Day' };
+const HOLIDAYS = { '1-1': "New Year’s Day", '1-26': 'Liberation Day', '2-16': 'Archbishop Janani Luwum Day', '3-8': 'International Women’s Day', '3-26': 'Good Friday', '3-29': 'Easter Monday', '5-1': 'Labour Day', '6-3': 'Martyrs’ Day', '6-9': 'National Heroes’ Day', '10-9': 'Independence Day', '12-25': 'Christmas Day', '12-26': 'Boxing Day' };
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const grid = (m, w, f) => { const first = (new Date(Date.UTC(2027, m, 1)).getUTCDay() + 6) % 7, n = new Date(Date.UTC(2027, m + 1, 0)).getUTCDate(), c = w / 7, r = f * 1.42; let s = '';
   ['M', 'T', 'W', 'T', 'F', 'S', 'S'].forEach((d, i) => { s += box(i * c, 0, c, null, d, `text-align:center;font:500 ${f * .62}px/1 Mukta;color:${i === 6 ? '#B4690B' : C.ink2}`); });
@@ -72,11 +72,11 @@ X.push({ id: 'calendar-2027-a3', title: 'Spear Line wall calendar 2027', ...A3, 
     + box(60, foot + 180, 780, null, T_(`${WEB}   ${MAIL}   South Sudan ${TEL2}`, 22.5, `white-space:pre;color:#fff`) + T_(`Public holidays in Uganda: ${hs}. Eid al-Fitr and Eid al-Adha follow the moon and are announced each year.`, 14.6, `color:${C.chalk2};line-height:1.32;margin-top:7px`)) + box(908, foot + 176, 112, 112, qr('Hello Spear Line, I need: ', { dark: C.navy, light: '#fff' })); } });
 
 // ---- January: 31 pictures strung on one line, in weeks. The line runs back between the rows, so it meets every day in order.
-const FACE = { 2: [40, 34], 9: [46, 24], 26: [52, 40], 14: [52, 44], 13: [55, 38] };
+const FACE = { 2: [40, 34], 3: [36, 43], 9: [46, 24], 26: [52, 40], 14: [52, 44], 13: [55, 38] };
 const janPage = (H, o) => {
   const { top, pitch, r: R, foot: f } = o, col = (960 - 2 * R) / 6, X_ = q => 60 + R + q * col, y = r => top + r * pitch, mid = r => y(r) + R + (pitch - 2 * R) * .56, e = 34; let d = `M-40 ${y(0)}`, s = '';
   for (let r = 0; r < 5; r++) d += r < 4 ? `H${1020}C${1020 + e} ${y(r)} ${1020 + e} ${mid(r)} 1016 ${mid(r)}H64C${60 - e} ${mid(r)} ${60 - e} ${y(r + 1)} 60 ${y(r + 1)}` : 'H1120';
-  for (const D of PLAN.days) { const q = D.day + 3, r = Math.floor(q / 7), x = X_(q % 7), [cx, cy] = FACE[D.day] || ART[D.day].status, pic = picOf(D.shot), [pw, ph] = size(pic), iw = 2 * R * 1.16 * Math.max(1, pw / ph), ih = iw * ph / pw, cl = (v, a, b) => Math.max(a, Math.min(b, v)), F = o.f, sun = q % 7 === 6 || HOLIDAYS['1-' + D.day];
+  for (const D of PLAN.days) { const q = D.day + 3, r = Math.floor(q / 7), x = X_(q % 7), [cx, cy] = FACE[D.day] || ART[D.day].status, pic = path.join(WORK, 'mosaic', D.shot + '.jpg'), [pw, ph] = size(picOf(D.shot)), iw = 2 * R * 1.16 * Math.max(1, pw / ph), ih = iw * ph / pw, cl = (v, a, b) => Math.max(a, Math.min(b, v)), F = o.f, sun = q % 7 === 6 || HOLIDAYS['1-' + D.day];
     s += box(x - R, y(r) - R, 2 * R, 2 * R, `<img src="${file(pic)}" style="position:absolute;left:${cl(R - cx / 100 * iw, 2 * R - iw, 0)}px;top:${cl(R - cy / 100 * ih, 2 * R - ih, 0)}px;width:${iw}px;height:${ih}px">`, `border-radius:50%;overflow:hidden;box-shadow:0 0 0 5px ${C.gold}`)
       + box(x - R - 6, y(r) + R - F * 1.06, null, null, `<span style="display:inline-block;min-width:${F * 1.36}px;text-align:center;background:${sun ? C.gold : C.navy};color:${sun ? C.abyss : '#fff'};font:750 ${F}px/${F * 1.3}px Work;letter-spacing:-.03em;border-radius:${F}px;padding:0 ${F * .34}px;box-shadow:0 0 0 4px ${C.paper}">${D.day}</span>`); }
   ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].forEach((n, i) => { s += box(X_(i) - col / 2, top - R - o.wd, col, null, n, `text-align:center;font:500 ${o.wf}px/1 Mukta;color:${i === 6 ? '#B4690B' : C.ink2}`); });
@@ -84,8 +84,8 @@ const janPage = (H, o) => {
   ${box(60, y(0) - 60, X_(4) - R - 60 - 26, null, `<span class="disp t" data-fit>Long January.&nbsp;<span style="color:#B4690B">Short call.</span></span>`, `color:${C.navy}`)}${box(60, f - o.note, 960, null, T_('Gold numbers: Sundays, and the public holidays in Uganda on 1 and 26 January.', 20, `color:${C.ink2};text-align:right`))}
   ${box(60, o.y, 330, null, wordmark('black'), '', 't')}${box(440, o.y - 12, 580, null, `<div class="disp t" style="font-size:74px;text-align:right;color:${C.navy};white-space:nowrap">January 2027</div>`)}
   ${one(60, f + 24, 960, C.gold2)}${box(60, f + 138, 960, null, `<div style="display:flex;justify-content:space-between;font-size:34px;line-height:1.2;color:#fff"><b class="t" style="font-weight:600">Call or WhatsApp</b><span class="t">${WEB}</span></div>` + T_(FINE.replace('Illustrative image.', 'Illustrative images. The Spear Line Bar opens in 2027.'), 16.6, `color:${C.chalk2};margin-top:6px;white-space:nowrap`))}`; };
-X.push({ id: 'calendar-january-1080x1350', title: 'January 2027', px: [1080, 1350], H: 1350, dir: 'Daily', html: () => janPage(1350, { y: 50, r: 62, top: 280, pitch: 178, f: 32, foot: 1138, wd: 34, wf: 22, note: 40 }) });
-X.push({ id: 'calendar-january-a4', title: 'Spear Line January calendar 2027', mm: [210, 297], H: 1527.43, bleed: 3, dir: 'Print', html: () => janPage(1527.43, { y: 58, r: 63, top: 306, pitch: 212, f: 36, foot: 1316, wd: 44, wf: 23, note: 46 }) });
+X.push({ id: 'calendar-january-1080x1350', title: 'January 2027', px: [1080, 1350], H: 1350, dir: 'Daily', html: () => janPage(1350, { y: 50, r: 62, top: 264, pitch: 177, f: 32, foot: 1112, wd: 34, wf: 22, note: 45 }) });
+X.push({ id: 'calendar-january-a4', title: 'Spear Line January calendar 2027', mm: [210, 297], H: 1527.43, bleed: 3, dir: 'Print', html: () => janPage(1527.43, { y: 58, r: 63, top: 296, pitch: 208, f: 36, foot: 1286, wd: 44, wf: 23, note: 58 }) });
 
 // ---- covers. Other widths: w0 is the page's own width in units.
 const ground = (W, H) => box(0, 0, W, H, '', `background:radial-gradient(90% 90% at 62% 45%,${C.ocean} 0%,${C.navy} 48%,${C.abyss} 100%)`), gold = (d, W, H, w = 11) => stroke(d, H, C.gold, w).replace('width="1080"', `width="${W}"`);
@@ -95,7 +95,7 @@ X.push({ id: 'screen-1920x1080', title: 'Spear Line shop screen', px: [1920, 108
   ${box(96, 640, 640, null, T_('Call or WhatsApp', 52, 'color:#fff;font-weight:600') + T_('Tell us what you need. A rough list is enough to begin.', 36, `color:${C.chalk2};margin-top:8px;line-height:1.3`))}
   ${box(806, 632, 200, 200, qr('Hello Spear Line, I need: ', { dark: C.navy, light: '#fff' }))}
   ${box(1172, 116, 604, null, `<span class="num t" style="font-size:112px;font-weight:800;color:${C.gold2};letter-spacing:-.035em">+256</span>`)}${made(1172, 236, 604, ['708', '735', '878'], { gap: 18 })}
-  ${box(96, 908, 960, null, T_(`${WEB}     ${MAIL}     South Sudan ${TEL2}`, 32, `white-space:pre;color:${C.chalk}`) + T_(FINE.replace('Illustrative image.', 'Illustrative images.'), 20, `color:${C.chalk2};margin-top:8px`))}` });
+  ${box(96, 908, 960, null, T_(`${WEB}    ${MAIL}    South Sudan ${TEL2}`, 29.5, `white-space:pre;color:${C.chalk}`) + T_(FINE.replace('Illustrative image.', 'Illustrative images.'), 20, `color:${C.chalk2};margin-top:8px`))}` });
 X.push({ id: 'cover-facebook', title: 'Spear Line page cover', px: [1640, 720], w0: 1640, H: 720, dir: 'Posters', html: () => `${ground(1640, 720)}${gold('M-40 540H1440C1520 540 1584 526 1584 474C1584 442 1562 424 1536 424C1510 424 1488 442 1488 474C1488 526 1552 540 1632 540H1690', 1640, 720, 9)}
   ${box(210, 66, 360, null, wordmark('gold'), '', 't')}${box(870, 84, 560, null, T_('Call or WhatsApp', 40, 'color:#fff;font-weight:600;text-align:right'))}
   ${box(204, 176, 1232, null, '<span class="disp t" data-fit style="letter-spacing:-.03em;color:#fff">Long January.&nbsp;Short call.</span>')}${made(210, 320, 1220, ['+256 708 735 878'], {})}

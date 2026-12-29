@@ -85,7 +85,7 @@ class Short(Film):
         fill = 1-SM((t-f.T2-.15)/1.0); past = [t-r for r in (f.T2,) if t >= r]; return float(fill), float(min(past)) if past else 99., 1.
     def scene(f, t):
         card, frame, k = f.matrices(t); st = f.st; st.spare((WX-20, 1296, 952, 1450), 0. if f.kind == 'day' else 1-soft(t, f.tp-.05, .3))
-        now = [(n, soft(t, a-.08, .22)*(1-soft(t, b, .25))) for n, a, b in f.say if a-.1 < t < b+.3]
+        now = [(n, soft(t, a-.08, .22)*(1-soft(t, b, .25))) for n, a, b in getattr(f, 'say', []) if a-.1 < t < b+.3]
         if now: n, v = max(now, key=lambda q: q[1]); r = max(1, round(f.meta[n]['h']/138)); st.spare2((WX-16, 1262-96*r+12, WX+f.meta[n]['w']+16, 1262), v)
         if t < f.T2+1.2: f.content(frame, t, k)
         st.spare(); st.spare2(); f.rowk = soft(t, f.T2-.02, .35)
@@ -112,7 +112,7 @@ class Short(Film):
             if e > 0: f.text(nme, NX+(340 if nme == 'web' else 0), y+dy+(1-e)*22, e*(.92 if nme == 'fine' else 1), c)
     def lower(f, t):
         a = 1-soft(t, f.tp-.05, .3); f.text('tel', WX-3, 1316, a, tuple(GOLD2)); f.text('fine1', WX, 1428, a*.92, tuple(PAPER))
-    def grade(f, t): k = 1-soft(t, f.tp-.1, .55); return dict(scrim=.80*k, vig=.14*k, **f.shade(t, k, *((.80, .30) if f.kind == 'division' else (.62, .24))))
+    def grade(f, t): k = 1-soft(t, f.tp-.1, .55); return dict(scrim=.80*k, vig=.14*k, **f.shade(t, max(k, 0. if t < f.tp else 1-soft(t, f.T2-.45, .4)), *((.80, .30) if f.kind == 'division' else (.86, .30) if t > f.tp+.1 else (.62, .24))))
     def look(f, t): f.st.begin(ABYSS); f.st.begin_sub((0., 0.)); f.scene(t); f.st.end_sub()
     def overlay(f, t): f.lower(t); f.lines_(t); f.wordmark(t); f.ending(t)
     def lines_(f, t):
@@ -135,11 +135,14 @@ class Short(Film):
         X, L = f.ln; head = ramp(t, .15, 2.5); lb = L[f.ib]; cc = dict(c0=GOLD3, c1=(1, .93, .8)) if f.gold else {}
         f.draw_line(Q, p, f.ln, head, k, **cc)
         if f.br is not None: f.draw_line(Q, p, f.br, ramp(t, 1.1, 1.6), k, width=9.5)
+        def bead(alpha):   # rides the head of the line and stops at today
+            if k <= .05 or alpha <= 0: return
+            lh = min(head, lb); i = min(int(np.searchsorted(L, lh)), len(L)-1); B = X[i]@f.mat(p).T; B = (Q@B); nd = B[:2]/B[3]; r = 31*k; x, y = (nd[0]+1)/2*W, (1-nd[1])/2*H; nm = 'bead_gold' if f.gold else 'bead'; pop = ramp(t, .1, .35); m = f.meta[nm]; h = (m['w']/2+m['m'])*k*pop
+            tx = f.sprite_(nm); st.sprite(tx, (x-h, y-h, x+h, y+h), alpha=alpha)
+        bead(1.)
         if g['behind'] and f.tex('matte', p['pic']) is not None and k > .06:
             for a, b in g['behind']: f.show(Q, p, amp, k=k, msk=f.tex('matte', p['pic']), win=(max(a/100, 0) if a > 0 else -.0, 0, min(b/100, 1), 1))
-        if k > .05:   # the bead rides the head of the line and stops at today
-            lh = min(head, lb); i = min(int(np.searchsorted(L, lh)), len(L)-1); B = X[i]@f.mat(p).T; B = (Q@B); nd = B[:2]/B[3]; r = 31*k; x, y = (nd[0]+1)/2*W, (1-nd[1])/2*H; nm = 'bead_gold' if f.gold else 'bead'; pop = ramp(t, .1, .35); m = f.meta[nm]; h = (m['w']/2+m['m'])*k*pop
-            tx = f.sprite_(nm); st.sprite(tx, (x-h, y-h, x+h, y+h))
+        bead(float(np.clip((head-lb)/.03+1, 0, 1)))       # on its way it passes behind people, like the line
         f.quad(M, f.flat, -400, -500, 1480, 760); f.quad(M, f.pan_, 0, 0, 1080, 790)
         x0, y0, hw, hh = g['head']
         for i, (wx, wy, ww, wh) in enumerate(g['words']):

@@ -111,13 +111,14 @@ function list(l, Hh) {
 
 // ---- the back of a flyer: a form drawn with one line
 function back(b) {
-  const l = L.a5, Hh = 141.9, t = TONES.paper, top = 21.4, row = 11.7, n = b.ask.length, r = row / 2, Rr = 95.5, Lx = 4.5, y = i => top + (i + 1) * row;
+  const l = L.a5, Hh = 141.9, t = TONES.paper, top = 26, row = 11.7, n = b.ask.length, r = row / 2, Rr = 95.5, Lx = 4.5, y = i => top + (i + 1) * row;
   let d = `M-8 ${y(0)}`;
   for (let i = 0; i < n; i++) { const right = i % 2 === 0, x = right ? Rr - r : Lx + r; d += `H${x}`; if (i < n - 1) d += `A${r} ${r} 0 0 ${right ? 1 : 0} ${x} ${y(i + 1)}`; }
   d += `H${n % 2 ? 108 : -8}`;
   const P = 101;
   return `<div class="trim">${fill(0, Hh, C.paper, Hh)}
-  ${at(l.m, 5.4, 88, `<div class="disp t" data-lines style="font-size:${u(7.4)};color:${C.navy}"><span>${b.title}</span></div>${text('Write it here, take a photo and send it on WhatsApp.', 3.15, `color:${C.ink2};margin-top:${u(1.3)}`)}`)}
+  ${at(l.m, 4.9, 25, wordmark('black'), '', 't')}
+  ${at(l.m, 12.3, 88, `<div class="disp t" data-lines style="font-size:${u(6.9)};color:${C.navy}"><span>${b.title}</span></div>${text('Write it here, take a photo and send it on WhatsApp.', 3.15, `color:${C.ink2};margin-top:${u(1.3)}`)}`)}
   ${line(d, Hh, C.gold, .55)}
   ${b.ask.map((q, i) => at(9, y(i) - row + 1.6, null, q, `font-size:${u(2.95)};line-height:1.2;color:${C.navy};font-weight:600;white-space:nowrap`, 't')).join('')}
   ${fill(P, Hh, C.navy, Hh)}

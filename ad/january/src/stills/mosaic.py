@@ -10,3 +10,6 @@ def sheet(name, w, h, nx, ny):
     with ThreadPoolExecutor(3) as ex: T = list(ex.map(lambda i: tile(i, w, h), ids[:min(len(ids), nx*ny)]))
     S = np.vstack([np.hstack([T[(j*nx+i) % len(T)] for i in range(nx)]) for j in range(ny)]); cv2.imwrite(f'{work}/mosaic/{name}.jpg', (S*255).astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 92]); print(name, S.shape)
 sheet('sheet-big', 108, 192, 33, 14); sheet('sheet-small', 40, 71, 33, 14)
+import json      # the 31 pictures of the January calendar, small enough for its circles: work/mosaic/SL-….jpg
+for d in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../plan.json'), encoding='utf8'))['days']:
+    im = cv2.imread(f"{pics}/{d['shot']}.png"); k = 640/min(im.shape[:2]); cv2.imwrite(f"{work}/mosaic/{d['shot']}.jpg", cv2.resize(im, None, fx=k, fy=k, interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 90])
