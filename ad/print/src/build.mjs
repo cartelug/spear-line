@@ -1,6 +1,7 @@
 // node src/build.mjs [--only id,id] [--fast]   writes pdf/, preview/ and social/
 import fs from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
 import { PDFDocument } from 'pdf-lib';
 import { ROOT, BASE, FIT } from './kit.mjs';
@@ -23,7 +24,7 @@ async function make(p) {
   const wpx = (p.w + 2 * b) * (px ? 1 : PX), hpx = (p.h + 2 * b) * (px ? 1 : PX);
   const scale = px ? 1 : ((p.preview || 1200) * .85) / (p.w * PX);
   const page = await browser.newPage({ viewport: { width: Math.ceil(wpx), height: Math.ceil(hpx) }, deviceScaleFactor: scale });
-  await page.goto('file://' + f); await page.evaluate(() => document.fonts.ready);
+  await page.goto(pathToFileURL(f).href); await page.evaluate(() => document.fonts.ready);
   await page.evaluate(`(${FIT})()`);
   const over = await page.evaluate(() => [...document.querySelectorAll('.sheet')].flatMap((s, i) => { const r = s.querySelector('.trim').getBoundingClientRect(); return [...s.querySelectorAll('.t')].filter(e => { const q = e.getBoundingClientRect(); return q.left < r.left - 1 || q.right > r.right + 1 || q.bottom > r.bottom + 1 || q.top < r.top - 1; }).map(e => `page ${i + 1}: "${e.textContent.trim().slice(0, 40)}" leaves the page`); }));
   over.forEach(o => console.log('  !', p.id, o));

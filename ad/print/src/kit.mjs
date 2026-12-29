@@ -1,12 +1,12 @@
 // Shared parts: units, the gold line, type fitting, contact details, QR codes.
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import qrcode from 'qrcode-generator';
 
 export const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = path.join(ROOT, '..', '..', 'assets');
-export const url = p => 'file://' + path.join(ROOT, p);
+export const url = p => pathToFileURL(path.join(ROOT, p)).href;   // also right on Windows
 const svgFile = name => fs.readFileSync(path.join(SITE, name), 'utf8').replace(/<\?xml[^>]*>\s*/, '').replace(/<title>.*?<\/title>/s, '');
 
 export const C = { abyss: '#061F30', navy: '#082F47', ocean: '#0D3F5C', gold: '#EB9122', gold2: '#F6AD46', gold3: '#FFD08A', chalk: '#EEF5F8', chalk2: '#C9DCE5', paper: '#FBF8F2', sand: '#F0E7D8', ink: '#162C39', ink2: '#4B6270' };

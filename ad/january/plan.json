@@ -1,0 +1,849 @@
+{
+ "campaign": "Long January. Short call.",
+ "year": 2027,
+ "days": [
+  {
+   "day": 1,
+   "date": "2027-01-01",
+   "weekday": "Friday",
+   "division": "general",
+   "label": "Trading, supply and logistics",
+   "headline": "New year. Same number.",
+   "shot": "SL-300",
+   "spares": [
+    "SL-299",
+    "SL-012"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 2,
+   "date": "2027-01-02",
+   "weekday": "Saturday",
+   "division": "materials",
+   "label": "Building materials and equipment",
+   "headline": "This is the year the wall gets finished.",
+   "shot": "SL-333",
+   "spares": [
+    "SL-070",
+    "SL-337"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 3,
+   "date": "2027-01-03",
+   "weekday": "Sunday",
+   "division": "general",
+   "label": "Trading, supply and logistics",
+   "headline": "Rest. The list will keep.",
+   "shot": "SL-243",
+   "spares": [
+    "SL-107",
+    "SL-332"
+   ],
+   "ratio": "3:2"
+  },
+  {
+   "day": 4,
+   "date": "2027-01-04",
+   "weekday": "Monday",
+   "division": "general",
+   "label": "Trading, supply and logistics",
+   "headline": "First Monday. Long list.",
+   "shot": "SL-006",
+   "spares": [
+    "SL-050",
+    "SL-026"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 5,
+   "date": "2027-01-05",
+   "weekday": "Tuesday",
+   "division": "food",
+   "label": "Food and beverages",
+   "headline": "The pot is big. The sack is empty.",
+   "shot": "SL-018",
+   "spares": [
+    "SL-353",
+    "SL-008"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 6,
+   "date": "2027-01-06",
+   "weekday": "Wednesday",
+   "division": "motors",
+   "label": "Motors and automotive",
+   "headline": "A car that fits all of us.",
+   "shot": "SL-097",
+   "spares": [
+    "SL-345",
+    "SL-121"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 7,
+   "date": "2027-01-07",
+   "weekday": "Thursday",
+   "division": "fitness",
+   "label": "Fitness, health and wellness",
+   "headline": "One push-up. Then we talk.",
+   "shot": "SL-182",
+   "spares": [
+    "SL-190",
+    "SL-181"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 8,
+   "date": "2027-01-08",
+   "weekday": "Friday",
+   "division": "logistics",
+   "label": "Transport and logistics",
+   "headline": "Heavy, awkward and going upstairs.",
+   "shot": "SL-152",
+   "spares": [
+    "SL-084",
+    "SL-236"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 9,
+   "date": "2027-01-09",
+   "weekday": "Saturday",
+   "division": "property",
+   "label": "Real estate services",
+   "headline": "A plot I can walk around first.",
+   "shot": "SL-205",
+   "spares": [
+    "SL-010",
+    "SL-022"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 10,
+   "date": "2027-01-10",
+   "weekday": "Sunday",
+   "division": "food",
+   "label": "Food and beverages",
+   "headline": "Lunch for everyone. Yes, everyone.",
+   "shot": "SL-141",
+   "spares": [
+    "SL-382",
+    "SL-080"
+   ],
+   "ratio": "4:5"
+  },
+  {
+   "day": 11,
+   "date": "2027-01-11",
+   "weekday": "Monday",
+   "division": "finance",
+   "label": "Macro and micro finance",
+   "headline": "December was lovely. We need to talk about it.",
+   "shot": "SL-250",
+   "spares": [
+    "SL-368",
+    "SL-398"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 12,
+   "date": "2027-01-12",
+   "weekday": "Tuesday",
+   "division": "materials",
+   "label": "Building materials and equipment",
+   "headline": "Roofing sheets. It is windy up here.",
+   "shot": "SL-073",
+   "spares": [
+    "SL-027",
+    "SL-085"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 13,
+   "date": "2027-01-13",
+   "weekday": "Wednesday",
+   "division": "digital",
+   "label": "Digital services",
+   "headline": "My shop is good. My photos are not.",
+   "shot": "SL-265",
+   "spares": [
+    "SL-271",
+    "SL-267"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 14,
+   "date": "2027-01-14",
+   "weekday": "Thursday",
+   "division": "motors",
+   "label": "Motors and automotive",
+   "headline": "Something that starts in the morning.",
+   "shot": "SL-109",
+   "spares": [
+    "SL-098",
+    "SL-103"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 15,
+   "date": "2027-01-15",
+   "weekday": "Friday",
+   "division": "general",
+   "label": "Trading, supply and logistics",
+   "headline": "Halfway through January. Still talking.",
+   "shot": "SL-023",
+   "spares": [
+    "SL-016",
+    "SL-041"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 16,
+   "date": "2027-01-16",
+   "weekday": "Saturday",
+   "division": "property",
+   "label": "Real estate services",
+   "headline": "Empty, please. We will fill it.",
+   "shot": "SL-206",
+   "spares": [
+    "SL-203",
+    "SL-211"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 17,
+   "date": "2027-01-17",
+   "weekday": "Sunday",
+   "division": "fitness",
+   "label": "Fitness, health and wellness",
+   "headline": "Slowly is also running.",
+   "shot": "SL-200",
+   "spares": [
+    "SL-365",
+    "SL-183"
+   ],
+   "ratio": "3:2"
+  },
+  {
+   "day": 18,
+   "date": "2027-01-18",
+   "weekday": "Monday",
+   "division": "food",
+   "label": "Food and beverages",
+   "headline": "Term is coming. So are the appetites.",
+   "shot": "SL-028",
+   "spares": [
+    "SL-147",
+    "SL-149"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 19,
+   "date": "2027-01-19",
+   "weekday": "Tuesday",
+   "division": "logistics",
+   "label": "Transport and logistics",
+   "headline": "Everything we own. Gently.",
+   "shot": "SL-220",
+   "spares": [
+    "SL-211",
+    "SL-159"
+   ],
+   "ratio": "4:5"
+  },
+  {
+   "day": 20,
+   "date": "2027-01-20",
+   "weekday": "Wednesday",
+   "division": "materials",
+   "label": "Building materials and equipment",
+   "headline": "Cement. And a dry place to keep it.",
+   "shot": "SL-090",
+   "spares": [
+    "SL-069",
+    "SL-304"
+   ],
+   "ratio": "4:5"
+  },
+  {
+   "day": 21,
+   "date": "2027-01-21",
+   "weekday": "Thursday",
+   "division": "finance",
+   "label": "Macro and micro finance",
+   "headline": "Terms I can explain to my mother.",
+   "shot": "SL-040",
+   "spares": [
+    "SL-247",
+    "SL-257"
+   ],
+   "ratio": "4:5"
+  },
+  {
+   "day": 22,
+   "date": "2027-01-22",
+   "weekday": "Friday",
+   "division": "food",
+   "label": "Food and beverages",
+   "headline": "Flour. A lot of flour.",
+   "shot": "SL-137",
+   "spares": [
+    "SL-128",
+    "SL-129"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 23,
+   "date": "2027-01-23",
+   "weekday": "Saturday",
+   "division": "bar",
+   "label": "Leisure, entertainment and hospitality",
+   "headline": "Save me a chair.",
+   "shot": "SL-244",
+   "spares": [
+    "SL-316",
+    "SL-232"
+   ],
+   "ratio": "3:2",
+   "foot": "The Spear Line Bar opens in 2027."
+  },
+  {
+   "day": 24,
+   "date": "2027-01-24",
+   "weekday": "Sunday",
+   "division": "general",
+   "label": "Trading, supply and logistics",
+   "headline": "You can also just say hello.",
+   "shot": "SL-223",
+   "spares": [
+    "SL-042",
+    "SL-397"
+   ],
+   "ratio": "3:2"
+  },
+  {
+   "day": 25,
+   "date": "2027-01-25",
+   "weekday": "Monday",
+   "division": "materials",
+   "label": "Building materials and equipment",
+   "headline": "Pipes, please. And a towel.",
+   "shot": "SL-079",
+   "spares": [
+    "SL-290",
+    "SL-082"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 26,
+   "date": "2027-01-26",
+   "weekday": "Tuesday",
+   "division": "fitness",
+   "label": "Fitness, health and wellness",
+   "headline": "The good kind of tired.",
+   "shot": "SL-196",
+   "spares": [
+    "SL-366",
+    "SL-187"
+   ],
+   "ratio": "4:5"
+  },
+  {
+   "day": 27,
+   "date": "2027-01-27",
+   "weekday": "Wednesday",
+   "division": "logistics",
+   "label": "Transport and logistics",
+   "headline": "Kampala to Juba. Then back, please.",
+   "shot": "SL-175",
+   "spares": [
+    "SL-174",
+    "SL-164"
+   ],
+   "ratio": "3:2"
+  },
+  {
+   "day": 28,
+   "date": "2027-01-28",
+   "weekday": "Thursday",
+   "division": "digital",
+   "label": "Digital services",
+   "headline": "The website was my nephew's idea.",
+   "shot": "SL-268",
+   "spares": [
+    "SL-270",
+    "SL-266"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 29,
+   "date": "2027-01-29",
+   "weekday": "Friday",
+   "division": "property",
+   "label": "Real estate services",
+   "headline": "A shop with my name on the door.",
+   "shot": "SL-213",
+   "spares": [
+    "SL-248",
+    "SL-258"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 30,
+   "date": "2027-01-30",
+   "weekday": "Saturday",
+   "division": "motors",
+   "label": "Motors and automotive",
+   "headline": "A pickup. A slight smell of goat is fine.",
+   "shot": "SL-099",
+   "spares": [
+    "SL-105",
+    "SL-118"
+   ],
+   "ratio": "9:16"
+  },
+  {
+   "day": 31,
+   "date": "2027-01-31",
+   "weekday": "Sunday",
+   "division": "general",
+   "label": "Trading, supply and logistics",
+   "headline": "That was January. The line goes on.",
+   "shot": "SL-309",
+   "spares": [
+    "SL-297",
+    "SL-313"
+   ],
+   "ratio": "9:16"
+  }
+ ],
+ "stories": [
+  {
+   "id": "the-wall",
+   "division": "materials",
+   "shots": [
+    "SL-333",
+    "SL-334",
+    "SL-335",
+    "SL-336",
+    "SL-337"
+   ],
+   "words": [
+    "It stops here.",
+    "So he called.",
+    "Somewhere to sit."
+   ]
+  },
+  {
+   "id": "the-shelf",
+   "division": "food",
+   "shots": [
+    "SL-338",
+    "SL-339",
+    "SL-340",
+    "SL-341",
+    "SL-342"
+   ],
+   "words": [
+    "There was a gap.",
+    "She had a list.",
+    "Now there is no room for the list."
+   ]
+  },
+  {
+   "id": "the-car",
+   "division": "motors",
+   "shots": [
+    "SL-343",
+    "SL-344",
+    "SL-345",
+    "SL-346",
+    "SL-347"
+   ],
+   "words": [
+    "The bus has other plans.",
+    "He made a call.",
+    "Same stop. Better seat."
+   ]
+  },
+  {
+   "id": "the-load",
+   "division": "logistics",
+   "shots": [
+    "SL-348",
+    "SL-349",
+    "SL-350",
+    "SL-351",
+    "SL-352"
+   ],
+   "words": [
+    "That is a lot of sacks.",
+    "He counted twice.",
+    "Somebody open the gate."
+   ]
+  },
+  {
+   "id": "the-kitchen",
+   "division": "food",
+   "shots": [
+    "SL-353",
+    "SL-354",
+    "SL-355",
+    "SL-356",
+    "SL-357"
+   ],
+   "words": [
+    "One cup of rice left.",
+    "A full house.",
+    "Now the cook can eat."
+   ]
+  },
+  {
+   "id": "the-plot",
+   "division": "property",
+   "shots": [
+    "SL-358",
+    "SL-359",
+    "SL-360",
+    "SL-361",
+    "SL-362"
+   ],
+   "words": [
+    "This is the kitchen.",
+    "The goats disagree.",
+    "This is breakfast."
+   ]
+  },
+  {
+   "id": "the-run",
+   "division": "fitness",
+   "shots": [
+    "SL-363",
+    "SL-364",
+    "SL-365",
+    "SL-366",
+    "SL-367"
+   ],
+   "words": [
+    "The shoes are ready. He is not.",
+    "Wait.",
+    "Now he waits for someone else."
+   ]
+  },
+  {
+   "id": "the-ledger",
+   "division": "finance",
+   "shots": [
+    "SL-368",
+    "SL-369",
+    "SL-370",
+    "SL-371",
+    "SL-372"
+   ],
+   "words": [
+    "Somewhere in here is an answer.",
+    "One page between them.",
+    "Second stall. Same pencil."
+   ]
+  }
+ ],
+ "before_after": [
+  {
+   "shots": [
+    "SL-373",
+    "SL-374"
+   ],
+   "words": [
+    "Grass.",
+    "Home."
+   ],
+   "division": "property"
+  },
+  {
+   "shots": [
+    "SL-375",
+    "SL-376"
+   ],
+   "words": [
+    "Dust.",
+    "Stock."
+   ],
+   "division": "food"
+  },
+  {
+   "shots": [
+    "SL-377",
+    "SL-378"
+   ],
+   "words": [
+    "Room.",
+    "Living room."
+   ],
+   "division": "property"
+  },
+  {
+   "shots": [
+    "SL-379",
+    "SL-380"
+   ],
+   "words": [
+    "Quiet.",
+    "Busy."
+   ],
+   "division": "logistics"
+  },
+  {
+   "shots": [
+    "SL-381",
+    "SL-382"
+   ],
+   "words": [
+    "Table.",
+    "Lunch."
+   ],
+   "division": "food"
+  },
+  {
+   "shots": [
+    "SL-383",
+    "SL-384"
+   ],
+   "words": [
+    "Nobody.",
+    "Everybody."
+   ],
+   "division": "logistics"
+  },
+  {
+   "shots": [
+    "SL-385",
+    "SL-386"
+   ],
+   "words": [
+    "Mat.",
+    "Class."
+   ],
+   "division": "fitness"
+  },
+  {
+   "shots": [
+    "SL-387",
+    "SL-388"
+   ],
+   "words": [
+    "Guess.",
+    "Pickup."
+   ],
+   "division": "motors"
+  }
+ ],
+ "divisions": [
+  {
+   "division": "materials",
+   "label": "Building materials and equipment",
+   "headline": "Steel for two floors. Cement for both.",
+   "shots": [
+    "SL-071",
+    "SL-069",
+    "SL-073",
+    "SL-086",
+    "SL-083",
+    "SL-080"
+   ]
+  },
+  {
+   "division": "motors",
+   "label": "Motors and automotive",
+   "headline": "A pickup that is not afraid of the road.",
+   "shots": [
+    "SL-117",
+    "SL-102",
+    "SL-100",
+    "SL-108",
+    "SL-116",
+    "SL-096"
+   ]
+  },
+  {
+   "division": "food",
+   "label": "Food and beverages",
+   "headline": "Rice for three hundred. And the tomatoes.",
+   "shots": [
+    "SL-130",
+    "SL-123",
+    "SL-125",
+    "SL-143",
+    "SL-138",
+    "SL-149"
+   ]
+  },
+  {
+   "division": "logistics",
+   "label": "Transport and logistics",
+   "headline": "Eleven tonnes. Kampala to Juba.",
+   "shots": [
+    "SL-151",
+    "SL-155",
+    "SL-153",
+    "SL-165",
+    "SL-176",
+    "SL-352"
+   ]
+  },
+  {
+   "division": "fitness",
+   "label": "Fitness, health and wellness",
+   "headline": "One lap without stopping. Then two.",
+   "shots": [
+    "SL-181",
+    "SL-184",
+    "SL-185",
+    "SL-188",
+    "SL-202",
+    "SL-367"
+   ]
+  },
+  {
+   "division": "property",
+   "label": "Real estate services",
+   "headline": "Two bedrooms. A gate. Somewhere to hang the washing.",
+   "shots": [
+    "SL-204",
+    "SL-207",
+    "SL-210",
+    "SL-209",
+    "SL-218",
+    "SL-094"
+   ]
+  },
+  {
+   "division": "finance",
+   "label": "Macro and micro finance",
+   "headline": "I know what I sell. I want to know what I keep.",
+   "shots": [
+    "SL-246",
+    "SL-249",
+    "SL-253",
+    "SL-251",
+    "SL-256",
+    "SL-372"
+   ]
+  },
+  {
+   "division": "digital",
+   "label": "Digital services",
+   "headline": "A website that works.",
+   "shots": [
+    "SL-266",
+    "SL-265",
+    "SL-267",
+    "SL-269",
+    "SL-271",
+    "SL-274"
+   ]
+  },
+  {
+   "division": "bar",
+   "label": "Leisure, entertainment and hospitality",
+   "headline": "A table outside, good music and nowhere to be.",
+   "shots": [
+    "SL-234",
+    "SL-229",
+    "SL-230",
+    "SL-232",
+    "SL-231",
+    "SL-316"
+   ]
+  }
+ ],
+ "hero": [
+  {
+   "frame": "SL-308",
+   "through_it": "SL-088",
+   "division": "materials",
+   "words": "A house. It starts as string."
+  },
+  {
+   "frame": "SL-119",
+   "through_it": "SL-117",
+   "division": "motors",
+   "words": "Something that likes hills."
+  },
+  {
+   "frame": "SL-156",
+   "through_it": "SL-130",
+   "division": "food",
+   "words": "Bananas. All of them."
+  },
+  {
+   "frame": "SL-303",
+   "through_it": "SL-351",
+   "division": "logistics",
+   "words": "Juba. The long way."
+  },
+  {
+   "frame": "SL-330",
+   "through_it": "SL-094",
+   "division": "property",
+   "words": "A roof. Our roof."
+  },
+  {
+   "frame": "SL-187",
+   "through_it": "SL-386",
+   "division": "fitness",
+   "words": "Left foot. Other left."
+  },
+  {
+   "frame": "SL-331",
+   "through_it": "SL-371",
+   "division": "finance",
+   "words": "Numbers that make sense."
+  },
+  {
+   "frame": "SL-302",
+   "through_it": "SL-271",
+   "division": "digital",
+   "words": "Our food, but famous."
+  },
+  {
+   "frame": "SL-244",
+   "through_it": "SL-232",
+   "division": "bar",
+   "words": "A table for eight. Opens in 2027."
+  }
+ ],
+ "posters_from_days": [
+  2,
+  5,
+  8,
+  11,
+  14,
+  16,
+  20,
+  22,
+  25,
+  28,
+  30
+ ]
+}

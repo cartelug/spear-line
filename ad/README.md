@@ -6,6 +6,10 @@
 - `index.html`: the same film as a playable web page (open it and press play). Its soundtrack is synthesised live in the browser.
 - `poster.jpg`: a still for thumbnails.
 
+## January 2027 pack (planned)
+
+`january/` holds the plan for "Long January. Short call.": a line and a picture for all 31 days, scripts for the films, and `PROMPT.md`, the message to paste into Claude Code on the PC where the 400 pictures are.
+
 ## Posters, flyers and social pictures
 
 `print/` holds the "One line" print set: 11 A3 posters, 8 two-sided A5 flyers, a folded leaflet, a tear-off notice, a business card, a sticker, a roll-up, a vinyl banner and two billboards as print-ready PDFs, plus 11 feed posts and 11 WhatsApp statuses. See `print/README.md` for what to send to the printer.
