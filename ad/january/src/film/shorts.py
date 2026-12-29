@@ -42,7 +42,7 @@ class Short(Film):
         k = (kind, pic)
         if k in f.tx: return f.tx[k]
         if kind == 'up' and not os.path.exists(f'{f.work}/up/SL-{pic:03d}.png'):
-            im = cv2.imread(f'{f.pics}/SL-{pic:03d}.png'); im = cv2.resize(im, None, fx=1.5, fy=1.5, interpolation=cv2.INTER_LANCZOS4); im = cv2.addWeighted(im, 1.5, cv2.GaussianBlur(im, (0, 0), 1.6), -.5, 0); f.tx[k] = f.st.texture(im[:, :, ::-1]); return f.tx[k]
+            fx = f'{f.work}/fixed/SL-{pic:03d}.png'; im = cv2.imread(fx if os.path.exists(fx) else f'{f.pics}/SL-{pic:03d}.png'); im = cv2.resize(im, None, fx=1.5, fy=1.5, interpolation=cv2.INTER_LANCZOS4); im = cv2.addWeighted(im, 1.5, cv2.GaussianBlur(im, (0, 0), 1.6), -.5, 0); f.tx[k] = f.st.texture(im[:, :, ::-1]); return f.tx[k]
         return super().tex(kind, pic)
     # ---- one picture standing in the frame
     def place(f, pic, ih=1920., cx=None, cy=50, z=1.):
@@ -85,8 +85,10 @@ class Short(Film):
         fill = 1-SM((t-f.T2-.15)/1.0); past = [t-r for r in (f.T2,) if t >= r]; return float(fill), float(min(past)) if past else 99., 1.
     def scene(f, t):
         card, frame, k = f.matrices(t); st = f.st; st.spare((WX-20, 1296, 952, 1450), 0. if f.kind == 'day' else 1-soft(t, f.tp-.05, .3))
+        now = [(n, soft(t, a-.08, .22)*(1-soft(t, b, .25))) for n, a, b in f.say if a-.1 < t < b+.3]
+        if now: n, v = max(now, key=lambda q: q[1]); r = max(1, round(f.meta[n]['h']/138)); st.spare2((WX-16, 1262-96*r+12, WX+f.meta[n]['w']+16, 1262), v)
         if t < f.T2+1.2: f.content(frame, t, k)
-        st.spare(); f.rowk = soft(t, f.T2-.02, .35)
+        st.spare(); st.spare2(); f.rowk = soft(t, f.T2-.02, .35)
         if card is not None: f.number(card, t, True)
     def speed(f, t):
         """Roughly how many pixels the picture moves in one frame."""
@@ -125,7 +127,7 @@ class Short(Film):
     def T2_(f): return f.tp+f.dp
     def content(f, M, t, k): return getattr(f, 'content_'+f.kind)(M, t, k)
     def content_day(f, M, t, k):
-        g = f.geo; p = f.pic; st = f.st; amp = .42; mx, my = f.moves; u = float(np.clip(t/(f.tp+f.dp), 0, 1)); w = u*u*(3-2*u)*.6+u*.4; sh = shear(mx*.30*(.5-w), my*.09*(.5-w)); z = 1+.055*w
+        g = f.geo; p = f.pic; st = f.st; amp = .42; mx, my = f.moves; u = float(np.clip(t/(f.tp+f.dp), 0, 1)); w = u*u*(3-2*u)*.6+u*.4; c = SPEC['calm'].get(str(p['pic']), 1.); sh = shear(mx*.25*c*(.5-w), my*.08*c*(.5-w)); z = 1+.055*w
         if not hasattr(f, 'ln'):
             f.ln = f.rise(p, f.path, amp); f.pan_ = f.st.texture(cv2.imread(f'{f.work}/layers/{f.id}-panel.png')[:, :, ::-1]); f.hd = f.st.texture(cv2.imread(f'{f.work}/layers/{f.id}-head.png', cv2.IMREAD_UNCHANGED)[:, :, [2, 1, 0, 3]]); c = np.array([int(g['bg'][i:i+2], 16) for i in (1, 3, 5)], np.uint8); f.flat = f.st.texture(np.tile(c, (4, 4, 1)))
             f.br = f.rise(p, [((x-g['img'][0])/g['img'][2]*100, (y-g['img'][1])/g['img'][3]*100) for x, y in bezier([tuple(q) for q in g['branch']])], amp) if g['branch'] else None
@@ -162,7 +164,7 @@ class Short(Film):
         # the picture that is parting lies in front of the next one
         now = i; prev = i-1 if i and t < f.cuts[i-1]+f.OPEN else None
         def cam(j, t):
-            t0 = 0 if j == 0 else f.cuts[j-1]; u = (t-t0)/(f.per+f.OPEN+(1.2 if j == 4 else 0)); s = 1 if (j+f.seed) % 2 else -1; e = ramp(t, t0-.05, 1.0) if j else 1.; return shear(s*.34*(.5-u), .10*(.5-u)), 1+.045*u+.10*(1-e), s
+            t0 = 0 if j == 0 else f.cuts[j-1]; u = (t-t0)/(f.per+f.OPEN+(1.2 if j == 4 else 0)); s = 1 if (j+f.seed) % 2 else -1; e = ramp(t, t0-.05, 1.0) if j else 1.; c = SPEC['calm'].get(str(f.shots[j]), 1.); return shear(s*.26*c*(.5-u), .08*c*(.5-u)), 1+.045*u+.10*(1-e), s
         sh, z, s = cam(now, t); Q = M@S_(z)@sh; f.show(Q, f.pl[now], amp, k=k, gain=1. if prev is None else .55+.45*soft(t, f.cuts[now-1], .6)); _, _, ln, ym = f.parts_(now); t0 = 0.1 if now == 0 else f.cuts[now-1]+.45; f.draw_line(Q, f.pl[now], ln, ramp(t, t0, .95), k)
         if prev is not None:
             u = (t-f.cuts[prev])/f.OPEN; e = float(np.clip(u, 0, 1)); e = e*e*(2.2-1.2*e); up, lo, ln, ym = f.parts_(prev); sh, z, s = cam(prev, t); z *= 1+.16*e; y = f.pl[prev]['c'][1]+(ym-.5)*f.pl[prev]['h']
@@ -189,8 +191,9 @@ class Short(Film):
         f.zz = z
     def overlay_change(f, t):
         f.lower(t); y = 1078; q = f.cross(t); v = (y+95)/H; sp = (f.cross(t+.02)-f.cross(t-.02))/.04
+        z = min(1., 852/max(f.meta[f'b-{f.id}-{i}']['w'] for i in (0, 1)))      # a long pair of words is set smaller, so it stays clear of the app's buttons
         for i in (0, 1):
-            nm = f'b-{f.id}-{i}'; f.sprite_(nm); m = f.meta[nm]; mg = m['m']; w, h = m['w']+2*mg, m['h']+2*mg; a = 1-soft(t, f.tp-.05, .3); x0, y0 = WX-8-mg, y-mg
+            nm = f'b-{f.id}-{i}'; f.sprite_(nm); m = f.meta[nm]; mg = m['m']*z; w, h = m['w']*z+2*mg, m['h']*z+2*mg; a = 1-soft(t, f.tp-.05, .3); x0, y0 = WX-8*z-mg, y+(1-z)*m['h']*.8-mg
             if f.dir in ('right', 'left'): g = q+(v-.5)*.10+.055*sp*np.sin(np.pi*v); X = (g if f.dir == 'right' else 1-g)*W; c = (X-x0)/w; new = (0, 0, c, 1) if f.dir == 'right' else (c, 0, 1, 1); old = (c, 0, 1, 1) if f.dir == 'right' else (0, 0, c, 1)
             else: g = q+(.25-.5)*.10+.055*sp*.7; Y = (1-g if f.dir == 'up' else g)*H; c = (Y-y0)/h; new = (0, c, 1, 1) if f.dir == 'up' else (0, 0, 1, c); old = (0, 0, 1, c) if f.dir == 'up' else (0, c, 1, 1)
             e = ramp(t, .05, .5) if i == 0 else 1.; f.st.sprite(f.sp[nm], (x0, y0+(1-e)*30, x0+w, y0+h+(1-e)*30), alpha=a*min(1, e*1.5 if i == 0 else 1), clip=old if i == 0 else new, linear=False)

@@ -1,0 +1,38 @@
+{
+ "films": {
+  "inside-60": "Inside the number - 60 s", "inside-30": "Inside the number - 30 s", "inside-15": "Inside the number - 15 s", "inside-6": "Inside the number - 6 s"
+ },
+ "days": [
+  [1, "Happy New Year. The number has not changed, and neither has the first question: what do you need?", "inside-60", "The number is made of 400 pictures. Go in and look around."],
+  [2, "Every street has a wall that stopped halfway. If yours is one of them, send us the list and we will talk it through.", "story-the-wall", "It stopped here. So he called."],
+  [3, "Nothing to do today. Write the list tomorrow. We like lists.", "", ""],
+  [4, "First Monday of the year. Photograph the list, bad handwriting included, and send it on WhatsApp.", "stickers", "Send the sticker pack to your groups today. “Send the list.” goes first."],
+  [5, "Rice, beans, oil, sugar, salt. Tell us how many people are eating and how often.", "story-the-kitchen", "One cup of rice left. A full house on the way."],
+  [6, "Two grandparents, three children, one goat (small). Tell us who is coming and we will talk about the car.", "division-motors", "A pickup that is not afraid of the road."],
+  [7, "One push-up counts. Ask us about gym access, coaching or a small group to start with.", "story-the-run", "The shoes are ready. He is not."],
+  [8, "Fridges, wardrobes, one very long table. Tell us what it is, where it is and how many stairs there are.", "story-the-load", "That is a lot of sacks."],
+  [9, "Walk it first. Count the paces, meet the neighbours, then ask us the hard questions.", "story-the-plot", "This is the kitchen. The goats disagree."],
+  [10, "Plates for thirty, and somehow forty people. Tell us what is on the menu.", "change-5", "A table. Then lunch."],
+  [11, "It was a very good December. If the books need a quiet conversation now, start with a message.", "story-the-ledger", "Somewhere in here is an answer."],
+  [12, "Sheets, nails, ridge caps, timber. Send the roof size, or a photo of the roof, and we will start from there.", "division-materials", "Steel for two floors. Cement for both."],
+  [13, "Good shop, dark photos. We can help with the pictures, the page and the words.", "division-digital", "A website that works."],
+  [14, "Not fancy. Just something that says yes in the morning. Tell us your road, your load and your budget.", "story-the-car", "The bus has other plans."],
+  [15, "Halfway. If you are still thinking about it, call and think out loud. We will listen.", "inside-15", "The short way into the number."],
+  [16, "Empty rooms, please. We will bring the noise. Tell us how many rooms, which area and by when you would like to look.", "change-3", "A room. Then a living room."],
+  [17, "Slowly is also running. Ask us about small groups and coaching that start where you are.", "division-fitness", "One lap without stopping. Then two."],
+  [18, "They grew over the holidays, and so did the appetites. Schools and families, send us the shopping list.", "story-the-shelf", "She had a list. Now there is no room for the list."],
+  [19, "Beds, pots, the good mirror. Tell us what is moving, from where and to where. We will ask about the mirror.", "change-4", "A quiet yard. Then a busy one."],
+  [20, "Cement does not like rain. Ask us for the bags, and for somewhere dry to put them.", "change-2", "Dust. Then stock."],
+  [21, "If you cannot explain it to your mother, ask again. We will go through the terms with you in writing, in plain words.", "division-finance", "I know what I sell. I want to know what I keep."],
+  [22, "Bakers, this one is for you. How many bags, how often, and what time does the oven go on?", "division-food", "Rice for three hundred. And the tomatoes."],
+  [23, "The Spear Line Bar opens in 2027. Tell us you are coming and we will let you know when there is a date.", "division-bar", "A table outside, good music and nowhere to be."],
+  [24, "You do not need a list to call us. Hello is a good start.", "change-6", "Nobody. Then everybody."],
+  [25, "Pipes, joints, tape, tanks. Send a photo of the problem. A dry photo, if you can.", "change-1", "Grass. Then home."],
+  [26, "Happy holiday, Uganda. Walk somewhere, dance a little, sit down properly afterwards.", "change-7", "A mat. Then a class."],
+  [27, "Kampala to Juba, and something to bring back. Tell us the load, the weight and both addresses.", "division-logistics", "Eleven tonnes. Kampala to Juba."],
+  [28, "He did his best. If the website needs a grown-up now, we can talk about that too.", "inside-30", "Another look inside the number."],
+  [29, "First the shop, then the name, then the paint. Tell us the street you have in mind.", "division-property", "Two bedrooms. A gate. Somewhere to hang the washing."],
+  [30, "It should start, it should carry, and it may smell a little of its last job. Tell us what you need it to do.", "change-8", "A guess. Then a pickup."],
+  [31, "Thirty-one days, one number. February has a list too. Send it when you are ready.", "inside-60", "The big film once more, to close the month."]
+ ]
+}

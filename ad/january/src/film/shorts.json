@@ -2,6 +2,7 @@
  "note": "What the gold line follows in each picture of the short films, in % of the picture (x, y), left to right and past both edges. at: the middle of the picture on screen, in %.",
  "say": {"the-wall": [0, 1, 4], "the-shelf": [0, 1, 4], "the-car": [0, 1, 4], "the-load": [0, 1, 4], "the-kitchen": [0, 1, 4], "the-plot": [0, 2, 4], "the-run": [0, 2, 4], "the-ledger": [0, 2, 3]},
  "zoom": {"1": 1.13},
+ "calm": {"358": 0.4, "359": 0.5, "366": 0.7, "351": 0.7},
  "pan": {"1": [23, 47], "4": [66, 72], "6": [72, 78]},
  "sweep": {"1": "right", "2": "up", "3": "left", "4": "right", "5": "down", "6": "left", "7": "right", "8": "up"},
  "road": {"materials": "stairs", "motors": "bend", "food": "wave", "logistics": "tunnel", "fitness": "zigzag", "property": "tower", "finance": "ring", "digital": "steps", "bar": "arc"},

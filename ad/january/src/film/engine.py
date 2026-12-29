@@ -51,8 +51,8 @@ void main(){ vec4 c=a; c.xy += (b*k.x*width/res + jit)*a.w; gl_Position=vec4(c.x
 """
 LINE_FS = """
 #version 330
-in float side; in float len; out vec4 o; uniform float head, tail, core, glow, power; uniform vec3 c0,c1; uniform float headlen; uniform vec4 keep; uniform float keepk;
-void main(){ vec2 kd=max(keep.xy-gl_FragCoord.xy,gl_FragCoord.xy-keep.zw); float kf=mix(1.,smoothstep(0.,1.,max(kd.x,kd.y)/(keep.w-keep.y)*2.6),keepk); if(len>head||len<tail) discard; float s=abs(side); float f=smoothstep(core+.05,core-.05,s); float g=exp(-pow(max(s-core,0.)*glow,2.)*3.)*(1.-smoothstep(.8,1.,s));
+in float side; in float len; out vec4 o; uniform float head, tail, core, glow, power; uniform vec3 c0,c1; uniform float headlen; uniform vec4 keep; uniform float keepk; uniform vec4 kept; uniform float keptk, kepts;
+void main(){ vec2 kd=max(keep.xy-gl_FragCoord.xy,gl_FragCoord.xy-keep.zw); float kf=mix(1.,smoothstep(0.,1.,max(kd.x,kd.y)/(keep.w-keep.y)*2.6),keepk); vec2 ke=max(kept.xy-gl_FragCoord.xy,gl_FragCoord.xy-kept.zw); kf*=mix(1.,smoothstep(0.,1.,max(ke.x,ke.y)/kepts),keptk); if(len>head||len<tail) discard; float s=abs(side); float f=smoothstep(core+.05,core-.05,s); float g=exp(-pow(max(s-core,0.)*glow,2.)*3.)*(1.-smoothstep(.8,1.,s));
   float h=exp(-(head-len)/headlen); vec3 col=mix(c0,c1,.35+.45*(side<0.?1.:0.)*f+.6*h); float end=smoothstep(0.,headlen*.15,len-tail);
   o=vec4(col*(1.+1.2*h),max(f,g*.38*(1.+h))*power*end*kf); }
 """
@@ -159,6 +159,10 @@ class Stage:
         """The gold line fades out inside this part of the screen (x0, y0, x1, y1 in pixels), so it never runs through the number."""
         if box is None or k <= 0: s.set('line', keep=(0., 0., 1., 1.), keepk=0.); return
         x0, y0, x1, y1 = [v*s.k for v in box]; s.set('line', keep=(x0, s.H-y1, x1, s.H-y0), keepk=float(k))
+    def spare2(s, box=None, k=1.):
+        """The same for a second part of the screen: the headline."""
+        if box is None or k <= 0: s.set('line', kept=(0., 0., 1., 1.), keptk=0., kepts=1.); return
+        x0, y0, x1, y1 = [v*s.k for v in box]; s.set('line', kept=(x0, s.H-y1, x1, s.H-y0), keptk=float(k), kepts=46.*s.k)
     def finish(s, expo=1., scrim=0., topscrim=0., vig=.18, seed=0., roll=.75, topend=.24, overlay=None, later=False):
         """Averages the sub-frames, grades, then draws the overlay (sharp words) on top. Returns the frame as RGB bytes."""
         s.out.use(); s.c.disable(moderngl.DEPTH_TEST); s.c.disable(moderngl.BLEND); s.acc.color_attachments[0].use(0); s.set('fin', acc=0, n=float(s.n), expo=expo, scrim=scrim, topscrim=topscrim, vig=vig, seed=seed % 97, lift=1.1, roll=roll, topend=topend, navy=lin(ABYSS)); s.quad['fin'].render(moderngl.TRIANGLE_STRIP); s.jit = (0., 0.)
