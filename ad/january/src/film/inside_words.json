@@ -1,0 +1,22 @@
+[
+ {"id": "digits", "html": "<div class=a>+256</div><div class=d>708</div><div class=d>735</div><div class=d>878</div>", "size": 412, "weight": 800, "css": ".a{font-size:121px;line-height:1;height:104px;margin-top:-20px;letter-spacing:-.01em}.d{line-height:294px;height:294px;margin-left:-15px;letter-spacing:-.035em}", "color": "#fff"},
+ {"id": "wm_white", "wordmark": "white", "width": 420},
+ {"id": "wm_gold", "wordmark": "gold", "width": 420},
+ {"id": "call", "text": "Call or WhatsApp", "size": 43, "weight": 650, "color": "#fff"},
+ {"id": "tag", "text": "One line. More possibilities.", "size": 43, "weight": 650, "color": "#fff"},
+ {"id": "tel2", "text": "+211 920 998 562", "size": 35, "weight": 600, "font": "Mukta", "ls": "0", "color": "#fff"},
+ {"id": "web", "text": "spearline.africa", "size": 35, "weight": 600, "font": "Mukta", "ls": "0", "color": "#fff"},
+ {"id": "mail", "text": "enquiries@spearline.africa", "size": 35, "weight": 600, "font": "Mukta", "ls": "0", "color": "#fff"},
+ {"id": "fine", "text": "Illustrative images. Scope, pricing and arrangements are\nconfirmed in writing. Spear Line Global Limited.", "size": 21, "weight": 500, "font": "Mukta", "ls": ".005em", "lh": 1.25, "color": "#fff"},
+ {"id": "fine1", "text": "Illustrative image. Scope, pricing and arrangements are\nconfirmed in writing. Spear Line Global Limited.", "size": 21, "weight": 500, "font": "Mukta", "ls": ".005em", "lh": 1.25, "color": "#fff"},
+ {"id": "tel", "text": "+256 708 735 878", "size": 100, "weight": 800, "ls": "-.03em", "color": "#fff"},
+ {"id": "w1", "text": "A house. It starts\nas string.", "size": 92, "lh": 1.5},
+ {"id": "w2", "text": "Something that\nlikes hills.", "size": 92, "lh": 1.5},
+ {"id": "w3", "text": "Bananas.\nAll of them.", "size": 92, "lh": 1.5},
+ {"id": "w4", "text": "Juba.\nThe long way.", "size": 92, "lh": 1.5},
+ {"id": "w5", "text": "A roof. Our roof.", "size": 92, "lh": 1.5},
+ {"id": "w6", "text": "Left foot.\nOther left.", "size": 92, "lh": 1.5},
+ {"id": "w7", "text": "Numbers that\nmake sense.", "size": 92, "lh": 1.5},
+ {"id": "w8", "text": "Our food,\nbut famous.", "size": 92, "lh": 1.5},
+ {"id": "w9", "text": "A table for eight.\nOpens in 2027.", "size": 92, "lh": 1.5}
+]
