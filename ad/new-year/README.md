@@ -24,7 +24,15 @@ The pictures are the January ones (see `../january`). `T` is the work folder, `P
 
 Look at single moments with `SCALE=.4 python src/film.py T at out.jpg 3.4 20.6 24`.
 
-## The poster
+## The poster: "2027 is calling"
+
+One line of light leaves her phone, writes 2027 and the type finishes the sentence. She is SL-057, lit by the line itself; the night is SL-244 out of focus. This is the one to use.
+
+    python ../january/src/prep.py PIC T MODELS depth|up 57
+    SCALE=2.5 python src/calling.py PIC T T/ny/calling.png         the picture, about a minute (src/light.py is the handwriting)
+    node src/calling.mjs T/ny/calling.png OUT                      the type, all sizes
+
+## The first poster
 
 The gold 20 / 27 with lit bulbs, the man from SL-056 beside it on the call, the gold line as a fuse. Status, feed and A3 (JPG, and PDF with 3 mm bleed).
 
@@ -34,6 +42,6 @@ The gold 20 / 27 with lit bulbs, the man from SL-056 beside it on the call, the 
 
 ## Credits
 
-Pictures: made for Spear Line with an AI image generator (SL-016, 069, 073, 097, 099, 124, 206, 351, 365, 382; poster SL-056). Music and every
+Pictures: made for Spear Line with an AI image generator (SL-016, 069, 073, 097, 099, 124, 206, 351, 365, 382; first poster SL-056; "2027 is calling" SL-057 and SL-244). Music and every
 sound: written in code for this film (`src/score.py`), no recordings or samples from anyone else, so free to use in online ads.
 The sound file is not in the repository. Fonts: Work Sans and Mukta (SIL Open Font License 1.1).
