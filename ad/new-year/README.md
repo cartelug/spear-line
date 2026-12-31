@@ -1,0 +1,31 @@
+# New Year film: "Ten things for 2027"
+
+30 seconds, 1080x1920, 60 frames a second, one camera move without a cut. A sparkler burns "2026" away and then counts down a
+shopping list, 10 to 1. Each number lights up on the beat and throws its light on the picture under it. After "1 call." the spark
+goes up as a rocket, everything goes quiet, and at midnight it writes 2027 over the river.
+
+- **Number:** only +211 920 998 562, on screen from the first frame until the climb, then full size for the last 6 seconds.
+- **It says "Call", not "WhatsApp":** the website lists WhatsApp for the Ugandan number only.
+- **List:** 10 roofing sheets, 9 bags of cement, 8 hands, 7 seats, 6 in the morning, 5 sacks of rice, 4 wheels, 3 bedrooms, 2 countries, 1 call.
+- **When posting:** switch on the AI-generated label. The caption is in `caption.txt`.
+
+## Make it again
+
+The pictures are the January ones (see `../january`). `T` is the work folder, `PIC` the unzipped pictures.
+
+    python ../january/src/prep.py PIC T MODELS up|depth|matte 73 69 382 97 365 124 99 206 351 16
+    python src/night.py PIC T                          day pictures become parts that can be lit
+    python src/words.py T/ny/jobs.json && node ../january/src/film/sprites.mjs T/ny/jobs.json T/ny/spr
+    python src/film.py T events T/ny/events.json
+    python src/score.py T/ny/events.json T/ny/score.wav
+    python src/check_motion.py T                       every frame, small: jumps, frozen frames, flashes
+    python src/film.py T render T/ny/out/a.mp4 0 15    (and b.mp4 15 30; the two can run side by side)
+    python src/deliver.py T FOLDER
+
+Look at single moments with `SCALE=.4 python src/film.py T at out.jpg 3.4 20.6 24`.
+
+## Credits
+
+Pictures: made for Spear Line with an AI image generator (SL-016, 069, 073, 097, 099, 124, 206, 351, 365, 382). Music and every
+sound: written in code for this film (`src/score.py`), no recordings or samples from anyone else, so free to use in online ads.
+The sound file is not in the repository. Fonts: Work Sans and Mukta (SIL Open Font License 1.1).
