@@ -24,8 +24,16 @@ The pictures are the January ones (see `../january`). `T` is the work folder, `P
 
 Look at single moments with `SCALE=.4 python src/film.py T at out.jpg 3.4 20.6 24`.
 
+## The poster
+
+The gold 20 / 27 with lit bulbs, the man from SL-056 beside it on the call, the gold line as a fuse. Status, feed and A3 (JPG, and PDF with 3 mm bleed).
+
+    python ../january/src/prep.py PIC T MODELS depth|up 56
+    SCALE=2.5 SUB=14 python src/poster.py T T/ny/poster.png        the picture
+    node src/poster.mjs T/ny/poster.png OUT                        the words, all sizes
+
 ## Credits
 
-Pictures: made for Spear Line with an AI image generator (SL-016, 069, 073, 097, 099, 124, 206, 351, 365, 382). Music and every
+Pictures: made for Spear Line with an AI image generator (SL-016, 069, 073, 097, 099, 124, 206, 351, 365, 382; poster SL-056). Music and every
 sound: written in code for this film (`src/score.py`), no recordings or samples from anyone else, so free to use in online ads.
 The sound file is not in the repository. Fonts: Work Sans and Mukta (SIL Open Font License 1.1).
