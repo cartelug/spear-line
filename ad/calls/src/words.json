@@ -1,0 +1,24 @@
+{
+ "fine": "Illustrative image. Scope, pricing and arrangements are confirmed in writing.",
+ "number": "+211 920 998 562",
+ "calls": {
+  "plot":   {"date": "2027-01-02", "head": ["Your plot", "is calling."], "sub": "It would like some walls.", "label": "Building materials and equipment"},
+  "gym":    {"date": "2027-01-04", "head": ["6 a.m.", "is calling."], "sub": "Pick up.", "label": "Fitness, health and wellness", "logo": "right"},
+  "money":  {"date": "2027-01-06", "head": ["December", "is calling."], "sub": "It’s about the money.", "label": "Macro and micro finance"},
+  "shelf":  {"date": "2027-01-08", "head": ["Your shelves", "are calling."], "sub": "The tin is lonely.", "label": "Trading, supply and logistics"},
+  "table":  {"date": "2027-01-10", "head": ["Lunch for ten", "is calling."], "sub": "Fourteen are coming.", "label": "Food and beverages"},
+  "car":    {"date": "2027-01-12", "head": ["Your next car", "is calling."], "sub": "You bring the music.", "label": "Motors and automotive"},
+  "wall":   {"date": "2027-01-14", "head": ["Half a wall", "is calling."], "sub": "It would like the other half.", "label": "Building materials and equipment", "logo": "right"},
+  "room":   {"date": "2027-01-16", "head": ["Your new place", "is calling."], "sub": "It echoes a little.", "label": "Real estate services"},
+  "road":   {"date": "2027-01-18", "head": ["The long road", "is calling."], "sub": "Tell us what has to go, and where.", "label": "Transport and logistics"},
+  "online": {"date": "2027-01-20", "head": ["Your customers", "are calling."], "sub": "They looked for you online first.", "label": "Digital services"},
+  "fish":   {"date": "2027-01-22", "head": ["Friday’s fish", "is calling."], "sub": "It wants to know how many you are.", "label": "Food and beverages"},
+  "bar":    {"date": "2027-01-23", "head": ["Saturday night", "is calling."], "sub": "The Spear Line Bar opens in 2027.", "label": "Leisure, entertainment and hospitality"},
+  "shop":   {"date": "2027-01-26", "head": ["Your own shop", "is calling."], "sub": "You already know where the counter goes.", "top": 130, "label": "Real estate services"},
+  "cargo":  {"date": "2027-01-28", "head": ["Your cargo", "is calling."], "sub": "It would like to come home.", "label": "Transport and logistics", "logo": "right"},
+  "feb":    {"date": "2027-01-31", "head": ["February", "is calling."], "sub": "Tell it you’re on the other line.", "label": "Trading, supply and logistics"}
+ },
+ "reel": {
+  "end": {"head": ["One number", "answers."], "sub": "Which one is calling you?", "label": "Building, supply, transport, food, cars and homes"}
+ }
+}
